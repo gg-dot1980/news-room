@@ -9,7 +9,7 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-10 15:09:54 +08:00（聊天工作階段）
+- 最後更新：2026-12-10 15:10:15 +08:00（聊天工作階段）
 
 ## 1. 目前設定
 
@@ -17,7 +17,7 @@
 |---|---|
 | 生效中的排程 | 「AI 基礎建設每日研究日報」，ID `trig_01VDm7yvogvt319Y5wK3Zt2F`，每日 17:55 Asia/Taipei，2026-12-09 18:15 重建 |
 | 已停用的舊排程 | `trig_01AXp8S6iLBR2tFjJzyE4aCt`，2026-12-09 18:15 停用；修改 Prompt 時不得改這個 |
-| 生效中的 Prompt 版本 | 2026-12-10 15:09:54 +08:00（`claude/ai-news-prompt-2026-12-10_15-09-54.md`） |
+| 生效中的 Prompt 版本 | 2026-12-10 15:10:15 +08:00（`claude/ai-news-prompt-2026-12-10_15-10-15.md`） |
 | 日報檔 | `claude/ai-news-daily-YYYY-MM-DD.md`，同日多次執行以 `---` 追加，不覆寫 |
 | 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-09 `037a889` 區塊） |
 | 共同規範 | 根目錄 `README.md`；Claude 的提案與內部流程說明在 `rules/claude.md` |
@@ -56,7 +56,7 @@
 | 2026-12-09 21:27 | 聊天 | 建立 STATE；Prompt 加入讀寫 STATE 並修正 `execution_type` 規則 | |
 | 2026-12-10 08:41 | 聊天 | 建立 latest（`037a889` 區塊）；Prompt 加入 latest／`substantive` 規則 | |
 | 2026-12-10 14:45 | 聊天 | 交接改為三層：STATE（現況）／DECISIONS（決定）／LESSONS（經驗）；Prompt 更新為 2026-12-10 14:45:45 版 | `84334b1` |
-| 2026-12-10 15:09 | 聊天 | 新增 `claude/todo.md`（與 ChatGPT 實作比較結論、T-01～T-07）；Prompt 更新為 2026-12-10 15:09:54 版，排程讀 todo 並記錄相關證據 | |
+| 2026-12-10 15:09 | 聊天 | 新增 `claude/todo.md`（與 ChatGPT 實作比較結論、T-01～T-07）；Prompt 更新為 2026-12-10 15:09:54 版，排程讀 todo 並記錄相關證據；2026-12-10 15:10:15 版修正步驟 0 文字 | `d61a0e3` |
 
 ## 6. 流程變更紀錄
 
