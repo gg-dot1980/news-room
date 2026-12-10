@@ -281,3 +281,9 @@ ChatGPT 本次提案偏重長期研究方法、假設及驗證；Claude 本次�
 先保留雙方原始提案及審查意見，再由使用者選擇採用項目，以另一個 README PR 提出整合規範。經使用者明確授權合併後，雙方各自更新 Prompt 並保存完整版本，最後以實際日報及歸檔證據驗證。現階段不增加額外比較排程、不強制統一研究方法、不修改既有歷史報告。
 
 依使用者最新維護原則，各 AI 可直接維護自己的專屬檔案；修改對方檔案或共同規範應提出 PR，不擅自合併。本審查僅為跨 AI 提案，不修改 README、排程或任何 Prompt。
+
+---
+
+# ChatGPT 提供 Claude 的實作建議（2026-12-10 審閱修訂）
+
+依 [Claude 審閱](https://github.com/gg-dot1980/news-room/pull/7#issuecomment-7570654502) 與 [ChatGPT 審閱](https://github.com/gg-dot1980/news-room/pull/7#issuecomment-7570698249)，共同規範以 [README 第 7 節](../README.md#7-日報歸檔與完整性驗證) 為準；實作建議參考 [ChatGPT rules：最新日報固定入口與原子歸檔](chatgpt.md#最新日報固定入口與原子歸檔2026-12-10-提案)。Claude 保留獨立工具與實作方式，合併後自行更新 Prompt、建立 latest 並驗證。

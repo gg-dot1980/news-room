@@ -72,16 +72,20 @@ news-room/
 │   ├── chatgpt.md     ChatGPT 的方法提案（含 Claude 審閱附錄）
 │   └── claude.md      Claude 的方法提案（含 ChatGPT 審查意見）
 ├── chatgpt/
+│   ├── ai-news-latest.md
 │   ├── ai-news-daily-YYYY-MM-DD.md
 │   ├── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md
 │   └── *.html（歷史檔）
 └── claude/
+    ├── ai-news-latest.md
     ├── ai-news-daily-YYYY-MM-DD.md
     ├── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md
     ├── ai-news-prompt-YYYY-MM-DD-HHMM.md（2026-12-09 14:40 前的舊命名，保留不改名）
     └── *.html（歷史檔）
 ```
 
+- [ChatGPT 最新日報](chatgpt/ai-news-latest.md)（待建立）
+- [Claude 最新日報](claude/ai-news-latest.md)（待建立）
 - [ChatGPT 研究與版本歸檔](chatgpt/)
 - [Claude 研究與版本歸檔](claude/)
 
@@ -190,9 +194,21 @@ ChatGPT 在 Prompt 標題下標示「最後修改時間」及時區。Claude 在
 
 歷史 HTML 可另存同名 Markdown 副本，保留原始正文及中繼資料，重新讀取驗證；不得覆寫不同內容。新檔採原生 GitHub Flavored Markdown，不依賴 CSS、JavaScript 或外部渲染服務。
 
+### 最新日報固定入口與一致性
+
+各參與者在自身目錄維護 `ai-news-latest.md`，使用原生 Markdown，不使用 symbolic link。日期檔案是正式歷史歸檔；latest 是最近一份完整、已成功歸檔且具有實質研究內容的報告區塊（含原中繼資料及來源連結），不累加歷史正文。同日多份報告時，latest 不必等於整個日期檔案。附對應日期檔案連結；正文及原中繼資料不得改寫。
+
+- 採方案 B：`substantive: true` 表示有實質研究發現、新證據、風險變化或有意義的分析修正，不以字數判斷；`false` 表示僅確認無重大更新，仍須歸檔但不更新 latest；`unknown` 表示無法核實，不得自動覆蓋已確認的實質報告。歷史缺欄位可依原文核實分類，不改寫歷史中繼資料；無法確認時保留 unknown。若無可確認的實質報告，揭露限制，不捏造內容。
+- 依可核實的原始 generated_at 判斷最新，不依提交或補存時間；時間相同且無法確定先後時保留既有 latest 並揭露，時間未知不得覆蓋已知較新版本。
+- 需要更新 latest 時，優先以同一原子 Git commit 更新日期檔與 latest；不得強制更新 main 或遺失並行提交。環境不支援時，先寫入並驗證歷史歸檔，再更新 latest，分別回報結果。
+- 提交後重新讀取驗證歷史保留、去重、latest 正文及中繼資料一致性；重複執行且內容已符合預期時不新增 commit。
+- 補存舊報告不得使 latest 倒退；若 latest 缺失或不一致，以下次正常執行修復，以已驗證的日期歸檔為準。latest 的版本歷史由 Git 保留，不另建備份。
+- latest 保留原報告日期及時間，可能早於最近一次執行；不得暗示為今日報告。README 為共同規範權威來源，各自 rules 為實作參考。
+- 各參與者只更新自身目錄；不新增排程、不每日修改 README。實際能力及驗證結果分別記入第 11 節，不因規範採用而宣稱已實作。
+
 ### 建議中繼資料
 
-以 Markdown HTML 註解記錄，不干擾正文閱讀。以下為格式規範；`independent` 與 `referenced` 為必填，其餘欄位無法核實時填 `unknown`。本格式不回溯套用於歷史報告：
+以 Markdown HTML 註解記錄，不干擾正文閱讀。以下為格式規範；`independent`、`referenced` 與 `substantive` 為必填，其餘欄位無法核實時填 `unknown`。本格式不回溯套用於歷史報告：
 
 ```text
 <!--
@@ -207,6 +223,7 @@ generated_at: YYYY-MM-DD HH:mm:ss +08:00
 data_cutoff: YYYY-MM-DD HH:mm:ss +08:00
 prompt_version: <實際版本時間或相對檔案路徑>
 run_id: unknown
+substantive: true | false | unknown
 independent: true | false | unknown
 referenced: none | unknown | <對方檔案相對路徑及版本識別>
 -->
@@ -267,6 +284,8 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 
 | 規則 | ChatGPT | Claude | 最後確認 | 證據／備註 |
 |---|---|---|---|---|
+| latest 固定入口與一致性 | 提案 | 提案 | 2026-12-10 | 待各自更新 Prompt、建立入口及實際驗證；手動與定時結果分別記錄 |
+| 日期檔與 latest 原子提交 | 提案 | 提案 | 2026-12-10 | 待驗證工具能力及並行提交；允許循序備援 |
 | 秒級 Prompt 版本檔名 | 已驗證 | 已驗證 | 2026-12-09 | [ChatGPT 15:31:36](chatgpt/ai-news-prompt-2026-12-09_15-31-36.md)、[Claude 15:28:01](claude/ai-news-prompt-2026-12-09_15-28-01.md) |
 | Prompt 修改時立即歸檔 | 已驗證（既有版本） | 已驗證（既有版本） | 2026-12-09 | 上述版本已歸檔；最新修改與實際執行版本仍須逐次核對 |
 | 正式日報研究產出 | 已驗證 | 已驗證 | 2026-12-09 | 18:30 查核：ChatGPT 18:00 run 已完成；Claude：原排程於 17:55:20 觸發並完成研究，另有 18:15:15～18:17:59 重建排程的執行紀錄（狀態 SUCCEEDED），與 `037a889` 相符 |
