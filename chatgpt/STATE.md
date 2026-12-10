@@ -1,6 +1,6 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-10 18:48:46 +08:00（單一排程有限重試部署）
+最後更新：2026-12-10 19:06:05 +08:00（12/10 手動恢復驗收）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
@@ -80,3 +80,10 @@
 - 12/10 當日恢復狀態：原報告可從 Automation run 結果取得；研究 partial、格式待等值轉換、日期歸檔/讀回 pending、latest pending、MEMORY/LESSONS pending、checkpoint 未確認、原定時 STATE/TODO 未寫回。此次交互式部署不代表定時驗收通過。19時觸發若尚未完成，優先恢復原報告，保留原 run ID/資料截止/版本；恢復 run 另記。
 - 每日同一流程：P0研究與日期歸檔讀回、P1 latest、P2記憶、P3 STATE/TODO及Prompt查核；已驗證階段跳過。保留每次操作、工具呼叫、實際錯誤/unknown、commit及下一未完成階段。19時最終診斷，不追加自動觸發。
 - 驗收：連續7個完整排程日，分開統計18時前產出/歸檔率、18時當次及19時當次結束後完成率、首次成功率、重試成本、去重及權限遵循。設定已讀回，定時運行待驗證；提前發報與資料截止較早為取捨。
+
+## 12. 2026-12-10 過渡日最終診斷及手動恢復
+- 18時原定時 run 820425bc-e3d4-8327-8a7e-a60f58b998d7，實際17:57:06.530–17:57:47.917（41.4秒）；19時 retry run 30c33364-a384-8332-b7da-98a23ac9a2b3，實際19:02:06.205–19:02:32.872（26.7秒）。兩次平台 completed，均自述未呼叫寫入；手動前日期檔404。過渡日16/17時未排程，不算失敗。根因 unknown，不能認定權限或資源上限。
+- 使用者明確要求手動執行，採恢復而非重新研究；原報告 Run ID 保留，不虛構手動 run ID。19:04:45 已以 create_file 實際補存 [12/10 日期檔](ai-news-daily-2026-12-10.md)，commit [157ab6d](https://github.com/gg-dot1980/news-room/commit/157ab6d383060df78fafb9a627464a6e8d866e77)，blob 80afd1156b66bb99748c0a9183736dc45fbd6678，讀回逐字一致、六章節、原 run_id 一次；本次寫入1次、額外重試0次。原報告研究 partial，介面等值轉 Markdown，原始數字及網址未重新查證，substantive unknown；latest 維持12/09，依第23章不更新（非寫入失敗）。
+- Prompt 18:47:40 與實際 Automation 原文逐字一致；未更改設定。手動更新 [LESSONS](LESSONS.md) commit 8a1709409e295d558b0639f675667e687d68730a、[todo](todo.md) 62922718d026d3b305a24b803cc792675b2e768a、[MEMORY](MEMORY.md) 1ce0024a61033730d57c4da236e6694f4381f74b，均讀回一致。L02 只確認 completed 不等於歸檔，T08 待使用者決定，研究記憶僅待核實候選。
+- 階段：原始報告取得 verified、研究 partial、Markdown verified、日期檔與讀回 verified（手動）、latest not-applicable（unknown）、記憶 partial、LESSONS/TODO verified（手動）、Prompt verified。STATE 本次寫入後須另行讀回；checkpoint 未推進（未完成12/09歷史掃描及完整假設事前條件）。不得標全完成；下一步依既有規則補足研究驗證、記憶掃描及定時寫入驗收，避免重複補存原報告。
+- 12/10 定時歸檔成功0/2；手動補存1/1，不混算。12/11起七個完整排程日驗收。README 第4節仍列舊18時設定，未授權修改共同規範，本次不改；Claude及歷史報告不改。
