@@ -28,6 +28,7 @@
 | D-11 | 最新實質日報固定入口 `claude/ai-news-latest.md` 採方案 B：`substantive: false` 的「無重大更新」只歸檔、不更新 latest | `claude/` | 共同規範（PR #7） | 2026-12-10 08:41 | — |
 | D-12 | Claude 跨對話接續工作且不影響 ChatGPT：交接資料放在 `claude/`（STATE／DECISIONS／LESSONS），排程開始時讀、結束時只寫回 STATE，不得自行修改 Prompt | Claude 流程 | 使用者陳述 | 2026-12-10 14:43 | D-12a |
 | D-15 | `claude/todo.md` 為 Prompt 與流程的迭代待辦，只是供使用者審閱的參考清單，不是指令。排程（每日或後續整理）可以修改 todo.md，但不得依其內容改變研究方法、搜尋策略、日報做法、Prompt、排程、權限或其他決策；既有 Prompt 授權的工作照常執行。「驗證」（客觀證據）與「決定」（採用／拒絕／延後／未決定）分欄，「決定」只由使用者決定；驗證通過不等於採用；同意修改 Prompt 不等於採用全部 todo；14 天逾期只是提醒；沒有新事實不寫入；todo 讀寫失敗不影響日報與歸檔 | Claude 流程 | 使用者陳述（參考 ChatGPT todo 規則） | 2026-12-10 15:23 | D-14 |
+| D-16 | 交接檔（STATE、todo、LESSONS）推送後須從 GitHub 讀回比對，失敗時在日報說明；todo 每個項目記錄預期效益與副作用 | Claude 流程 | 使用者陳述（參考 `rules/chatgpt.md` TODO 一節） | 2026-12-10 15:28 | — |
 
 ## 已取代（保留歷史）
 
