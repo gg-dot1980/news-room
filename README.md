@@ -73,9 +73,12 @@ news-room/
 │   └── claude.md      Claude 的方法提案（含 ChatGPT 審查意見）
 ├── chatgpt/
 │   ├── ai-news-latest.md
-│   ├── ai-news-daily-YYYY-MM-DD.md
-│   ├── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md
-│   └── *.html（歷史檔）
+│   ├── ai-news-prompt-latest.md
+│   ├── ai-news/（日期日報及歷史 HTML）
+│   │   └── ai-news-daily-YYYY-MM-DD.md
+│   ├── ai-news-prompt/（版本 Prompt 及歷史 HTML）
+│   │   └── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md
+│   └── STATE.md、MEMORY.md、LESSONS.md、todo.md
 └── claude/
     ├── ai-news-latest.md
     ├── ai-news-daily-YYYY-MM-DD.md
@@ -84,12 +87,15 @@ news-room/
     └── *.html（歷史檔）
 ```
 
-- [ChatGPT 最新日報](chatgpt/ai-news-latest.md)（待建立）
+- [ChatGPT 最新日報](chatgpt/ai-news-latest.md)
+- [ChatGPT 最新 Prompt](chatgpt/ai-news-prompt-latest.md)
+- [ChatGPT 歷史日報](chatgpt/ai-news/)
+- [ChatGPT 歷史 Prompt](chatgpt/ai-news-prompt/)
 - [Claude 最新日報](claude/ai-news-latest.md)（待建立）
 - [ChatGPT 研究與版本歸檔](chatgpt/)
 - [Claude 研究與版本歸檔](claude/)
 
-各目錄獨立維護。既有 HTML 舊檔保留供歷史對照。`rules/` 保存各系統對共同規範的提案與對方的審查意見；提案經使用者採用後才寫入本 README，成為共同規範。未來可視需要另建 `comparison/` 保存雙方報告的互相參考整理，目前不新增該目錄。
+各目錄獨立維護。2026-12-11 使用者授權 ChatGPT 將歷史檔按類別移入自身子目錄，保留檔名及原始 blob；為一次性路徑遷移例外，Claude 現行結構不變。既有 HTML 舊檔保留供歷史對照。`rules/` 保存各系統對共同規範的提案與對方的審查意見；提案經使用者採用後才寫入本 README，成為共同規範。未來可視需要另建 `comparison/` 保存雙方報告的互相參考整理，目前不新增該目錄。
 
 ## 4. 排程與執行
 
@@ -177,9 +183,11 @@ ChatGPT 在 Prompt 標題下標示「最後修改時間」及時區。Claude 在
 - 新歸檔使用 UTF-8 Markdown；保留既有 HTML 及 Markdown 歷史檔案，不任意重命名或覆寫。
 - 雙方統一使用精確到秒的 `ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md`，同秒衝突加必要版本後綴。Claude 2026-12-09 14:40 以前的 `-HHMM` 舊檔保留原名。
 
+ChatGPT 另維護 `chatgpt/ai-news-prompt-latest.md`，完整逐字等於實際生效的使用者任務 Prompt；每次授權修改同步保存 `chatgpt/ai-news-prompt/` 版本並更新固定入口，優先原子提交，讀回驗證。正常執行查核或補存，不自行修改 Prompt；舊版本補存不使 latest 倒退。Claude 不受本段新增規則約束。
+
 ## 7. 日報歸檔與完整性驗證
 
-日報使用 `ai-news-daily-YYYY-MM-DD.md`，日期為原報告排程日期（手動執行採實際執行日期），以台北時間計算。
+ChatGPT 日期檔位於 `chatgpt/ai-news/`，Claude 路徑不變；兩者日報仍使用 `ai-news-daily-YYYY-MM-DD.md`，日期為原報告排程日期（手動執行採實際執行日期），以台北時間計算。
 
 | 行為 | ChatGPT 現行 | Claude 現行（2026-12-09 14:40:40 Prompt 起） |
 |---|---|---|
@@ -196,7 +204,7 @@ ChatGPT 在 Prompt 標題下標示「最後修改時間」及時區。Claude 在
 
 ### 最新日報固定入口與一致性
 
-各參與者在自身目錄維護 `ai-news-latest.md`，使用原生 Markdown，不使用 symbolic link。日期檔案是正式歷史歸檔；latest 是最近一份完整、已成功歸檔且具有實質研究內容的報告區塊（含原中繼資料及來源連結），不累加歷史正文。同日多份報告時，latest 不必等於整個日期檔案。附對應日期檔案連結；正文及原中繼資料不得改寫。
+各參與者在自身目錄維護 `ai-news-latest.md`，使用原生 Markdown，不使用 symbolic link。日期檔案是正式歷史歸檔；latest 是最近一份完整、已成功歸檔且具有實質研究內容的報告區塊（含原中繼資料及來源連結），不累加歷史正文。同日多份報告時，latest 不必等於整個日期檔案。附對應日期檔案連結；ChatGPT 相對連結使用 `ai-news/ai-news-daily-YYYY-MM-DD.md`。正文及原中繼資料不得改寫。
 
 - 採方案 B：`substantive: true` 表示有實質研究發現、新證據、風險變化或有意義的分析修正，不以字數判斷；`false` 表示僅確認無重大更新，仍須歸檔但不更新 latest；`unknown` 表示無法核實，不得自動覆蓋已確認的實質報告。歷史缺欄位可依原文核實分類，不改寫歷史中繼資料；無法確認時保留 unknown。若無可確認的實質報告，揭露限制，不捏造內容。
 - 依可核實的原始 generated_at 判斷最新，不依提交或補存時間；時間相同且無法確定先後時保留既有 latest 並揭露，時間未知不得覆蓋已知較新版本。
@@ -286,10 +294,10 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 |---|---|---|---|---|
 | latest 固定入口與一致性 | 提案 | 已驗證（12/10 17:55 定時執行自動更新，`ad3a72e`，與日期檔逐字一致） | 2026-12-10 | 待各自更新 Prompt、建立入口及實際驗證；手動與定時結果分別記錄。Claude：[`claude/ai-news-latest.md`](claude/ai-news-latest.md) 已手動建立（初始為 `037a889` 實質區塊）並讀回驗證；Prompt 2026-12-10 08:41:59 版起排程自動維護，定時執行待驗證 |
 | 日期檔與 latest 原子提交 | 提案 | 已驗證（12/10 17:55 日期檔與 latest 同一 commit `ad3a72e`） | 2026-12-10 | 待驗證工具能力及並行提交；允許循序備援。Claude：排程以 git clone 後單一 commit 推送，Prompt 已規定日期檔與 latest 同一 commit；尚無實際執行證據 |
-| 秒級 Prompt 版本檔名 | 已驗證 | 已驗證 | 2026-12-09 | [ChatGPT 15:31:36](chatgpt/ai-news-prompt-2026-12-09_15-31-36.md)、[Claude 15:28:01](claude/ai-news-prompt-2026-12-09_15-28-01.md) |
+| 秒級 Prompt 版本檔名 | 已驗證 | 已驗證 | 2026-12-09 | [ChatGPT 15:31:36](chatgpt/ai-news-prompt/ai-news-prompt-2026-12-09_15-31-36.md)、[Claude 15:28:01](claude/ai-news-prompt-2026-12-09_15-28-01.md) |
 | Prompt 修改時立即歸檔 | 已驗證（既有版本） | 已驗證（既有版本） | 2026-12-09 | 上述版本已歸檔；最新修改與實際執行版本仍須逐次核對 |
 | 正式日報研究產出 | 已驗證 | 已驗證（12/10 17:55 定時執行 SUCCEEDED） | 2026-12-09 | 18:30 查核：ChatGPT 18:00 run 已完成；Claude：原排程於 17:55:20 觸發並完成研究，另有 18:15:15～18:17:59 重建排程的執行紀錄（狀態 SUCCEEDED），與 `037a889` 相符 |
-| 正式日報歸檔 | 異常（已手動補存） | 已驗證（12/10 17:55 定時執行已歸檔並讀回一致，`ad3a72e`） | 2026-12-09 | [ChatGPT 日報](chatgpt/ai-news-daily-2026-12-09.md) 18:00 正式區塊已手動補存（commit `4e5f0e5e8c6b8b138fd73360eadf33a7610653f7`）；自動歸檔仍待驗證；Claude：17:55 定時執行推送 GitHub 被拒（403，排程未取得 repo 權限），未歸檔。[Claude 日報](claude/ai-news-daily-2026-12-09.md) 現有區塊來自 18:15 重建排程後的立即執行（`037a889`）及 18:18 手動執行（`9bde76d`），重建後排程的首次定時歸檔待 2026-12-10 17:55 驗證 |
+| 正式日報歸檔 | 異常（已手動補存） | 已驗證（12/10 17:55 定時執行已歸檔並讀回一致，`ad3a72e`） | 2026-12-09 | [ChatGPT 日報](chatgpt/ai-news/ai-news-daily-2026-12-09.md) 18:00 正式區塊已手動補存（commit `4e5f0e5e8c6b8b138fd73360eadf33a7610653f7`）；自動歸檔仍待驗證；Claude：17:55 定時執行推送 GitHub 被拒（403，排程未取得 repo 權限），未歸檔。[Claude 日報](claude/ai-news-daily-2026-12-09.md) 現有區塊來自 18:15 重建排程後的立即執行（`037a889`）及 18:18 手動執行（`9bde76d`），重建後排程的首次定時歸檔待 2026-12-10 17:55 驗證 |
 | 同日報告追加、不覆寫 | 已設定 | 已驗證（多份並存） | 2026-12-09 | Claude 同日基準、scheduled、manual 三份並存；完整提交歷史待確認 |
 | 寫入後重新讀取驗證 | 手動補存已驗證；自動待確認 | 已驗證（12/10 日期檔、latest、交接檔讀回一致） | 2026-12-09 | ChatGPT 手動補存已讀回，原始引用網址部分缺漏；自動寫入及讀回待下次定時驗證；Claude：18:30 另行從 GitHub 讀回 `claude/ai-news-daily-2026-12-09.md`，與 commit `9bde76d` 逐字一致 |
 | 參考對方來源時自行核實並標明出處 | 待確認 | 待確認 | 2026-12-09 | 不以參考欄位存在推定已核實原始來源 |
