@@ -1,12 +1,12 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-10 08:47:22 +08:00（PR #7 驗收工作階段；非排程執行時間）
+最後更新：2026-12-10 14:41:51 +08:00（記憶重整初始化）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
 ## 1. 目前設定
 - 排程：AI 基礎建設策略日報，ID `6b18ada5d6ec8191a3486d2c8a687315`，每日18:00 Asia/Taipei，含假日。
-- Prompt：[2026-12-10 08:43:16 版](ai-news-prompt-2026-12-10_08-43-16.md)；Automations 原文已核對，GitHub 歸檔於本次提交後讀回驗證。
+- Prompt：[2026-12-10 14:41:51 +08:00](ai-news-prompt-2026-12-10_14-41-51.md)；排程及 GitHub 完整原文逐字一致。
 - 寫入範圍：main 的 chatgpt/；rules/chatgpt.md 依共同規範；README 變更依使用者明確授權。排程只寫 chatgpt/。
 - 共同規範：[README](../README.md)，方法提案：[rules](../rules/chatgpt.md)。
 
@@ -65,3 +65,9 @@
 - 尚待：2026-12-10 18:00 首次新版正常定時執行，核對 scheduled_for/started_at/completed_at、六章節、來源 URL、substantive/independent/referenced、日期檔/ latest 原子或循序寫入及遠端讀回；README 第11節 ChatGPT 狀態須以 PR 提案，不能直接修改共同 main。
 - 安全與獨立性：歷史日報、Claude 目錄及 Prompt、Claude STATE、排程設定均未更改。邏輯驗收與實際遠端日報驗收分別記錄。
 
+
+## 10. ChatGPT 記憶重整試行
+- 初始化 2026-12-10 14:41:51 +08:00；[MEMORY](MEMORY.md)、[LESSONS](LESSONS.md) 已建立及讀回，候選尚未升格。
+- 已確認 checkpoint：無；首次增量處理須掃描自身歷史歸檔（每次最多14區塊），包含補存及同日追加。週/月基準：初始化日期；最後成功重整：無。
+- 新版 Prompt：[完整歸檔](ai-news-prompt-2026-12-10_14-41-51.md)，commit 0bc4bf9d508d19ec429352396b0ecee7968ade6f；排程仍啟用每日18:00，未修改共同規範或 Claude。
+- 待驗證：首次正常排程、記憶重整、失敗恢復、7～14天與30天成效；PR #7 原有待驗證事項保留。
