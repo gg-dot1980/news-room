@@ -5,7 +5,7 @@
 
 ## 比較結論（2026-12-10）
 ChatGPT 偏長期研究知識、假設正反證據、增量重整及 checkpoint；Claude 偏工作治理、決策隔離、輕量交接，另依其 Prompt 使用內部七天滾動摘要。兩者均為 Prompt 驅動，非完整 PAT-004 程式化服務。成本及優勢是設計推估，尚無實測；Claude 內部記憶及排程未直接驗證。維持獨立研究、非競賽、不統一資料集或實作。
-參考：[Claude STATE](../claude/STATE.md)、[DECISIONS](../claude/DECISIONS.md)、[LESSONS](../claude/LESSONS.md)、[Claude Prompt](../claude/ai-news-prompt-2026-12-10_14-45-45.md)、[ChatGPT Prompt](ai-news-prompt-2026-12-10_14-41-51.md)、[PAT-004](https://github.com/gg-dot1980/ai-dev/blob/main/research/MEMORY-CONSOLIDATION.zh-TW.md)。
+參考：[Claude STATE](../claude/STATE.md)、[DECISIONS](../claude/DECISIONS.md)、[LESSONS](../claude/LESSONS.md)、[Claude Prompt](../claude/ai-news-prompt-2026-12-10_14-45-45.md)、[ChatGPT Prompt](ai-news-prompt/ai-news-prompt-2026-12-10_14-41-51.md)、[PAT-004](https://github.com/gg-dot1980/ai-dev/blob/main/research/MEMORY-CONSOLIDATION.zh-TW.md)。
 
 ## 改善候選與驗收
 | ID | 優先 | 項目／理由 | 驗收條件 | 狀態 |

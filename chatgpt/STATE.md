@@ -1,12 +1,12 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-10 19:06:05 +08:00（12/10 手動恢復驗收）
+最後更新：2026-12-11 07:25:52 +08:00（歸檔目錄分類）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
 ## 1. 目前設定
 - 排程：AI 基礎建設策略日報，ID `6b18ada5d6ec8191a3486d2c8a687315`，每日16:00、17:00、18:00、19:00 Asia/Taipei，含假日，單一排程、同一流程；18:00前完成為目標。
-- Prompt：[2026-12-10 18:47:40 +08:00](ai-news-prompt-2026-12-10_18-47-40.md)；排程及 GitHub 完整原文逐字一致。
+- Prompt：[2026-12-11 07:25:52 +08:00](ai-news-prompt/ai-news-prompt-2026-12-11_07-25-52.md)；固定入口 [Prompt latest](ai-news-prompt-latest.md)。
 - 寫入範圍：main 的 chatgpt/；rules/chatgpt.md 依共同規範；README 變更依使用者明確授權。排程只寫 chatgpt/。
 - 共同規範：[README](../README.md)，方法提案：[rules](../rules/chatgpt.md)。
 
@@ -45,7 +45,7 @@
 | 21:31 版跨對話交接與實際觸發判定 | 下次正常排程讀寫 STATE、核對執行類型 |
 
 ## 7. 歸檔證據
-- [12/09 日報](ai-news-daily-2026-12-09.md) 本次已讀取，blob `d11172d9446cbd85b15d660a99008d4eaf6cc111`，正式 Run ID 區塊及補存說明存在。原執行自查保留，不代表補存失敗。
+- [12/09 日報](ai-news/ai-news-daily-2026-12-09.md) 本次已讀取，blob `d11172d9446cbd85b15d660a99008d4eaf6cc111`，正式 Run ID 區塊及補存說明存在。原執行自查保留，不代表補存失敗。
 - 手動補存的逐字比對及去重結果來自既有修復紀錄；本次未重新取得原始執行正文作獨立比對。
 - Prompt 歸檔已直接讀回與排程原文精確比對。
 
@@ -56,8 +56,8 @@
 ## 9. PR #7 接續實作及分項驗收（2026-12-10 08:47:22 +08:00）
 - 共同規範：[PR #7](https://github.com/gg-dot1980/news-room/pull/7) 已於 2026-12-10 08:41:30 +08:00 合併；README 第7節採方案 B。僅 ChatGPT 自己的 latest、STATE、Prompt 由本工作階段直接維護。
 - 排程：`6b18ada5d6ec8191a3486d2c8a687315`，啟用，每日 18:00 Asia/Taipei，週末照常；實際 Prompt 內嵌最後修改時間 2026-12-10 08:43:16 +08:00，更新時間 2026-12-10T00:43:40.328989Z。包含第23章 substantive 三態、最新實質報告選擇與原子/循序備援；本次未修改 Prompt 或排程。
-- Prompt 歸檔：[完整新版本](ai-news-prompt-2026-12-10_08-43-16.md)；與 STATE 同一 Git Data commit `8b15375eef7ace52c2ede2b7b10ccfea25a73c3a` 提交；遠端逐字讀回與 Automations Prompt 精確一致，已驗證。
-- latest：[固定入口](ai-news-latest.md) 已於 `d7ea5ac1e946cd91c1a34eb0829657b545683525` 建立；指向 [2026-12-09 日報](ai-news-daily-2026-12-09.md) 18:00 原始生成 18:00:40 +08:00，Run ID `1899b2c7-248c-8320-967a-06cb163736e3`。本次讀回及比對：單一六章節區塊、原中繼資料及正文相同（排除末尾空行及額外歷史連結），日期檔 Run ID 出現一次；原歷史缺 `substantive` 欄位，依內容含新證據可認定實質報告，但不回溯改寫。
+- Prompt 歸檔：[完整新版本](ai-news-prompt/ai-news-prompt-2026-12-10_08-43-16.md)；與 STATE 同一 Git Data commit `8b15375eef7ace52c2ede2b7b10ccfea25a73c3a` 提交；遠端逐字讀回與 Automations Prompt 精確一致，已驗證。
+- latest：[固定入口](ai-news-latest.md) 已於 `d7ea5ac1e946cd91c1a34eb0829657b545683525` 建立；指向 [2026-12-09 日報](ai-news/ai-news-daily-2026-12-09.md) 18:00 原始生成 18:00:40 +08:00，Run ID `1899b2c7-248c-8320-967a-06cb163736e3`。本次讀回及比對：單一六章節區塊、原中繼資料及正文相同（排除末尾空行及額外歷史連結），日期檔 Run ID 出現一次；原歷史缺 `substantive` 欄位，依內容含新證據可認定實質報告，但不回溯改寫。
 - 引用完整性：12/09 正式報告四處缺原始來源 URL，原歷史已標【缺漏】；不可宣稱來源完整或已重新查證。原始執行自查的「尚未完成歸檔」為歷史狀態，不是最新驗收狀態。
 - Git Data 多檔原子提交：本次將 Prompt 歸檔與 STATE 作為同一 commit 的實際能力測試；**並非**日期日報與 latest 的原子提交成功證據，該情境待新實質日報執行驗證。
 - 驗收情境：已完成 11/11 個純邏輯情境模擬，涵蓋新日期、同日追加、false/unknown、舊報補存、去重、時間不明、日期歸檔失敗、latest 失敗、HEAD 並行變動及已存在不提交。此為規則推演，不等於日報生產程式或 GitHub 實際情境已通過；日期＋latest 原子提交、循序備援與復原仍待真實執行。
@@ -69,13 +69,13 @@
 ## 10. ChatGPT 記憶重整試行
 - 初始化 2026-12-10 14:41:51 +08:00；[MEMORY](MEMORY.md)、[LESSONS](LESSONS.md) 已建立及讀回，候選尚未升格。
 - 已確認 checkpoint：無；首次增量處理須掃描自身歷史歸檔（每次最多14區塊），包含補存及同日追加。週/月基準：初始化日期；最後成功重整：無。
-- 新版 Prompt：[完整歸檔](ai-news-prompt-2026-12-10_14-41-51.md)，commit 0bc4bf9d508d19ec429352396b0ecee7968ade6f；排程仍啟用每日18:00，未修改共同規範或 Claude。
+- 新版 Prompt：[完整歸檔](ai-news-prompt/ai-news-prompt-2026-12-10_14-41-51.md)，commit 0bc4bf9d508d19ec429352396b0ecee7968ade6f；排程仍啟用每日18:00，未修改共同規範或 Claude。
 - 待驗證：首次正常排程、記憶重整、失敗恢復、7～14天與30天成效；PR #7 原有待驗證事項保留。
 
 
 ## 11. 單一排程有限重試部署（2026-12-10）
 - 使用者授權：維持單一 Automation，16/17/18/19時同一流程，最多四個定時有效嘗試；不新增任務、不採用其他 TODO 候選。既有研究規格、記憶與 TODO 治理保留。
-- 生效 Prompt：[18:47:40 版](ai-news-prompt-2026-12-10_18-47-40.md)，commit `703c16ce23ed5ce8fd2db1194b7ecd563318f25d`，遠端原文與實際 Prompt 逐字一致。下一次預定 2026-12-10T19:00:00+08:00；2026-12-10 為過渡日，完整四時段從12/11起。
+- 生效 Prompt：[18:47:40 版](ai-news-prompt/ai-news-prompt-2026-12-10_18-47-40.md)，commit `703c16ce23ed5ce8fd2db1194b7ecd563318f25d`，遠端原文與實際 Prompt 逐字一致。下一次預定 2026-12-10T19:00:00+08:00；2026-12-10 為過渡日，完整四時段從12/11起。
 - 12/10 正式 run `820425bc-e3d4-8327-8a7e-a60f58b998d7`：scheduled_for 18:00，實際17:57:06.530至17:57:47.917，平台 completed，研究部分完成、正文含介面元件、寫入未呼叫（原報告自述）；日期檔先前查核404，latest仍為12/09。根本原因未知，無寫入錯誤碼，不能認定權限失敗。12/09及12/10自動歸檔0/2。
 - 12/10 當日恢復狀態：原報告可從 Automation run 結果取得；研究 partial、格式待等值轉換、日期歸檔/讀回 pending、latest pending、MEMORY/LESSONS pending、checkpoint 未確認、原定時 STATE/TODO 未寫回。此次交互式部署不代表定時驗收通過。19時觸發若尚未完成，優先恢復原報告，保留原 run ID/資料截止/版本；恢復 run 另記。
 - 每日同一流程：P0研究與日期歸檔讀回、P1 latest、P2記憶、P3 STATE/TODO及Prompt查核；已驗證階段跳過。保留每次操作、工具呼叫、實際錯誤/unknown、commit及下一未完成階段。19時最終診斷，不追加自動觸發。
@@ -83,7 +83,12 @@
 
 ## 12. 2026-12-10 過渡日最終診斷及手動恢復
 - 18時原定時 run 820425bc-e3d4-8327-8a7e-a60f58b998d7，實際17:57:06.530–17:57:47.917（41.4秒）；19時 retry run 30c33364-a384-8332-b7da-98a23ac9a2b3，實際19:02:06.205–19:02:32.872（26.7秒）。兩次平台 completed，均自述未呼叫寫入；手動前日期檔404。過渡日16/17時未排程，不算失敗。根因 unknown，不能認定權限或資源上限。
-- 使用者明確要求手動執行，採恢復而非重新研究；原報告 Run ID 保留，不虛構手動 run ID。19:04:45 已以 create_file 實際補存 [12/10 日期檔](ai-news-daily-2026-12-10.md)，commit [157ab6d](https://github.com/gg-dot1980/news-room/commit/157ab6d383060df78fafb9a627464a6e8d866e77)，blob 80afd1156b66bb99748c0a9183736dc45fbd6678，讀回逐字一致、六章節、原 run_id 一次；本次寫入1次、額外重試0次。原報告研究 partial，介面等值轉 Markdown，原始數字及網址未重新查證，substantive unknown；latest 維持12/09，依第23章不更新（非寫入失敗）。
+- 使用者明確要求手動執行，採恢復而非重新研究；原報告 Run ID 保留，不虛構手動 run ID。19:04:45 已以 create_file 實際補存 [12/10 日期檔](ai-news/ai-news-daily-2026-12-10.md)，commit [157ab6d](https://github.com/gg-dot1980/news-room/commit/157ab6d383060df78fafb9a627464a6e8d866e77)，blob 80afd1156b66bb99748c0a9183736dc45fbd6678，讀回逐字一致、六章節、原 run_id 一次；本次寫入1次、額外重試0次。原報告研究 partial，介面等值轉 Markdown，原始數字及網址未重新查證，substantive unknown；latest 維持12/09，依第23章不更新（非寫入失敗）。
 - Prompt 18:47:40 與實際 Automation 原文逐字一致；未更改設定。手動更新 [LESSONS](LESSONS.md) commit 8a1709409e295d558b0639f675667e687d68730a、[todo](todo.md) 62922718d026d3b305a24b803cc792675b2e768a、[MEMORY](MEMORY.md) 1ce0024a61033730d57c4da236e6694f4381f74b，均讀回一致。L02 只確認 completed 不等於歸檔，T08 待使用者決定，研究記憶僅待核實候選。
 - 階段：原始報告取得 verified、研究 partial、Markdown verified、日期檔與讀回 verified（手動）、latest not-applicable（unknown）、記憶 partial、LESSONS/TODO verified（手動）、Prompt verified。STATE 本次寫入後須另行讀回；checkpoint 未推進（未完成12/09歷史掃描及完整假設事前條件）。不得標全完成；下一步依既有規則補足研究驗證、記憶掃描及定時寫入驗收，避免重複補存原報告。
 - 12/10 定時歸檔成功0/2；手動補存1/1，不混算。12/11起七個完整排程日驗收。README 第4節仍列舊18時設定，未授權修改共同規範，本次不改；Claude及歷史報告不改。
+
+
+## 歸檔路徑遷移（2026-12-11 07:25:52 +08:00）
+- 使用者授權歷史日報與 Prompt 依類別移入 ai-news/、ai-news-prompt/，原 blob 及檔名保留；歷史舊路徑依同名新目錄解析，既有 commit permalink 不變。新增根目錄 Prompt latest，日報 latest 位置不變。排程時間、研究規格與 TODO 決策權不變。
+- 新版 Prompt：[完整歸檔](ai-news-prompt/ai-news-prompt-2026-12-11_07-25-52.md)；[固定入口](ai-news-prompt-latest.md)。定時新路徑待驗證；checkpoint 不因搬移推進。

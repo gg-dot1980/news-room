@@ -116,8 +116,8 @@ referenced: unknown
 | 正式日報 GitHub 寫入 | 尚未完成 |
 | 寫入後原文驗證 | 尚未完成 |
 
-已確認[今日稍早手動日報](https://github.com/gg-dot1980/news-room/blob/main/chatgpt/ai-news-daily-2026-12-09.md)存在，但本次正式日報尚未完成追加歸檔，不能將既有檔案視為本次執行成功的證據。
+已確認[今日稍早手動日報](https://github.com/gg-dot1980/news-room/blob/main/chatgpt/ai-news/ai-news-daily-2026-12-09.md)存在，但本次正式日報尚未完成追加歸檔，不能將既有檔案視為本次執行成功的證據。
 
 本次未修改 Prompt、README 或其他排程。新增財務及建設數據主要來自媒體報導，因此標記為【近似】，不冒充已核實的官方數據。
 
-[正式歷史歸檔](ai-news-daily-2026-12-09.md)
+[正式歷史歸檔](ai-news/ai-news-daily-2026-12-09.md)

@@ -223,7 +223,7 @@ news-room/
 
 ## ChatGPT 專屬記憶重整試行（2026-12-10）
 
-使用者已授權 ChatGPT 自身流程試行；依 [完整生效 Prompt 第24章](../chatgpt/ai-news-prompt-2026-12-10_14-41-51.md) 執行，參考 [ai-dev PAT-004](https://github.com/gg-dot1980/ai-dev/blob/main/research/MEMORY-CONSOLIDATION.zh-TW.md) 的部分設計，不代表完整 PAT-004 或 ai-dev Profile 採用。此節不修改共同規範，不約束 Claude；第19章開放來源與如實標記仍適用，不採用本文件早期同日參考限制。
+使用者已授權 ChatGPT 自身流程試行；依 [完整生效 Prompt 第24章](../chatgpt/ai-news-prompt/ai-news-prompt-2026-12-10_14-41-51.md) 執行，參考 [ai-dev PAT-004](https://github.com/gg-dot1980/ai-dev/blob/main/research/MEMORY-CONSOLIDATION.zh-TW.md) 的部分設計，不代表完整 PAT-004 或 ai-dev Profile 採用。此節不修改共同規範，不約束 Claude；第19章開放來源與如實標記仍適用，不採用本文件早期同日參考限制。
 
 - [MEMORY](../chatgpt/MEMORY.md)：研究知識、候選及反證；沿用 H01–H08 原定義，保留全部核心問題。
 - [LESSONS](../chatgpt/LESSONS.md)：程序經驗；獨立樣本或回歸驗證才升格。
@@ -235,10 +235,15 @@ news-room/
 
 ## ChatGPT 專屬 TODO 維護與使用者決策權（2026-12-10）
 
-依使用者明確決定及[生效 Prompt 第25章](../chatgpt/ai-news-prompt-2026-12-10_15-15-52.md)，[todo.md](../chatgpt/todo.md) 是 ChatGPT 專屬改善建議清單。
+依使用者明確決定及[生效 Prompt 第25章](../chatgpt/ai-news-prompt/ai-news-prompt-2026-12-10_15-15-52.md)，[todo.md](../chatgpt/todo.md) 是 ChatGPT 專屬改善建議清單。
 
 TODO 僅為使用者審閱的改善建議及驗收清單，不是執行指令、決策依據或授權來源。每日及週/月重整排程可讀取本檔以維護清單，依既有工作實際證據新增候選、建議優先度、更新驗證進度及提出下次可改善項目；不得依 TODO 自行選擇、採用、實作任何候選，或改變研究方法、搜尋策略、其他決策、Prompt、排程、權限及其他檔案的規則。既有 Prompt 獨立授權的工作照常執行，不能因 TODO 新增或變更而改變。僅使用者明確選定項目及授權範圍後，才可在授權範圍內參照實作；一般 Prompt 修改授權不等於採用全部 TODO。排程不得自行標記使用者已採用、拒絕或延後；可記錄客觀驗證結果，但驗證通過不等於採用。
 
 每日及週/月重整可依實際證據維護穩定 ID、來源、驗收結果、建議優先度、預期效益、副作用與歷史；無變更不寫入，寫入後讀回驗證。TODO 讀寫失敗不阻斷原有日報工作。使用者選定項目並授權後才實作，涉及 Prompt 修改須更新版本時間、完整歸檔及讀回。客觀驗證狀態與使用者採用決定分開記錄。
 
 本節記錄已授權的 ChatGPT 專屬治理規則，不修改 README、不約束 Claude、不新增排程；目前為 Prompt 層級限制，正常排程行為仍待實測。
+
+
+## ChatGPT 歸檔目錄與 Prompt 固定入口（2026-12-11 07:25:52 +08:00）
+
+使用者授權的 ChatGPT 專屬規則，依 [生效 Prompt 第27章](../chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_07-25-52.md)：日期日報及其歷史 HTML 放在 `chatgpt/ai-news/`，版本 Prompt 及其歷史 HTML 放在 `chatgpt/ai-news-prompt/`，檔名與歷史原文不變。此次移動為單次授權例外，不授權後續任意搬移或覆寫。根目錄保留 [日報 latest](../chatgpt/ai-news-latest.md)、[Prompt latest](../chatgpt/ai-news-prompt-latest.md) 及其他工作檔。Prompt latest 必須逐字等於實際生效的完整使用者任務 Prompt，每次授權修改與版本歸檔同步維護，優先原子提交、讀回驗證；正常執行只查核或補存，不自行修改 Prompt。日報 latest 依原實質報告規則，僅調整日期檔相對連結。舊歷史路徑按同名新目錄解析，去重與 checkpoint 不因搬移而變更。排程及 Claude 不變，共同 README 修改另走 PR。

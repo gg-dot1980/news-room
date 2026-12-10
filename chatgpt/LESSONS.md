@@ -12,5 +12,5 @@
 來源類型：工具證據及歷史交接；有效範圍 news-room ChatGPT；觀察日期 2026-12-09～10；有效期限、反例及獨立驗證待確認。
 
 ## 2026-12-10 手動恢復證據
-- L02：新增兩個獨立定時 run 820425bc-e3d4-8327-8a7e-a60f58b998d7、30c33364-a384-8332-b7da-98a23ac9a2b3；平台 completed，但日期檔在手動恢復前404，兩次自述未呼叫寫入。status: verified（僅限「completed 不代表歸檔成功」命題）；source_kind: 工具證據及原結果；observed_at: 2026-12-10 19:05:30 +08:00；scope: 本專案；根因 unknown，不推論時間上限或權限錯誤。證據：[STATE](STATE.md)、[原報告補存](ai-news-daily-2026-12-10.md)。
+- L02：新增兩個獨立定時 run 820425bc-e3d4-8327-8a7e-a60f58b998d7、30c33364-a384-8332-b7da-98a23ac9a2b3；平台 completed，但日期檔在手動恢復前404，兩次自述未呼叫寫入。status: verified（僅限「completed 不代表歸檔成功」命題）；source_kind: 工具證據及原結果；observed_at: 2026-12-10 19:05:30 +08:00；scope: 本專案；根因 unknown，不推論時間上限或權限錯誤。證據：[STATE](STATE.md)、[原報告補存](ai-news/ai-news-daily-2026-12-10.md)。
 - L03：手動 create_file 後讀回逐字一致、六標題、原 run_id 一次；[commit 157ab6d](https://github.com/gg-dot1980/news-room/commit/157ab6d383060df78fafb9a627464a6e8d866e77)。status: candidate（定時與重播尚未驗證）；source_kind: 工具證據；observed_at: 2026-12-10 19:05:30 +08:00；scope: 交互式 GitHub connector；不代表定時寫入權限或原子日期+latest 成功。保留歷史 L03。
