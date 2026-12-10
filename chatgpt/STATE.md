@@ -36,6 +36,7 @@
 | 2026-12-09 18:00 | scheduled | 研究完成、歸檔未完成；Run ID `1899b2c7-248c-8320-967a-06cb163736e3` |
 | 2026-12-09 18:30:56 | 手動補存 | 日報補存；既有修復紀錄載 commit `4e5f0e5e8c6b8b138fd73360eadf33a7610653f7` |
 | 2026-12-09 21:31:52 | 聊天 | 更新 Prompt 第22章，排程時間不變，原文歸檔讀回一致 |
+| 2026-12-10 08:47:22 +08:00 | 手動接續驗收 | Prompt 08:43 版與 STATE 同一 Git commit（8b15375）提交，遠端逐字讀回成功；latest 核對成功；18:00 定時待驗證 |
 
 ## 6. 改善與驗收
 | 改善 | 驗證 |
@@ -55,11 +56,10 @@
 ## 9. PR #7 接續實作及分項驗收（2026-12-10 08:47:22 +08:00）
 - 共同規範：[PR #7](https://github.com/gg-dot1980/news-room/pull/7) 已於 2026-12-10 08:41:30 +08:00 合併；README 第7節採方案 B。僅 ChatGPT 自己的 latest、STATE、Prompt 由本工作階段直接維護。
 - 排程：`6b18ada5d6ec8191a3486d2c8a687315`，啟用，每日 18:00 Asia/Taipei，週末照常；實際 Prompt 內嵌最後修改時間 2026-12-10 08:43:16 +08:00，更新時間 2026-12-10T00:43:40.328989Z。包含第23章 substantive 三態、最新實質報告選擇與原子/循序備援；本次未修改 Prompt 或排程。
-- Prompt 歸檔：[完整新版本](ai-news-prompt-2026-12-10_08-43-16.md)；此次與 STATE 使用同一 Git Data commit 提交；須以遠端重新讀回與 Automations Prompt 精確一致為最後驗收依據。
+- Prompt 歸檔：[完整新版本](ai-news-prompt-2026-12-10_08-43-16.md)；與 STATE 同一 Git Data commit `8b15375eef7ace52c2ede2b7b10ccfea25a73c3a` 提交；遠端逐字讀回與 Automations Prompt 精確一致，已驗證。
 - latest：[固定入口](ai-news-latest.md) 已於 `d7ea5ac1e946cd91c1a34eb0829657b545683525` 建立；指向 [2026-12-09 日報](ai-news-daily-2026-12-09.md) 18:00 原始生成 18:00:40 +08:00，Run ID `1899b2c7-248c-8320-967a-06cb163736e3`。本次讀回及比對：單一六章節區塊、原中繼資料及正文相同（排除末尾空行及額外歷史連結），日期檔 Run ID 出現一次；原歷史缺 `substantive` 欄位，依內容含新證據可認定實質報告，但不回溯改寫。
 - 引用完整性：12/09 正式報告四處缺原始來源 URL，原歷史已標【缺漏】；不可宣稱來源完整或已重新查證。原始執行自查的「尚未完成歸檔」為歷史狀態，不是最新驗收狀態。
 - Git Data 多檔原子提交：本次將 Prompt 歸檔與 STATE 作為同一 commit 的實際能力測試；**並非**日期日報與 latest 的原子提交成功證據，該情境待新實質日報執行驗證。
 - 尚待：2026-12-10 18:00 首次新版正常定時執行，核對 scheduled_for/started_at/completed_at、六章節、來源 URL、substantive/independent/referenced、日期檔/ latest 原子或循序寫入及遠端讀回；README 第11節 ChatGPT 狀態須以 PR 提案，不能直接修改共同 main。
 - 安全與獨立性：歷史日報、Claude 目錄及 Prompt、Claude STATE、排程設定均未更改。邏輯驗收與實際遠端日報驗收分別記錄。
 
-| 2026-12-10 08:47:22 +08:00 | 手動接續驗收 | 補存 08:43:16 Prompt；驗證 latest；更新 STATE（本記錄） |
