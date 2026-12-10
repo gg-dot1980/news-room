@@ -27,6 +27,7 @@
 | D-10 | 日報輸出格式遵守 README：固定章節標題、中繼資料（含 `substantive`、`independent`、`referenced`）、共同風險燈號定義、關鍵數據原值、同日追加不覆寫 | Claude 日報 | 共同規範（PR #5、#7） | 2026-12-10 | — |
 | D-11 | 最新實質日報固定入口 `claude/ai-news-latest.md` 採方案 B：`substantive: false` 的「無重大更新」只歸檔、不更新 latest | `claude/` | 共同規範（PR #7） | 2026-12-10 08:41 | — |
 | D-12 | Claude 跨對話接續工作且不影響 ChatGPT：交接資料放在 `claude/`（STATE／DECISIONS／LESSONS），排程開始時讀、結束時只寫回 STATE，不得自行修改 Prompt | Claude 流程 | 使用者陳述 | 2026-12-10 14:43 | D-12a |
+| D-13 | `claude/todo.md` 為 Prompt 與流程的迭代待辦，列入 Prompt 參考：排程開始時讀、結束時只能追加證據紀錄與新候選，不得實作項目；聊天中修改 Prompt 前先參考，經使用者決定才實施 | Claude 流程 | 使用者陳述 | 2026-12-10 15:08 | — |
 
 ## 已取代（保留歷史）
 
