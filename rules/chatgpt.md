@@ -219,3 +219,16 @@ news-room/
 8. 合併後 ChatGPT 手動建立自身 latest 並讀回驗證，依證據更新 README 第 11 節 ChatGPT 欄；手動、定時及原子提交能力分別驗證。Claude 自行維護其 Prompt 與 latest。
 
 本提案不改寫既有研究方法、歷史報告或排程；合併後各自實作及驗證。
+
+
+## ChatGPT 專屬記憶重整試行（2026-12-10）
+
+使用者已授權 ChatGPT 自身流程試行；依 [完整生效 Prompt 第24章](../chatgpt/ai-news-prompt-2026-12-10_14-41-51.md) 執行，參考 [ai-dev PAT-004](https://github.com/gg-dot1980/ai-dev/blob/main/research/MEMORY-CONSOLIDATION.zh-TW.md) 的部分設計，不代表完整 PAT-004 或 ai-dev Profile 採用。此節不修改共同規範，不約束 Claude；第19章開放來源與如實標記仍適用，不採用本文件早期同日參考限制。
+
+- [MEMORY](../chatgpt/MEMORY.md)：研究知識、候選及反證；沿用 H01–H08 原定義，保留全部核心問題。
+- [LESSONS](../chatgpt/LESSONS.md)：程序經驗；獨立樣本或回歸驗證才升格。
+- [STATE](../chatgpt/STATE.md)：已確認 checkpoint、待辦及週/月成功日期；先日報歸檔讀回，再增量重整與確認。
+- 每日增量、每7天重整、每30天校準；不新增排程。失敗不阻斷日報、不推進未確認 checkpoint；不覆寫歷史。
+- 初始化及完整 Prompt 歸檔已讀回驗證；正常排程、重整及成效待實測。7～14天比較自身品質，30天檢討成本；不做跨AI評分。
+
+本節為 ChatGPT 專屬方法紀錄，使用者已授權試行，非共同規範修訂。
