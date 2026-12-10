@@ -84,7 +84,7 @@ news-room/
     └── *.html（歷史檔）
 ```
 
-- [ChatGPT 最新日報](chatgpt/ai-news-latest.md)（待建立）
+- [ChatGPT 最新日報](chatgpt/ai-news-latest.md)（已手動建立並讀回驗證；自動維護待驗證）
 - [Claude 最新日報](claude/ai-news-latest.md)（待建立）
 - [ChatGPT 研究與版本歸檔](chatgpt/)
 - [Claude 研究與版本歸檔](claude/)
@@ -284,10 +284,10 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 
 | 規則 | ChatGPT | Claude | 最後確認 | 證據／備註 |
 |---|---|---|---|---|
-| latest 固定入口與一致性 | 提案 | 已設定（手動建立） | 2026-12-10 | 待各自更新 Prompt、建立入口及實際驗證；手動與定時結果分別記錄。Claude：[`claude/ai-news-latest.md`](claude/ai-news-latest.md) 已手動建立（初始為 `037a889` 實質區塊）並讀回驗證；Prompt 2026-12-10 08:41:59 版起排程自動維護，定時執行待驗證 |
-| 日期檔與 latest 原子提交 | 提案 | 已設定 | 2026-12-10 | 待驗證工具能力及並行提交；允許循序備援。Claude：排程以 git clone 後單一 commit 推送，Prompt 已規定日期檔與 latest 同一 commit；尚無實際執行證據 |
-| 秒級 Prompt 版本檔名 | 已驗證 | 已驗證 | 2026-12-09 | [ChatGPT 15:31:36](chatgpt/ai-news-prompt-2026-12-09_15-31-36.md)、[Claude 15:28:01](claude/ai-news-prompt-2026-12-09_15-28-01.md) |
-| Prompt 修改時立即歸檔 | 已驗證（既有版本） | 已驗證（既有版本） | 2026-12-09 | 上述版本已歸檔；最新修改與實際執行版本仍須逐次核對 |
+| latest 固定入口與一致性 | 已驗證（手動；定時待驗證） | 已設定（手動建立） | 2026-12-10 | ChatGPT：[latest](chatgpt/ai-news-latest.md) 已手動建立（commit [`d7ea5ac`](https://github.com/gg-dot1980/news-room/commit/d7ea5ac1e946cd91c1a34eb0829657b545683525)），與 [12/09 日期檔](chatgpt/ai-news-daily-2026-12-09.md) 正式 Run ID 區塊原文及中繼資料讀回比對一致；保留原始 2026-12-09 18:00:40 +08:00，歷史無 substantive 欄位不回寫；正常定時自動維護待驗證。Claude：[`claude/ai-news-latest.md`](claude/ai-news-latest.md) 已手動建立（初始為 `037a889` 實質區塊）並讀回驗證；Prompt 2026-12-10 08:41:59 版起排程自動維護，定時執行待驗證 |
+| 日期檔與 latest 原子提交 | 已設定（多檔原子能力已驗證，日報實例待驗證） | 已設定 | 2026-12-10 | ChatGPT：Git Data API 以單一 commit [`8b15375`](https://github.com/gg-dot1980/news-room/commit/8b15375eef7ace52c2ede2b7b10ccfea25a73c3a) 實際提交 Prompt 與 STATE，兩檔讀回逐字一致；**日期檔＋latest 原子提交仍待實際執行驗證**，併發與失敗備援亦待驗證。Claude：排程以 git clone 後單一 commit 推送，Prompt 已規定日期檔與 latest 同一 commit；尚無實際執行證據 |
+| 秒級 Prompt 版本檔名 | 已驗證 | 已驗證 | 2026-12-10 | [ChatGPT 08:43:16](chatgpt/ai-news-prompt-2026-12-10_08-43-16.md)（commit [`8b15375`](https://github.com/gg-dot1980/news-room/commit/8b15375eef7ace52c2ede2b7b10ccfea25a73c3a)，與 Automations 原文逐字一致）；先前 [15:31:36](chatgpt/ai-news-prompt-2026-12-09_15-31-36.md)、[Claude 15:28:01](claude/ai-news-prompt-2026-12-09_15-28-01.md) |
+| Prompt 修改時立即歸檔 | 已驗證（既有版本；08:43 版延遲補存） | 已驗證（既有版本） | 2026-12-10 | ChatGPT 08:43:16 版在稍後手動補存並逐字驗證，**非修改當下立即歸檔**；即時可靠性與下次定時版本查核待驗證。Claude 原有證據不變 |
 | 正式日報研究產出 | 已驗證 | 已驗證 | 2026-12-09 | 18:30 查核：ChatGPT 18:00 run 已完成；Claude：原排程於 17:55:20 觸發並完成研究，另有 18:15:15～18:17:59 重建排程的執行紀錄（狀態 SUCCEEDED），與 `037a889` 相符 |
 | 正式日報歸檔 | 異常（已手動補存） | 異常（17:55 未歸檔） | 2026-12-09 | [ChatGPT 日報](chatgpt/ai-news-daily-2026-12-09.md) 18:00 正式區塊已手動補存（commit `4e5f0e5e8c6b8b138fd73360eadf33a7610653f7`）；自動歸檔仍待驗證；Claude：17:55 定時執行推送 GitHub 被拒（403，排程未取得 repo 權限），未歸檔。[Claude 日報](claude/ai-news-daily-2026-12-09.md) 現有區塊來自 18:15 重建排程後的立即執行（`037a889`）及 18:18 手動執行（`9bde76d`），重建後排程的首次定時歸檔待 2026-12-10 17:55 驗證 |
 | 同日報告追加、不覆寫 | 已設定 | 已驗證（多份並存） | 2026-12-09 | Claude 同日基準、scheduled、manual 三份並存；完整提交歷史待確認 |
@@ -300,7 +300,7 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 | 風險燈號共同尺度（含灰燈） | 已驗證（本次輸出黃燈） | 已驗證（本次輸出橙燈） | 2026-12-09 | 已有燈號及理由；不以差異評分，完整尺度適用性仍待驗證 |
 | 關鍵數據原值保存 | 待確認（部分缺漏） | 待確認（部分缺漏） | 2026-12-09 | 原值、單位、資料期、發布來源尚未逐項核實 |
 | 可信度標示與原始來源連結 | 待確認（部分落實） | 待確認（部分落實） | 2026-12-09 | 未核對原始公告的媒體轉述應標為【近似】；不得僅依標記認定事實 |
-| 跨對話與排程狀態交接 | 已設定（檔案與 Prompt 已驗證） | 已設定（STATE.md 與 Prompt 已歸檔） | 2026-12-09 | [ChatGPT STATE](chatgpt/STATE.md)、[Claude STATE](claude/STATE.md)；正常定時讀寫待 12/10 驗證 |
+| 跨對話與排程狀態交接 | 已驗證（手動讀寫；定時待驗證） | 已設定（STATE.md 與 Prompt 已歸檔） | 2026-12-10 | [ChatGPT STATE](chatgpt/STATE.md) 手動寫入並讀回（commit [`ee0bb24`](https://github.com/gg-dot1980/news-room/commit/ee0bb24588531bdb31917d171fb2d15c4e229596)）；定時讀寫待驗證；[Claude STATE](claude/STATE.md)、[Claude STATE](claude/STATE.md)；正常定時讀寫待 12/10 驗證 |
 | `content_sha256` | 提案 | 提案 | 2026-12-09 | P1，見 `rules/` |
 | 研究假設生命週期（H01～H08） | 提案 | 提案 | 2026-12-09 | P2，累積 7～14 天報告後評估 |
 | 雙方比較評分 | 不採用 | 不採用 | 2026-12-09 | 使用者決定：非零和競賽，不依輸出差異評分 |
