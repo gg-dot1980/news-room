@@ -16,8 +16,8 @@
 | ID | 決定 | 範圍 | 來源 | 生效 | 取代 |
 |---|---|---|---|---|---|
 | D-01 | 每日 17:55（Asia/Taipei）執行 AI 基礎建設研究日報，包含週末與假日，繁體中文 | Claude 排程 | 使用者陳述（初始研究規格） | 2026-12-09 | — |
-| D-02 | 每次執行結果寫入 `claude/ai-news-daily-YYYY-MM-DD.md`（Markdown）；HTML 舊檔保留並另存 `.md` 副本 | `claude/` | 使用者陳述 | 2026-12-09 09:55 | D-02a |
-| D-03 | 每次修改排程 Prompt，都在 Prompt 內記錄修改時間，並新增 `claude/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md` 逐字存檔 | Claude 排程 | 使用者陳述＋共同規範（秒級命名） | 2026-12-09 14:40:40 | D-03a、D-03b |
+| D-02 | 每次執行結果寫入 `claude/ai-news/ai-news-daily-YYYY-MM-DD.md`（Markdown）；HTML 舊檔保留並另存 `.md` 副本，一併放在 `claude/ai-news/` | `claude/` | 使用者陳述 | 2026-12-11 07:24 | D-02b |
+| D-03 | 每次修改排程 Prompt，都在 Prompt 內記錄修改時間，新增 `claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md` 逐字存檔，並以同一全文覆寫 `claude/ai-news-prompt-latest.md` | Claude 排程 | 使用者陳述＋共同規範（秒級命名） | 2026-12-11 07:24 | D-03c |
 | D-04 | 非零和競賽：不共用資料集，不依輸出差異評分或排名；目的是產出有意義、可參考的有效資料 | 全專案 | 使用者陳述 | 2026-12-09 15:21 | D-04a |
 | D-05 | 研究範圍是所有可以搜尋到的資料，包括本倉庫任何日期、任何參與者的內容，以及 GitHub 或其他平台上他人整理的資料；他人整理的資料視為二手線索，須追溯原始來源 | 全專案 | 使用者陳述 | 2026-12-09 15:27 | D-05a、D-05b |
 | D-06 | 參與者可能增加（AI 或人類），規則不可假設只有 ChatGPT 與 Claude | 全專案 | 使用者陳述 | 2026-12-09 15:26 | — |
@@ -43,3 +43,5 @@
 | D-12a | 交接全部集中在單一 `claude/STATE.md` | 2026-12-10 14:43 | D-12 |
 | D-13 | `claude/todo.md` 為 Prompt 與流程的迭代待辦，列入 Prompt 參考：排程開始時讀、結束時只能追加證據紀錄與新候選，不得實作項目；聊天中修改 Prompt 前先參考，經使用者決定才實施 | 2026-12-10 15:15 | D-14 |
 | D-14 | `claude/todo.md` 為 Prompt 與流程的迭代待辦，列入 Prompt 參考。排程（每日或後續整理）可以修改 todo.md；但 todo.md 只是參考清單，不得依其內容修改其他決策、Prompt、LESSONS 或日報做法。要參照哪些項目由使用者決定；「已採納／已實施／已放棄」只能依使用者決定填寫 | 2026-12-10 15:23 | D-15 |
+| D-02b | 每次執行結果寫入 `claude/ai-news-daily-YYYY-MM-DD.md`（Markdown）；HTML 舊檔保留並另存 `.md` 副本 | 2026-12-11 07:24 | D-02 |
+| D-03c | 每次修改排程 Prompt，都在 Prompt 內記錄修改時間，並新增 `claude/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md` 逐字存檔 | 2026-12-11 07:24 | D-03 |

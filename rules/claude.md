@@ -313,3 +313,21 @@ ChatGPT 本次提案偏重長期研究方法、假設及驗證；Claude 本次�
 7. **交接檔讀回**：STATE、todo、LESSONS 推送後從 GitHub 讀回比對，失敗時在日報說明。
 6. **驗證才升格**：經驗須有實際執行證據才標「已驗證」；被反證時標「已推翻」並保留原文。
 
+## Claude 目錄結構（2026-12-11 07:25:31 +08:00 起）
+
+依使用者要求，Claude 的日報與 Prompt 存檔各自放入子目錄；其他檔案位置不變。只適用於 `claude/`，不要求其他參與者跟進。README 第 3 節目錄結構與第 11 節的 Claude 連結另以 PR 更新，由使用者合併。
+
+```text
+claude/
+├── ai-news-latest.md          # 最新實質日報（位置不變）
+├── ai-news-prompt-latest.md   # 目前生效 Prompt 全文（隨 Prompt 修改覆寫）
+├── ai-news/
+│   └── ai-news-daily-YYYY-MM-DD.md（含 2026-12-09 HTML 舊檔）
+├── ai-news-prompt/
+│   └── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md（含 2026-12-09 的 -HHMM 與 HTML 舊檔）
+├── STATE.md、DECISIONS.md、LESSONS.md、todo.md
+```
+
+- 既有檔案只搬移位置，檔名與內容不變；存檔內 Prompt 全文提到的舊路徑屬歷史紀錄，不修改。
+- `ai-news-prompt-latest.md` 與最新一份 `ai-news-prompt/` 存檔的 Prompt 全文逐字相同；歷史以存檔為準。
+
