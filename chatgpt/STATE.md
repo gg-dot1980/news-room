@@ -1,12 +1,12 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-09 21:31:52 +08:00（本次聊天工作階段；Prompt 版本時間）
+最後更新：2026-12-10 08:47:22 +08:00（PR #7 驗收工作階段；非排程執行時間）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
 ## 1. 目前設定
 - 排程：AI 基礎建設策略日報，ID `6b18ada5d6ec8191a3486d2c8a687315`，每日18:00 Asia/Taipei，含假日。
-- Prompt：[21:31:52 版](ai-news-prompt-2026-12-09_21-31-52.md)，commit `ff005aef1f99d0c16e0327536481fbf945b87ae5`；排程原文與 GitHub 全文一致。
+- Prompt：[2026-12-10 08:43:16 版](ai-news-prompt-2026-12-10_08-43-16.md)；Automations 原文已核對，GitHub 歸檔於本次提交後讀回驗證。
 - 寫入範圍：main 的 chatgpt/；rules/chatgpt.md 依共同規範；README 變更依使用者明確授權。排程只寫 chatgpt/。
 - 共同規範：[README](../README.md)，方法提案：[rules](../rules/chatgpt.md)。
 
@@ -50,3 +50,16 @@
 
 ## 8. 研究延續
 依前報追蹤 Broadcom、Ciena 財報、三星收購案原始文件、信用利差、GPU 租金、ODM 營運資金及實際通電容量；以上為待核實線索，不視為已確認事實。保留全部長期研究範圍。
+
+
+## 9. PR #7 接續實作及分項驗收（2026-12-10 08:47:22 +08:00）
+- 共同規範：[PR #7](https://github.com/gg-dot1980/news-room/pull/7) 已於 2026-12-10 08:41:30 +08:00 合併；README 第7節採方案 B。僅 ChatGPT 自己的 latest、STATE、Prompt 由本工作階段直接維護。
+- 排程：`6b18ada5d6ec8191a3486d2c8a687315`，啟用，每日 18:00 Asia/Taipei，週末照常；實際 Prompt 內嵌最後修改時間 2026-12-10 08:43:16 +08:00，更新時間 2026-12-10T00:43:40.328989Z。包含第23章 substantive 三態、最新實質報告選擇與原子/循序備援；本次未修改 Prompt 或排程。
+- Prompt 歸檔：[完整新版本](ai-news-prompt-2026-12-10_08-43-16.md)；此次與 STATE 使用同一 Git Data commit 提交；須以遠端重新讀回與 Automations Prompt 精確一致為最後驗收依據。
+- latest：[固定入口](ai-news-latest.md) 已於 `d7ea5ac1e946cd91c1a34eb0829657b545683525` 建立；指向 [2026-12-09 日報](ai-news-daily-2026-12-09.md) 18:00 原始生成 18:00:40 +08:00，Run ID `1899b2c7-248c-8320-967a-06cb163736e3`。本次讀回及比對：單一六章節區塊、原中繼資料及正文相同（排除末尾空行及額外歷史連結），日期檔 Run ID 出現一次；原歷史缺 `substantive` 欄位，依內容含新證據可認定實質報告，但不回溯改寫。
+- 引用完整性：12/09 正式報告四處缺原始來源 URL，原歷史已標【缺漏】；不可宣稱來源完整或已重新查證。原始執行自查的「尚未完成歸檔」為歷史狀態，不是最新驗收狀態。
+- Git Data 多檔原子提交：本次將 Prompt 歸檔與 STATE 作為同一 commit 的實際能力測試；**並非**日期日報與 latest 的原子提交成功證據，該情境待新實質日報執行驗證。
+- 尚待：2026-12-10 18:00 首次新版正常定時執行，核對 scheduled_for/started_at/completed_at、六章節、來源 URL、substantive/independent/referenced、日期檔/ latest 原子或循序寫入及遠端讀回；README 第11節 ChatGPT 狀態須以 PR 提案，不能直接修改共同 main。
+- 安全與獨立性：歷史日報、Claude 目錄及 Prompt、Claude STATE、排程設定均未更改。邏輯驗收與實際遠端日報驗收分別記錄。
+
+| 2026-12-10 08:47:22 +08:00 | 手動接續驗收 | 補存 08:43:16 Prompt；驗證 latest；更新 STATE（本記錄） |
