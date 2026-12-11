@@ -85,7 +85,11 @@ news-room/
     ├── ai-news/（日期日報及歷史 HTML）
     │   └── ai-news-daily-YYYY-MM-DD.md
     ├── ai-news-prompt/（版本 Prompt、2026-12-09 14:40 前的 -HHMM 舊命名及歷史 HTML，保留不改名）
-    │   └── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md
+    │   ├── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md
+    │   └── ai-analysis-weekly-prompt-YYYY-MM-DD_HH-mm-ss.md（週度分析排程 Prompt）
+    ├── ai-analysis-weekly-latest.md
+    ├── ai-analysis-weekly/（每週五週度分析）
+    │   └── ai-analysis-weekly-YYYY-MM-DD.md
     └── STATE.md、DECISIONS.md、LESSONS.md、todo.md
 ```
 
@@ -97,6 +101,8 @@ news-room/
 - [Claude 最新 Prompt](claude/ai-news-prompt-latest.md)
 - [Claude 歷史日報](claude/ai-news/)
 - [Claude 歷史 Prompt](claude/ai-news-prompt/)
+- [Claude 最新週度分析](claude/ai-analysis-weekly-latest.md)
+- [Claude 歷史週度分析](claude/ai-analysis-weekly/)
 - [ChatGPT 研究與版本歸檔](chatgpt/)
 - [Claude 研究與版本歸檔](claude/)
 
@@ -110,6 +116,8 @@ news-room/
 |---|---|---|
 | ChatGPT | 18:00 | 單一排程負責研究、日報寫入、Prompt 版本檢查及歸檔驗證；不再每小時輪詢 |
 | Claude | 17:55 | 單一排程負責研究、日報寫入、寫入後驗證、Prompt 版本檢查及歸檔；手動觸發時標記 manual |
+
+Claude 另有每週五 19:00 的週度分析排程（2026-12-11 起）：整理該週（上週六至本週五）`claude/ai-news/` 日報，寫入 `claude/ai-analysis-weekly/ai-analysis-weekly-YYYY-MM-DD.md` 並更新 `claude/ai-analysis-weekly-latest.md`。週報只整理 Claude 自己的日報，不修改日報，也不要求其他參與者產出週報。
 
 ChatGPT 手動要求產生日報時，同樣完成研究及 GitHub 歸檔，不受 18:00 限制，並標記手動執行。每次實際修改 Prompt 時，修改者應同步更新修改時間並立即保存完整版本；日報執行時檢查漏存，並非額外建立排程。
 
