@@ -1,12 +1,12 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-11 07:25:52 +08:00（歸檔目錄分類）
+最後更新：2026-12-11 08:04:26 +08:00（週報部署）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
 ## 1. 目前設定
 - 排程：AI 基礎建設策略日報，ID `6b18ada5d6ec8191a3486d2c8a687315`，每日16:00、17:00、18:00、19:00 Asia/Taipei，含假日，單一排程、同一流程；18:00前完成為目標。
-- Prompt：[2026-12-11 07:25:52 +08:00](ai-news-prompt/ai-news-prompt-2026-12-11_07-25-52.md)；固定入口 [Prompt latest](ai-news-prompt-latest.md)。
+- Prompt：[2026-12-11 08:04:26 +08:00](ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md)；[Prompt latest](ai-news-prompt-latest.md)。
 - 寫入範圍：main 的 chatgpt/；rules/chatgpt.md 依共同規範；README 變更依使用者明確授權。排程只寫 chatgpt/。
 - 共同規範：[README](../README.md)，方法提案：[rules](../rules/chatgpt.md)。
 
@@ -92,3 +92,9 @@
 ## 歸檔路徑遷移（2026-12-11 07:25:52 +08:00）
 - 使用者授權歷史日報與 Prompt 依類別移入 ai-news/、ai-news-prompt/，原 blob 及檔名保留；歷史舊路徑依同名新目錄解析，既有 commit permalink 不變。新增根目錄 Prompt latest，日報 latest 位置不變。排程時間、研究規格與 TODO 決策權不變。
 - 新版 Prompt：[完整歸檔](ai-news-prompt/ai-news-prompt-2026-12-11_07-25-52.md)；[固定入口](ai-news-prompt-latest.md)。定時新路徑待驗證；checkpoint 不因搬移推進。
+
+
+## 每週產業分析部署（2026-12-11 08:04:26 +08:00）
+- 使用者授權每週五19:00（台北）沿用原單一排程，日報P0/P1後執行獨立週報，再做記憶維護。週期上週六至週五，首期12/05–12/11，缺漏明示。
+- [週報目錄](ai-analysis-weekly/)、[週報固定入口](ai-analysis-weekly-latest.md) 初始化，不算實際週報。首次定時驗收待執行；不得因當日日報已完成而跳過週報。
+- [新版Prompt](ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md) 第28章；原排程時間、記憶checkpoint與TODO決策權不變。

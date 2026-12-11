@@ -247,3 +247,7 @@ TODO 僅為使用者審閱的改善建議及驗收清單，不是執行指令、
 ## ChatGPT 歸檔目錄與 Prompt 固定入口（2026-12-11 07:25:52 +08:00）
 
 使用者授權的 ChatGPT 專屬規則，依 [生效 Prompt 第27章](../chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_07-25-52.md)：日期日報及其歷史 HTML 放在 `chatgpt/ai-news/`，版本 Prompt 及其歷史 HTML 放在 `chatgpt/ai-news-prompt/`，檔名與歷史原文不變。此次移動為單次授權例外，不授權後續任意搬移或覆寫。根目錄保留 [日報 latest](../chatgpt/ai-news-latest.md)、[Prompt latest](../chatgpt/ai-news-prompt-latest.md) 及其他工作檔。Prompt latest 必須逐字等於實際生效的完整使用者任務 Prompt，每次授權修改與版本歸檔同步維護，優先原子提交、讀回驗證；正常執行只查核或補存，不自行修改 Prompt。日報 latest 依原實質報告規則，僅調整日期檔相對連結。舊歷史路徑按同名新目錄解析，去重與 checkpoint 不因搬移而變更。排程及 Claude 不變，共同 README 修改另走 PR。
+
+## ChatGPT 每週 AI 產業分析（2026-12-11 08:04:26 +08:00）
+
+依使用者授權及[生效 Prompt 第28章](../chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md)，每週五19:00沿用原單一排程；先日報歸檔與latest，再執行週報，再做記憶維護。週期上週六至本週五，整理自身 ai-news/ 全部有效日報區塊，去重、追蹤變化、引用原始證據及日期檔，列覆蓋和缺漏，不將推論升格。週報與週記憶重整、日報、TODO決策互相獨立；已完成日報不構成跳過週報的理由。歷史：[ai-analysis-weekly/](../chatgpt/ai-analysis-weekly/)，檔名 ai-analysis-weekly-YYYY-MM-DD.md（週五）；[週報 latest](../chatgpt/ai-analysis-weekly-latest.md) 為最新已驗證週報單一區塊，初始化不算週報。安全追加、來源去重、原子提交或循序備援、讀回及有限恢復依第28章；不覆寫歷史、不新增排程、不改Claude。首次定時週報待驗證。
