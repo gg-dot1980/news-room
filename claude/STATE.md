@@ -9,7 +9,7 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-11 08:05:00 +08:00（聊天工作階段）
+- 最後更新：2026-12-11 18:05:00 +08:00（每日排程）
 
 ## 1. 目前設定
 
@@ -21,7 +21,7 @@
 | 生效中的 Prompt 版本 | 2026-12-11 07:25:31 +08:00（`claude/ai-news-prompt/ai-news-prompt-2026-12-11_07-25-31.md`；最新全文另見 `claude/ai-news-prompt-latest.md`） |
 | 日報檔 | `claude/ai-news/ai-news-daily-YYYY-MM-DD.md`，同日多次執行以 `---` 追加，不覆寫 |
 | Prompt 存檔 | `claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md`（含 2026-12-09 的 `-HHMM` 舊檔與 HTML 舊檔）；`claude/ai-news-prompt-latest.md` 為目前生效全文 |
-| 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-10 17:55 排程區塊，`ad3a72e`） |
+| 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-11 17:55 排程區塊，`79e12a6`） |
 | 共同規範 | 根目錄 `README.md`；Claude 的提案與內部流程說明在 `rules/claude.md` |
 | 記憶索引 | Claude 記憶 `/areas/news-room.md`（專案概要）、`/areas/ai-infra-daily.md`（每日研究摘要）；細節以 `claude/` 三份檔案為準 |
 
@@ -34,7 +34,7 @@
 | 2026-12-09 | 原排程推送 403（見 LESSONS L-01） | 已解決：2026-12-10 17:55 首次定時執行推送成功並讀回一致（`ad3a72e`） | 移至 LESSONS（L-01 已驗證）；下次執行若再 403 重新開啟 |
 | 2026-12-09 | `execution_type` 誤標（見 LESSONS L-02） | 部分驗證：12/10 17:55 依 list_triggers（`trig_01VDm7yvogvt319Y5wK3Zt2F` last_run session 與本工作階段一致）標為 `scheduled` | 待手動執行時確認標為 `manual` |
 | 2026-12-09 | 轉引數據被標為【正式】 | 12/10 符合：轉引數據均標【近似，轉引自…】，【正式】僅用於 Broadcom 財報新聞稿 | 繼續每次自我檢查 |
-| 2026-12-10 | 日期檔末行未附檔案網址與驗證結果（Prompt 步驟 5g）；交接檔讀回結果是否列在排程最終回覆，GitHub 上無法核實 | 待觀察 | 下次執行確認；Prompt「日報最後的驗證結果」措辭待使用者決定是否調整（交接檔在日報推送後才寫） |
+| 2026-12-10 | 日期檔末行未附檔案網址與驗證結果（Prompt 步驟 5g）；交接檔讀回結果是否列在排程最終回覆，GitHub 上無法核實 | 12/11 再次出現：日期檔推送前無法得知讀回結果，網址與驗證結果只列在排程最終回覆，日期檔未含 | Prompt「日報最後一行附網址與驗證結果」與「推送後才驗證」順序衝突，待使用者決定是否調整措辭 |
 
 ## 3. 待辦
 
@@ -51,10 +51,7 @@
 
 | 時間（+08:00） | 類型 | 結果 | 備註 |
 |---|---|---|---|
-| 2026-12-09 09:30 | 聊天 | 基準報告已發布 | HTML 與 `.md` 副本 |
-| 2026-12-09 10:00 | 手動排程 | 研究完成，推送 403 | 未發布 |
-| 2026-12-09 17:55 | 定時排程 | 研究完成，推送 403 | 未發布；摘要只存在記憶 |
-| 2026-12-09 18:15 | 重建排程後立即執行 | 已發布並驗證（`037a889`） | 被誤標 `scheduled` |
+| 2026-12-09 09:30～18:15（摘要） | 聊天／手動／定時 | 基準報告發布；10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`） | 見 LESSONS L-01、L-02 |
 | 2026-12-09 18:18 | 手動 | 已發布並驗證（`9bde76d`） | 無重大更新 |
 | 2026-12-09 21:27 | 聊天 | 建立 STATE；Prompt 加入讀寫 STATE 並修正 `execution_type` 規則 | |
 | 2026-12-10 08:41 | 聊天 | 建立 latest（`037a889` 區塊）；Prompt 加入 latest／`substantive` 規則 | |
@@ -67,6 +64,7 @@
 | 2026-12-10 18:30 | 聊天（查核排程） | 17:55 排程全部歸檔並讀回一致；交接檔 `ba2ef82`；README Claude 欄更新；ChatGPT 18:00 無新 commit | 本次 commit |
 | 2026-12-11 07:25 | 聊天 | 依使用者要求：日報移至 `claude/ai-news/`、Prompt 存檔移至 `claude/ai-news-prompt/`，新增 `claude/ai-news-prompt-latest.md`；Prompt 更新為 2026-12-11 07:25:31 版；README 目錄結構與連結另開 PR | |
 | 2026-12-11 08:05 | 聊天 | 依使用者要求新增週度分析排程（每週五 19:00）、`claude/ai-analysis-weekly/` 與 `claude/ai-analysis-weekly-latest.md`；週報 Prompt 08:04:14、08:05:00 兩版已存檔；README 另開 PR | |
+| 2026-12-11 17:55 | scheduled（依 list_triggers 確認） | 日報與 latest 同一 commit 推送並讀回一致；substantive: true；燈號橙維持；寫入新路徑 `claude/ai-news/`；Prompt 存檔與 prompt-latest 版本一致未改；交接檔另一 commit | `79e12a6`（日報＋latest） |
 
 ## 6. 流程變更紀錄
 
@@ -80,6 +78,6 @@
 | 2026-12-10 | todo.md 改為排程可修改、但只是參考清單（D-14，取代 D-13） | 使用者要求 | 下次排程有修改 todo 時，確認未依 todo 改變其他檔案或做法、未自行填寫採納類狀態 | 已驗證（未依 todo 改變做法；未填採納類狀態） |
 | 2026-12-10 | todo「驗證」與「決定」分欄，逾期改為提醒，補四條規則（D-15，取代 D-14） | 使用者要求（參考 ChatGPT `chatgpt/todo.md`） | 下次排程只填驗證欄與證據、未填決定欄、無新事實時未寫入 todo | 已驗證（只改 T-04 驗證欄為部分驗證，決定欄未動） |
 | 2026-12-10 | 交接檔推送後讀回驗證；todo 加預期效益／副作用（D-16） | 使用者要求（參考 `rules/chatgpt.md`） | 下次排程日報末尾是否列出交接檔讀回結果；新增 todo 項目是否附效益與副作用 | 部分驗證（交接檔在 GitHub 上與 commit 一致；排程是否實際讀回只見於排程回覆，無法從倉庫核實；未新增 todo 項目，效益／副作用欄未受測） |
-| 2026-12-11 | 日報、Prompt 存檔分別移入 `claude/ai-news/`、`claude/ai-news-prompt/`；新增 `claude/ai-news-prompt-latest.md`（D-02、D-03 更新） | 使用者要求 | 下次排程寫入新路徑、未在 `claude/` 根目錄產生日報或存檔；prompt-latest 與存檔一致 | 待驗證 |
+| 2026-12-11 | 日報、Prompt 存檔分別移入 `claude/ai-news/`、`claude/ai-news-prompt/`；新增 `claude/ai-news-prompt-latest.md`（D-02、D-03 更新） | 使用者要求 | 下次排程寫入新路徑、未在 `claude/` 根目錄產生日報或存檔；prompt-latest 與存檔一致 | 已驗證（12/11 17:55 排程寫入 `claude/ai-news/ai-news-daily-2026-12-11.md`，根目錄未新增日報；prompt-latest 版本 07:25:31 與存檔一致，`79e12a6`） |
 
 | 2026-12-11 | 新增週度分析排程與 `ai-analysis-weekly/`、`ai-analysis-weekly-latest.md`（D-17） | 使用者要求 | 2026-12-11 19:00 首次執行：週報與 latest 同 commit、讀回一致、未改動日報與 DECISIONS | 待驗證 |
