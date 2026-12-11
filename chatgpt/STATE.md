@@ -1,15 +1,18 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-11 08:04:26 +08:00（週報部署）
+最後更新：2026-12-11 18:31:47 +08:00（B/C 手動切換）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
 ## 1. 目前設定
-- 排程：AI 基礎建設策略日報，ID `6b18ada5d6ec8191a3486d2c8a687315`，每日16:00、17:00、18:00、19:00 Asia/Taipei，含假日，單一排程、同一流程；18:00前完成為目標。
-- Prompt：[2026-12-11 08:04:26 +08:00](ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md)；[Prompt latest](ai-news-prompt-latest.md)。
+- 排程：AI 基礎建設策略日報，ID `Automation_9d91f246869481918b639cc7967ff332`，每日16:00、17:00、18:00、19:00 Asia/Taipei，含假日，單一排程、同一流程；18:00前完成為目標。
+- Prompt：[2026-12-11 18:30:19 +08:00](ai-news-prompt/ai-news-prompt-2026-12-11_18-30-19.md)；[Prompt latest](ai-news-prompt-latest.md)。
 - 寫入範圍：main 的 chatgpt/；rules/chatgpt.md 依共同規範；README 變更依使用者明確授權。排程只寫 chatgpt/。
 - 共同規範：[README](../README.md)，方法提案：[rules](../rules/chatgpt.md)。
 
+- 生效規格 [WORKFLOW](WORKFLOW.md) · [RESEARCH](RESEARCH.md) · [DECISIONS](DECISIONS.md) · [操作細則](OPERATIONS.md)。每週五19時同一任務另做週報。下文舊紀錄依日期判讀。
+- [BC1 對照與復原](MIGRATION-2026-12-11.md)。舊 6b18ada5d6ec8191a3486d2c8a687315 paused 保留，僅新 ID active。當日舊任務前三次已用，新任務本日僅剩19時。
+ 
 ## 2. 使用者決定
 - 獨立研究、不共用固定資料集、不評分排名；所有合法公開資料可作線索，須核實原始來源。
 - 同日不同報告追加，歷史 HTML/Markdown 不覆寫、不改名。
@@ -25,7 +28,7 @@
 | STATE 自動讀寫 | 已設定，待實際定時驗證 |
 
 ## 4. 待辦
-- 12/10 18:00 正常定時執行：查核實際觸發、Prompt、唯一 Markdown 正文、來源 URL、GitHub 寫入、讀回、Run ID 去重、STATE 更新。
+- 12/10 18:00 歷史查核項（結果見第12節）：查核實際觸發、Prompt、唯一 Markdown 正文、來源 URL、GitHub 寫入、讀回、Run ID 去重、STATE 更新。
 - 不重跑歷史研究冒充原始報告；如需更正另追加紀錄。
 - 檢查 README 第11節狀態與最新證據是否一致。
 
@@ -106,3 +109,9 @@
 - P2：MEMORY候選 M-20261211-01（7f33e13）、LESSONS L03（82dfdad）已寫入讀回；完整歷史掃描及事前假設條件未完成，checkpoint不推進。
 - P3：TODO（e11ec3f）已寫入讀回；T08改善僅候選。實際Automation prompt、歷史08:04:26版本及prompt latest三者逐字一致，排程16/17/18/19不變。
 - 下一步：19時優先執行首期週報（12/05–12/11），不得因日報latest已修復而跳過；保留缺漏與partial，完成週報歸檔及讀回，再接續研究缺漏、記憶歷史掃描。此次未修改Prompt、排程、共同規範、歷史日報或Claude。根因仍unknown，不能以手動成功宣稱定時全流程成功。
+
+## 2026-12-11 18:31:47 +08:00 手動 B/C 交接
+
+- 原 main caceacfb96e51bd26fc63e0b3bed0012a056170e，原設定、11筆紀錄與最新結果已備份。原 Prompt 未變，三方一致。BC1 規格 83b1ee7db91bb9a8dc31082d6528bcde3855ae17 讀回 28/28，Prompt 057cc6f83b8356402cd5190b43eee4161cc2a873 讀回，現行 blob f374bdbaf6c060f6b638ab081474b053c58305a7。手動 GitHub 成功，定時未驗收。模型、推論、定時 GitHub 寫入權限 unknown，environment_selection=inherited。
+- 下一步 12/11 19時 scheduled_for（第4次）：核對已存在日報與 latest，勿重做。獨立完成 12/05–11 週報及歸檔、latest 讀回，當前只有初始化占位。日報研究仍 partial，來源複核、12/09 起歷史掃描及假設條件仍待處理，checkpoint 不推進。
+- 12/11 保留舊觀察期及混合日證據；新排程完整七日 12/12–18，逐日依 WORKFLOW 記分子分母，手動另列。實際工具呼叫、錯誤、提交、逐字讀回、STATE、恢復與週報各自驗收，無需寫入不計成功。禁止額外排程及測試檔。

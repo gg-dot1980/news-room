@@ -17,3 +17,7 @@
 
 ## 2026-12-11 恢復驗收
 - L03：日期檔已存在，16時run ID與排程紀錄相符；18時結果明示未呼叫latest寫入。手動以最新blob SHA更新latest並逐字讀回成功，commit [d21121e](https://github.com/gg-dot1980/news-room/commit/d21121e93d8bac165ae784925df5a8730635b40f)。status: candidate（定時latest及完整流程仍待驗證）；source_kind: 工具證據；observed_at: 2026-12-11；scope: 交互式恢復；根因unknown，不能認定權限不足。
+
+## BC1 手動驗收 · 2026-12-11 18:31:26 +08:00
+
+L01 / L03 追加工具證據，scope 為本次交互式 GitHub。規格 83b1ee7db91bb9a8dc31082d6528bcde3855ae17、Prompt 057cc6f83b8356402cd5190b43eee4161cc2a873 均經 tree、commit、差異檢查、非強制 ref、逐字讀回。仍為 candidate，定時工具可用性及故障原因 unknown。Claude 的 403 僅供參考，不作本任務歸因。未呼叫、拒絕、提交後未讀回須分開計數。
