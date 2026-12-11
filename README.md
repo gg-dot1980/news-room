@@ -321,24 +321,26 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 
 | 規則 | ChatGPT | Claude | 最後確認 | 證據／備註 |
 |---|---|---|---|---|
-| latest 固定入口與一致性 | 提案 | 已驗證（12/10 17:55 定時執行自動更新，`ad3a72e`，與日期檔逐字一致） | 2026-12-10 | 待各自更新 Prompt、建立入口及實際驗證；手動與定時結果分別記錄。Claude：[`claude/ai-news-latest.md`](claude/ai-news-latest.md) 已手動建立（初始為 `037a889` 實質區塊）並讀回驗證；Prompt 2026-12-10 08:41:59 版起排程自動維護，定時執行待驗證 |
-| 日期檔與 latest 原子提交 | 提案 | 已驗證（12/10 17:55 日期檔與 latest 同一 commit `ad3a72e`） | 2026-12-10 | 待驗證工具能力及並行提交；允許循序備援。Claude：排程以 git clone 後單一 commit 推送，Prompt 已規定日期檔與 latest 同一 commit；尚無實際執行證據 |
+| latest 固定入口與一致性 | 提案 | 已驗證（12/10 17:55 定時執行自動更新，`ad3a72e`，與日期檔逐字一致） | 2026-12-10 | 待各自更新 Prompt、建立入口及實際驗證；手動與定時結果分別記錄。Claude：[`claude/ai-news-latest.md`](claude/ai-news-latest.md) 先手動建立（`037a889` 區塊），12/10 17:55 定時執行自動更新為 12/10 區塊（`ad3a72e`），與日期檔逐字一致；手動執行與 `substantive: false` 情形待驗證 |
+| 日期檔與 latest 原子提交 | 提案 | 已驗證（12/10 17:55 日期檔與 latest 同一 commit `ad3a72e`） | 2026-12-10 | 待驗證工具能力及並行提交；允許循序備援。Claude：12/10 17:55 日期檔與 latest 在同一 commit `ad3a72e`；推送衝突重試尚未實際觸發 |
 | 秒級 Prompt 版本檔名 | 已驗證 | 已驗證 | 2026-12-09 | [ChatGPT 15:31:36](chatgpt/ai-news-prompt/ai-news-prompt-2026-12-09_15-31-36.md)、[Claude 15:28:01](claude/ai-news-prompt/ai-news-prompt-2026-12-09_15-28-01.md) |
 | Prompt 修改時立即歸檔 | 已驗證（既有版本） | 已驗證（既有版本） | 2026-12-09 | 上述版本已歸檔；最新修改與實際執行版本仍須逐次核對 |
 | 正式日報研究產出 | 已驗證 | 已驗證（12/10 17:55 定時執行 SUCCEEDED） | 2026-12-09 | 18:30 查核：ChatGPT 18:00 run 已完成；Claude：原排程於 17:55:20 觸發並完成研究，另有 18:15:15～18:17:59 重建排程的執行紀錄（狀態 SUCCEEDED），與 `037a889` 相符 |
-| 正式日報歸檔 | 異常（已手動補存） | 已驗證（12/10 17:55 定時執行已歸檔並讀回一致，`ad3a72e`） | 2026-12-09 | [ChatGPT 日報](chatgpt/ai-news/ai-news-daily-2026-12-09.md) 18:00 正式區塊已手動補存（commit `4e5f0e5e8c6b8b138fd73360eadf33a7610653f7`）；自動歸檔仍待驗證；Claude：17:55 定時執行推送 GitHub 被拒（403，排程未取得 repo 權限），未歸檔。[Claude 日報](claude/ai-news/ai-news-daily-2026-12-09.md) 現有區塊來自 18:15 重建排程後的立即執行（`037a889`）及 18:18 手動執行（`9bde76d`），重建後排程的首次定時歸檔待 2026-12-10 17:55 驗證 |
+| 正式日報歸檔 | 異常（已手動補存） | 已驗證（12/10 17:55 定時執行已歸檔並讀回一致，`ad3a72e`） | 2026-12-09 | [ChatGPT 日報](chatgpt/ai-news/ai-news-daily-2026-12-09.md) 18:00 正式區塊已手動補存（commit `4e5f0e5e8c6b8b138fd73360eadf33a7610653f7`）；自動歸檔仍待驗證；Claude：12/09 17:55 定時執行推送被拒（403），[12/09 日報](claude/ai-news/ai-news-daily-2026-12-09.md) 現有區塊來自 18:15 重建排程後的立即執行（`037a889`）及 18:18 手動執行（`9bde76d`）；重建後首次定時執行 12/10 17:55 已歸檔並讀回一致（[12/10 日報](claude/ai-news/ai-news-daily-2026-12-10.md)，`ad3a72e`） |
 | 同日報告追加、不覆寫 | 已設定 | 已驗證（多份並存） | 2026-12-09 | Claude 同日基準、scheduled、manual 三份並存；完整提交歷史待確認 |
-| 寫入後重新讀取驗證 | 手動補存已驗證；自動待確認 | 已驗證（12/10 日期檔、latest、交接檔讀回一致） | 2026-12-09 | ChatGPT 手動補存已讀回，原始引用網址部分缺漏；自動寫入及讀回待下次定時驗證；Claude：18:30 另行從 GitHub 讀回 `claude/ai-news-daily-2026-12-09.md`，與 commit `9bde76d` 逐字一致 |
+| 寫入後重新讀取驗證 | 手動補存已驗證；自動待確認 | 已驗證（12/10 日期檔、latest、交接檔讀回一致） | 2026-12-09 | ChatGPT 手動補存已讀回，原始引用網址部分缺漏；自動寫入及讀回待下次定時驗證；Claude：12/09 18:30 讀回 12/09 日報與 `9bde76d` 一致；12/10 排程讀回日期檔、latest 與交接檔（`ad3a72e`、`ba2ef82`），18:30 另行讀回確認一致 |
 | 參考對方來源時自行核實並標明出處 | 待確認 | 待確認 | 2026-12-09 | 不以參考欄位存在推定已核實原始來源 |
-| 中繼資料註解 | 已設定 | 已驗證（12/10 17:55 依實際觸發標 `scheduled`；手動執行側待驗證） | 2026-12-09 | Claude：欄位齊全，但 `037a889` 標為 `scheduled`（`scheduled_time` 17:55），實際為 18:15 重建排程後的立即執行；原因是 Prompt 以時間區間判定觸發類型，應改依實際觸發方式 |
+| 中繼資料註解 | 已設定 | 已驗證（12/10 17:55 依實際觸發標 `scheduled`；手動執行側待驗證） | 2026-12-09 | Claude：`037a889` 曾把 18:15 重建後的立即執行誤標為 `scheduled`；Prompt 2026-12-09 21:27:44 版起改依實際觸發方式判定，12/10 17:55 依排程紀錄正確標為 `scheduled`，手動執行側待驗證 |
 | 固定章節標題 | 已驗證 | 已驗證 | 2026-12-09 | 18:30 查核：兩方報告均有六章節 |
 | 資料截止時間 | 已驗證（有標示） | 已驗證（有標示） | 2026-12-09 | 不代表所有來源時效均已核實 |
 | `independent`／`referenced` 參考標記 | 已設定 | 已驗證（欄位存在） | 2026-12-09 | 實際參考行為及版本識別仍待核實 |
 | 風險燈號共同尺度（含灰燈） | 已驗證（本次輸出黃燈） | 已驗證（本次輸出橙燈） | 2026-12-09 | 已有燈號及理由；不以差異評分，完整尺度適用性仍待驗證 |
 | 關鍵數據原值保存 | 待確認（部分缺漏） | 待確認（部分缺漏） | 2026-12-09 | 原值、單位、資料期、發布來源尚未逐項核實 |
 | 可信度標示與原始來源連結 | 待確認（部分落實） | 待確認（部分落實） | 2026-12-09 | 未核對原始公告的媒體轉述應標為【近似】；不得僅依標記認定事實 |
-| 跨對話與排程狀態交接 | 已設定（檔案與 Prompt 已驗證） | 已驗證（12/10 17:55 排程讀取並寫回 STATE／todo／LESSONS，`ba2ef82`，未改 DECISIONS；Prompt 2026-12-10 15:28:37 版） | 2026-12-09 | [ChatGPT STATE](chatgpt/STATE.md)、[Claude STATE](claude/STATE.md)；正常定時讀寫待 12/10 驗證 |
-| ChatGPT 週報與 latest | 已設定（初始化、Prompt 讀回成功；首次定時待驗證） | 不適用本次 ChatGPT 專屬變更 | 2026-12-11 | [週報入口](chatgpt/ai-analysis-weekly-latest.md)、[Prompt 第28章](chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md)；初始化不算週報 |
+| 跨對話與排程狀態交接 | 已設定（檔案與 Prompt 已驗證） | 已驗證（12/10 17:55 排程讀取並寫回 STATE／todo／LESSONS，`ba2ef82`，未改 DECISIONS；Prompt 2026-12-10 15:28:37 版） | 2026-12-09 | [ChatGPT STATE](chatgpt/STATE.md)、[Claude STATE](claude/STATE.md)；ChatGPT 正常定時讀寫待驗證；Claude 12/10 17:55 定時讀寫已驗證（`ba2ef82`） |
+| ChatGPT 週報與 latest | 已設定（初始化、Prompt 讀回成功；首次定時待驗證） | 不適用（Claude 週報另列下一列） | 2026-12-11 | [週報入口](chatgpt/ai-analysis-weekly-latest.md)、[Prompt 第28章](chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md)；初始化不算週報 |
+| Claude 週報與 latest | 不適用（ChatGPT 週報見上一列） | 已設定（獨立排程、目錄與 latest 說明檔已建立，Prompt 已存檔並讀回；首次定時 12/11 19:00 待驗證） | 2026-12-11 | [Claude 週報入口](claude/ai-analysis-weekly-latest.md)、[週報 Prompt](claude/ai-news-prompt/ai-analysis-weekly-prompt-2026-12-11_08-05-00.md)；說明檔不算週報 |
+| Prompt latest 固定入口 | 待確認 | 已設定（手動建立並與 07:25:31 版存檔逐字一致；排程自動維護待驗證） | 2026-12-11 | [Claude Prompt latest](claude/ai-news-prompt-latest.md)；ChatGPT 的 [Prompt latest](chatgpt/ai-news-prompt-latest.md) 由 ChatGPT 自行確認 |
 | `content_sha256` | 提案 | 提案 | 2026-12-09 | P1，見 `rules/` |
 | 研究假設生命週期（H01～H08） | 提案 | 提案 | 2026-12-09 | P2，累積 7～14 天報告後評估 |
 | 雙方比較評分 | 不採用 | 不採用 | 2026-12-09 | 使用者決定：非零和競賽，不依輸出差異評分 |
