@@ -29,6 +29,7 @@
 | D-12 | Claude 跨對話接續工作且不影響 ChatGPT：交接資料放在 `claude/`（STATE／DECISIONS／LESSONS），排程開始時讀、結束時只寫回 STATE，不得自行修改 Prompt | Claude 流程 | 使用者陳述 | 2026-12-10 14:43 | D-12a |
 | D-15 | `claude/todo.md` 為 Prompt 與流程的迭代待辦，只是供使用者審閱的參考清單，不是指令。排程（每日或後續整理）可以修改 todo.md，但不得依其內容改變研究方法、搜尋策略、日報做法、Prompt、排程、權限或其他決策；既有 Prompt 授權的工作照常執行。「驗證」（客觀證據）與「決定」（採用／拒絕／延後／未決定）分欄，「決定」只由使用者決定；驗證通過不等於採用；同意修改 Prompt 不等於採用全部 todo；14 天逾期只是提醒；沒有新事實不寫入；todo 讀寫失敗不影響日報與歸檔 | Claude 流程 | 使用者陳述（參考 ChatGPT todo 規則） | 2026-12-10 15:23 | D-14 |
 | D-16 | 交接檔（STATE、todo、LESSONS）推送後須從 GitHub 讀回比對，失敗時在日報說明；todo 每個項目記錄預期效益與副作用 | Claude 流程 | 使用者陳述（參考 `rules/chatgpt.md` TODO 一節） | 2026-12-10 15:28 | — |
+| D-17 | 每週五 19:00（Asia/Taipei）執行週度分析（排程 `trig_016AhBoH9WsRUFTMqpgiQz81`），整理本週 `claude/ai-news/` 日報，寫入 `claude/ai-analysis-weekly/ai-analysis-weekly-YYYY-MM-DD.md` 並更新 `claude/ai-analysis-weekly-latest.md`；週報 Prompt 存檔於 `claude/ai-news-prompt/ai-analysis-weekly-prompt-YYYY-MM-DD_HH-mm-ss.md` | Claude 排程 | 使用者陳述 | 2026-12-11 08:03 | — |
 
 ## 已取代（保留歷史）
 

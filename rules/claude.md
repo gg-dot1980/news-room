@@ -321,13 +321,17 @@ ChatGPT 本次提案偏重長期研究方法、假設及驗證；Claude 本次�
 claude/
 ├── ai-news-latest.md          # 最新實質日報（位置不變）
 ├── ai-news-prompt-latest.md   # 目前生效 Prompt 全文（隨 Prompt 修改覆寫）
+├── ai-analysis-weekly-latest.md  # 最新週度分析（2026-12-11 起）
+├── ai-analysis-weekly/
+│   └── ai-analysis-weekly-YYYY-MM-DD.md（每週五 19:00 排程整理本週日報）
 ├── ai-news/
 │   └── ai-news-daily-YYYY-MM-DD.md（含 2026-12-09 HTML 舊檔）
 ├── ai-news-prompt/
-│   └── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md（含 2026-12-09 的 -HHMM 與 HTML 舊檔）
+│   ├── ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md（含 2026-12-09 的 -HHMM 與 HTML 舊檔）
+│   └── ai-analysis-weekly-prompt-YYYY-MM-DD_HH-mm-ss.md（週度分析排程 Prompt）
 ├── STATE.md、DECISIONS.md、LESSONS.md、todo.md
 ```
 
 - 既有檔案只搬移位置，檔名與內容不變；存檔內 Prompt 全文提到的舊路徑屬歷史紀錄，不修改。
 - `ai-news-prompt-latest.md` 與最新一份 `ai-news-prompt/` 存檔的 Prompt 全文逐字相同；歷史以存檔為準。
-
+- 週度分析（2026-12-11 起）：每週五 19:00 排程讀取本週（上週六至本週五）`ai-news/` 日報，合併重複事件、保留原標示與來源、列出缺漏日與更正；查證得到的新事實另標「週報補充」。週報不修改任何日報。
