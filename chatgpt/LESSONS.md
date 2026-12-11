@@ -21,3 +21,7 @@
 ## BC1 手動驗收 · 2026-12-11 18:31:26 +08:00
 
 L01 / L03 追加工具證據，scope 為本次交互式 GitHub。規格 83b1ee7db91bb9a8dc31082d6528bcde3855ae17、Prompt 057cc6f83b8356402cd5190b43eee4161cc2a873 均經 tree、commit、差異檢查、非強制 ref、逐字讀回。仍為 candidate，定時工具可用性及故障原因 unknown。Claude 的 403 僅供參考，不作本任務歸因。未呼叫、拒絕、提交後未讀回須分開計數。
+
+## 2026-12-11 19:00:41 +08:00｜L01、L03 定時樣本
+
+source_kind 工具證據，scope BC1 週報，run 6b3279d4-fd24-8333-ad41-21b5aee203a1。第一次透過 create_tree / create_commit / compare_commits / update_ref 非強制提交 [歷史與 latest](https://github.com/gg-dot1980/news-room/commit/342e07ceec32f63713d0f716653ba057481bd33d)，fetch_file 讀 main 兩檔逐字相符，六章，原文一次，重試0。candidate，僅一個定時週報樣本，日報兩檔已同步，無法測試日報寫入及失敗恢復，根因 unknown。有效期 unknown，supersedes none。另核實 12/11 日期檔原提交 06ebb985d3bff77c16269135d68c21e317b84a8d，原時段是否讀回 unknown。

@@ -11,3 +11,27 @@
 
 ## 2026-12-11 增量候選
 - M-20261211-01；kind: hypothesis；scope: Scale-across／情境E；claim: Ciena營收成長為廣域光網需求線索，不能證明離散式算力TCO優勢；source_kind: 原日報轉述及模型推論；source_ref: [12/11日報](ai-news/ai-news-daily-2026-12-11.md)，run 4168c193-dd04-8329-8fba-09fa1397ba8a，blob 025fa8acd3fae54db982f17f1e14cf4ec63bff25；原始URL：https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx；observed_at: 2026-12-11；valid_from/until: unknown；status: candidate；verification: 已讀歸檔，未獨立核實財報；限制及反證：非AI收入、跨站工作量及TCO缺漏；supersedes: none；last_verified: unknown；假設判斷：不足。完整歷史掃描未完成，不推進checkpoint。
+
+## 2026-12-11 首次掃描與前瞻條件
+
+2026-12-11 19:00:41 +08:00，source_snapshot 914b0a4cc685aab16dba6fdf7b6073b424ecb9ac。以下是研究假設的前瞻檢驗設計（source_kind 模型推論，candidate），僅適用此刻之後新增的可比樣本，不回溯套用。H01–08 定義沿用 [原表](../rules/chatgpt.md)，首次提出日 unknown，研究期 1–2 年、3–5 年，現均證據不足。每次檢查須保留分母、期間、反例及來源，無可比資料不判定。
+
+|ID|支持條件|反證或削弱條件|
+|---|---|---|
+|H01|同品質工作量成長超過單位工作效率及有效利用率改善，實際硬體需求增加|相同品質下效率及利用率吸收成長，所需硬體持平或減少|
+|H02|可比樣本中推論占實耗算力過半，另列工作量與支出|同口徑訓練仍占多數，推論支出增加僅來自單價|
+|H03|同批專案因確定供電不足損失的可用機時高於晶片交期造成的損失|已通電閒置且晶片交付是主要瓶頸|
+|H04|同 SLA、工作量、折舊下離散式每單位完整成本更低且資本回報不降|網路、冗餘與維運吃掉提前營運收益|
+|H05|付費節點扣除頻寬、算力、維運及資本成本後有可持續獨立收益|僅靠補貼或捆綁，滿載經濟性仍不成立|
+|H06|跨站支出與占同口徑基建支出比重同升|量增價跌、占比下降或成長全來自站內|
+|H07|實際工作量增長期間出現多家再融資失敗與違約傳導|同期償債、再融資正常且無擴散，削弱當期危機判斷|
+|H08|同產品組合下設計收入、絕對毛利及 ROIC 同升|僅轉售料件推高營收，毛利與 ROIC 未增|
+
+### 四區塊處理紀錄
+
+以下 observed_at / last_checked 為 2026-12-11 18:58 +08:00，valid_from/until unknown，supersedes none。研究線索 candidate、假設判斷不足。核對原始文件只驗證所列事實，未升格模型推論。
+
+- M-20261209-01｜[手動版](ai-news/ai-news-daily-2026-12-09.md) 首區塊、無正式 ID。scope D/E，source_kind 公司公告。採納 [CoreWeave](https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027) 融資安排及 [Cerebras](https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil) 部署協議事實。待驗證到款、通電、收費及 TCO，延期與攤薄為反例風險。媒體月營收未獨立覆核，不合計母子公司。
+- M-20261209-02｜同檔 1899b2c7-248c-8320-967a-06cb163736e3，scope D/F，source_kind 媒體轉述，四處原始 URL unknown。散熱收購、AI-RAN、越南專案及表後電源僅待驗證；不以規劃當通電或收入，不追造歷史網址。
+- M-20261210-01｜沿用原 ID，去重。source_kind [SEC 文件](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)，核對 FY26 Q4 營收、FCF 及 AI 半導體收入。ASIC 替代幅度仍缺 GPU 工作量分母，總市場擴張可解釋兩者同升。
+- M-20261211-01｜沿用原 ID，去重。source_kind [Ciena 財報](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx)、[8-K](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/cien-20261210.htm)。核對營收、指引、回購授權，另確認毛利影響約 3.4 個百分點以路由交換及舊款 6500 庫存為主；非 AI 產品與產品換代是替代解釋。原報告保留近似，週報另列新核實結果。週報不作獨立證據。
