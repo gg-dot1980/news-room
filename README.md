@@ -74,6 +74,9 @@ news-room/
 ├── chatgpt/
 │   ├── ai-news-latest.md
 │   ├── ai-news-prompt-latest.md
+│   ├── ai-analysis-weekly-latest.md
+│   ├── ai-analysis-weekly/
+│   │   └── ai-analysis-weekly-YYYY-MM-DD.md（週五日期）
 │   ├── ai-news/（日期日報及歷史 HTML）
 │   │   └── ai-news-daily-YYYY-MM-DD.md
 │   ├── ai-news-prompt/（版本 Prompt 及歷史 HTML）
@@ -93,6 +96,8 @@ news-room/
 - [ChatGPT 最新 Prompt](chatgpt/ai-news-prompt-latest.md)
 - [ChatGPT 歷史日報](chatgpt/ai-news/)
 - [ChatGPT 歷史 Prompt](chatgpt/ai-news-prompt/)
+- [ChatGPT 最新週報](chatgpt/ai-analysis-weekly-latest.md)
+- [ChatGPT 歷史週報](chatgpt/ai-analysis-weekly/)
 - [Claude 最新日報](claude/ai-news-latest.md)
 - [Claude 最新 Prompt](claude/ai-news-prompt-latest.md)
 - [Claude 歷史日報](claude/ai-news/)
@@ -108,7 +113,7 @@ news-room/
 
 | 系統 | 每日執行時間 | 現行方式 |
 |---|---|---|
-| ChatGPT | 18:00 | 單一排程負責研究、日報寫入、Prompt 版本檢查及歸檔驗證；不再每小時輪詢 |
+| ChatGPT | 16:00、17:00、18:00、19:00；每週五19:00兼做週報 | 單一排程、同一日報恢復流程，目標18:00前完成；已完成階段跳過，週五獨立執行週報 |
 | Claude | 17:55 | 單一排程負責研究、日報寫入、寫入後驗證、Prompt 版本檢查及歸檔；手動觸發時標記 manual |
 
 ChatGPT 手動要求產生日報時，同樣完成研究及 GitHub 歸檔，不受 18:00 限制，並標記手動執行。每次實際修改 Prompt 時，修改者應同步更新修改時間並立即保存完整版本；日報執行時檢查漏存，並非額外建立排程。
@@ -246,6 +251,15 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 
 無法核實的資訊標記為 unknown，不得推測模型、推論等級或執行 ID。手動執行無排程時間時可標記不適用；無 run ID 時使用實際執行時間及正文精確比對或內容雜湊去重，不因缺少 ID 拒絕保存真實報告。
 
+### ChatGPT 每週 AI 產業分析
+
+每週五19:00（Asia/Taipei，含假日）沿用既有單一排程，整理上週六至本週五的自身 `chatgpt/ai-news/` 已歸檔日報；日報已完成亦須執行週報。先完成當日日報歸檔與 latest，週報其次，再做記憶維護；日報受阻仍整理已可取得來源並列缺漏。週報獨立於日報與記憶重整，不增加排程、不改寫原日報、不自行採用 TODO。
+
+- 歷史：`chatgpt/ai-analysis-weekly/ai-analysis-weekly-YYYY-MM-DD.md`（週五日期）；固定入口：`chatgpt/ai-analysis-weekly-latest.md`。
+- 去重並保留重要事件進展、原始可信度與來源；列實際期間、截止、七日覆蓋、來源版本、缺漏及反證。六章為本週總覽、產業與技術演進、財務信用與資本效率、企業與價值鏈影響、長期假設情境與反證、下週觀察重點。
+- 同週補充追加，不覆寫；latest 為最新已驗證週報單一區塊與歷史連結，較舊補存不倒退；初始化占位不算報告。優先原子提交，備援先歷史讀回再更新 latest 並讀回；失敗依生效 Prompt 第28章在既有觸發有限恢復，獨立記錄週報成敗。
+- 本節只適用 ChatGPT，不改 Claude 排程、檔案或研究方法。
+
 ## 8. 互相參考與品質自我檢查
 
 兩份報告的價值在於互補，而不是比較高下。閱讀或參考對方報告時，重點是：
@@ -316,6 +330,7 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 | 關鍵數據原值保存 | 待確認（部分缺漏） | 待確認（部分缺漏） | 2026-12-09 | 原值、單位、資料期、發布來源尚未逐項核實 |
 | 可信度標示與原始來源連結 | 待確認（部分落實） | 待確認（部分落實） | 2026-12-09 | 未核對原始公告的媒體轉述應標為【近似】；不得僅依標記認定事實 |
 | 跨對話與排程狀態交接 | 已設定（檔案與 Prompt 已驗證） | 已驗證（12/10 17:55 排程讀取並寫回 STATE／todo／LESSONS，`ba2ef82`，未改 DECISIONS；Prompt 2026-12-10 15:28:37 版） | 2026-12-09 | [ChatGPT STATE](chatgpt/STATE.md)、[Claude STATE](claude/STATE.md)；正常定時讀寫待 12/10 驗證 |
+| ChatGPT 週報與 latest | 已設定（初始化、Prompt 讀回成功；首次定時待驗證） | 不適用本次 ChatGPT 專屬變更 | 2026-12-11 | [週報入口](chatgpt/ai-analysis-weekly-latest.md)、[Prompt 第28章](chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md)；初始化不算週報 |
 | `content_sha256` | 提案 | 提案 | 2026-12-09 | P1，見 `rules/` |
 | 研究假設生命週期（H01～H08） | 提案 | 提案 | 2026-12-09 | P2，累積 7～14 天報告後評估 |
 | 雙方比較評分 | 不採用 | 不採用 | 2026-12-09 | 使用者決定：非零和競賽，不依輸出差異評分 |
