@@ -35,3 +35,8 @@
 - M-20261209-02｜同檔 1899b2c7-248c-8320-967a-06cb163736e3，scope D/F，source_kind 媒體轉述，四處原始 URL unknown。散熱收購、AI-RAN、越南專案及表後電源僅待驗證；不以規劃當通電或收入，不追造歷史網址。
 - M-20261210-01｜沿用原 ID，去重。source_kind [SEC 文件](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)，核對 FY26 Q4 營收、FCF 及 AI 半導體收入。ASIC 替代幅度仍缺 GPU 工作量分母，總市場擴張可解釋兩者同升。
 - M-20261211-01｜沿用原 ID，去重。source_kind [Ciena 財報](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx)、[8-K](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/cien-20261210.htm)。核對營收、指引、回購授權，另確認毛利影響約 3.4 個百分點以路由交換及舊款 6500 庫存為主；非 AI 產品與產品換代是替代解釋。原報告保留近似，週報另列新核實結果。週報不作獨立證據。
+
+## 12/12 增量證據
+
+- M-20261212-01｜scope H07/D，source_kind 監管文件。[日報](ai-news/ai-news-daily-2026-12-12.md)，run 0d91935a-cc20-832f-89ba-cd4b57db96de，commit 50baf159a99e827b74458ce39ca40fe06bcf1a59，observed_at 2026-12-12 16:03:26 +08:00。12/09 股權交割淨額 US$2,960.4m 經 [SEC](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm) 核實。事實 verified，valid_from 2026-12-09，valid_until unknown。假設仍不足，利差、可動用借款與回款待驗；削弱近期斷鏈判斷，無法推及全產業。supersedes none，補充 M-20261209-01。last_verified 2026-12-12。
+- M-20261212-02｜scope H03/H04，source_kind 電網營運機構。[日報](ai-news/ai-news-daily-2026-12-12.md)，run 0d91935a-cc20-832f-89ba-cd4b57db96de，commit 50baf159a99e827b74458ce39ca40fe06bcf1a59，observed_at 2026-12-12 16:03:26 +08:00。429 場址申請 177.4 GW，425 場址逐年尖峰有值；核對 [ERCOT](https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf)。事實 verified，樣本期 2026-09–10，valid_until unknown。實體瓶頸與跨站 TCO 假設 candidate，證據不足。若通電如期且網路或晶片主導等待，將削弱電力瓶頸解釋。supersedes none，last_verified 2026-12-12。
