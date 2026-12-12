@@ -9,7 +9,7 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-11 19:15:00 +08:00（週度分析排程）
+- 最後更新：2026-12-12 18:06:00 +08:00（每日排程）
 
 ## 1. 目前設定
 
@@ -21,7 +21,7 @@
 | 生效中的 Prompt 版本 | 2026-12-11 07:25:31 +08:00（`claude/ai-news-prompt/ai-news-prompt-2026-12-11_07-25-31.md`；最新全文另見 `claude/ai-news-prompt-latest.md`） |
 | 日報檔 | `claude/ai-news/ai-news-daily-YYYY-MM-DD.md`，同日多次執行以 `---` 追加，不覆寫 |
 | Prompt 存檔 | `claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md`（含 2026-12-09 的 `-HHMM` 舊檔與 HTML 舊檔）；`claude/ai-news-prompt-latest.md` 為目前生效全文 |
-| 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-11 17:55 排程區塊，`79e12a6`） |
+| 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-12 17:55 排程區塊，`c655ac4`） |
 | 共同規範 | 根目錄 `README.md`；Claude 的提案與內部流程說明在 `rules/claude.md` |
 | 記憶索引 | Claude 記憶 `/areas/news-room.md`（專案概要）、`/areas/ai-infra-daily.md`（每日研究摘要）；細節以 `claude/` 三份檔案為準 |
 
@@ -34,7 +34,7 @@
 | 2026-12-09 | 原排程推送 403（見 LESSONS L-01） | 已解決：2026-12-10 17:55 首次定時執行推送成功並讀回一致（`ad3a72e`） | 移至 LESSONS（L-01 已驗證）；下次執行若再 403 重新開啟 |
 | 2026-12-09 | `execution_type` 誤標（見 LESSONS L-02） | 部分驗證：12/10 17:55 依 list_triggers（`trig_01VDm7yvogvt319Y5wK3Zt2F` last_run session 與本工作階段一致）標為 `scheduled` | 待手動執行時確認標為 `manual` |
 | 2026-12-09 | 轉引數據被標為【正式】 | 12/10 符合：轉引數據均標【近似，轉引自…】，【正式】僅用於 Broadcom 財報新聞稿 | 繼續每次自我檢查 |
-| 2026-12-10 | 日期檔末行未附檔案網址與驗證結果（Prompt 步驟 5g）；交接檔讀回結果是否列在排程最終回覆，GitHub 上無法核實 | 12/11 再次出現：日期檔推送前無法得知讀回結果，網址與驗證結果只列在排程最終回覆，日期檔未含 | Prompt「日報最後一行附網址與驗證結果」與「推送後才驗證」順序衝突，待使用者決定是否調整措辭。2026-12-11 週報 Prompt 步驟 3 有同樣問題：週報末行只能寫「推送後讀回驗證，結果見排程回覆與 STATE」，實際結果記在本檔執行紀錄（`7a655bd` 讀回一致） |
+| 2026-12-10 | 日期檔末行未附檔案網址與驗證結果（Prompt 步驟 5g）；交接檔讀回結果是否列在排程最終回覆，GitHub 上無法核實 | 12/11 再次出現：日期檔推送前無法得知讀回結果，網址與驗證結果只列在排程最終回覆，日期檔未含 | Prompt「日報最後一行附網址與驗證結果」與「推送後才驗證」順序衝突，待使用者決定是否調整措辭。2026-12-11 週報 Prompt 步驟 3 有同樣問題：週報末行只能寫「推送後讀回驗證，結果見排程回覆與 STATE」，實際結果記在本檔執行紀錄（`7a655bd` 讀回一致）。12/12 日報末行改寫為「網址＋推送前無法得知讀回結果、結果見排程回覆與 STATE」，照實說明，未變更做法 |
 | 2026-12-11 | 首份週報檢查 12/09 日報時看到：12/09 區塊無 `substantive` 欄（該規則 12/10 才生效）、09:30 基準報告無中繼資料；18:15 區塊的「【正式：事件經媒體報導】」「【正式數值轉引自 Baxtel】」（已列 LESSONS 重大失敗） | 週報引用時視為【近似】並在 06 節揭露；原日報依規則不改 | 無需處理；供使用者知悉 |
 
 ## 3. 待辦
@@ -66,6 +66,7 @@
 | 2026-12-11 08:05 | 聊天 | 依使用者要求新增週度分析排程（每週五 19:00）、`claude/ai-analysis-weekly/` 與 `claude/ai-analysis-weekly-latest.md`；週報 Prompt 08:04:14、08:05:00 兩版已存檔；README 另開 PR | |
 | 2026-12-11 17:55 | scheduled（依 list_triggers 確認） | 日報與 latest 同一 commit 推送並讀回一致；substantive: true；燈號橙維持；寫入新路徑 `claude/ai-news/`；Prompt 存檔與 prompt-latest 版本一致未改；交接檔另一 commit | `79e12a6`（日報＋latest） |
 | 2026-12-11 19:06 | weekly-scheduled（依 list_triggers 確認；排程 19:00、實際 19:06 觸發） | 首份週報（2026-12-05～12-11，納入 5 個日報區塊，12/05～12/08 列缺漏）與 weekly-latest 同一 commit 推送並讀回一致；substantive: true；本週結論燈號橙；週報 Prompt 存檔已存在未改 | `7a655bd`（週報＋weekly-latest）；交接檔另一 commit |
+| 2026-12-12 17:55 | scheduled（依 list_triggers 確認） | 日報與 latest 同一 commit 推送並讀回一致（日期檔、latest 逐字比對；latest 區塊與日期檔一致）；substantive: true；燈號橙維持；Prompt 存檔與 prompt-latest 版本一致未改；independent: true（未讀其他參與者報告）；交接檔另一 commit | `c655ac4`（日報＋latest） |
 
 ## 6. 流程變更紀錄
 
