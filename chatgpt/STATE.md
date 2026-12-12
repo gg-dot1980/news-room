@@ -133,3 +133,7 @@
 - 研究已交付六章，截止16:02，來源涵蓋 ERCOT、SEC、公司公告；12季、租金及利差證據 partial。首次產出 2026-12-12 16:03:26，日期與 latest 原子提交 50baf159a99e827b74458ce39ca40fe06bcf1a59 16:03:27。create_tree / create_commit / compare_commits / update_ref（非force、expected SHA）及 fetch_file main 全文逐字驗證，日期 blob 441a150670392b39313b22215285b02dceebeed0、latest 1e4b70ab8e9a4e024b783709b1afecf6beafaf4f；六標題、metadata、URL、ID一次、歷史連結通過。
 - MEMORY、LESSONS、todo 提交 ed0f42fbae6ffb0b565ef188c2dd52f9554f9239，同法讀回3/3。checkpoint 在前次4區塊基礎上追加12/12上述日期 blob 與run，M-20261212-01/02，先前來源識別保留，週/月未到期。Prompt 三方逐字一致。STATE 自身提交由 run 結果記錄，下次回填實際結束與總耗時。
 - 18點前可用日報1/1、日期歸檔1/1、首輪歸檔1/1、日報寫入讀回2/2檔、latest 正確1/1。全面研究仍有明示缺漏；18及19時輪後全完成率待當輪。自動恢復 N/A（0件），人工介入0、重複研究與歸檔0、寫入錯誤0、應寫未呼叫0、重試0。首次查詢未建檔404屬預期。Token/資源用量 unknown。下次先核對遠端；若有可驗證且重要的新資料可補充，無新增或待修則跳過，已交付正文不重發。
+
+## 2026-12-12 第二輪核對
+
+首輪結束 16:04:52.668 +08:00，從開始至結束 245.157 秒；首輪 STATE 提交 dc58a7efc3da7c5f5e1cae5e89a8330d6aa6ae14，blob 295c3bf8f6593723cc0602f386e46628ddbf48d3 已讀回。本輪 3b331a0d-59f4-832f-bdb2-63bdda09036d，scheduled_for 17:00，實際開始 16:57:45.055 +08:00。日期檔與 latest 全文及歷史連結一致，週報兩檔亦一致，Prompt 三方相符。報告 no-change，新增需恢復件 0，故本輪報告寫入與恢復成功率分母均為 0；首次樣本及研究缺漏依前段。僅補入新取得之實際耗時，資源用量 unknown。下一既有時段核對18時驗收。
