@@ -29,3 +29,7 @@ source_kind 工具證據，scope BC1 週報，run 6b3279d4-fd24-8333-ad41-21b5ae
 ## 2026-12-12 定時日報實證
 
 L01/L03，source_kind 工具證據。[日報](ai-news/ai-news-daily-2026-12-12.md)，run 0d91935a-cc20-832f-89ba-cd4b57db96de，commit 50baf159a99e827b74458ce39ca40fe06bcf1a59，observed_at 2026-12-12 16:03:26 +08:00。首次定時日報與 latest 同一原子提交，main 讀回全文、六章、原始網址、Run ID 單一及歷史連結相符。這是首個 BC1 日報樣本，週報另有獨立樣本。失敗後恢復尚無事件，7日成功率待累積。valid_until unknown。
+
+## 2026-12-13 · [日報](ai-news/ai-news-daily-2026-12-13.md)，run 50bd764b-b054-8327-bb8e-774e5c9ad456，commit 6e573adf1854840dd0debb5991075d3e2865f4bb，observed_at 2026-12-13 16:01:41 +08:00
+
+L01/L03，source_kind 工具證據。第二個獨立定時日報樣本，日期與入口原子提交後 main 逐字相符、六章、來源與 ID 單一。僅核實兩次成功路徑，未驗證失敗後續修。valid_from / last_verified 2026-12-13，valid_until unknown，supersedes none。穩定性仍 candidate。

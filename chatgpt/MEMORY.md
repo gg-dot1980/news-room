@@ -40,3 +40,10 @@
 
 - M-20261212-01｜scope H07/D，source_kind 監管文件。[日報](ai-news/ai-news-daily-2026-12-12.md)，run 0d91935a-cc20-832f-89ba-cd4b57db96de，commit 50baf159a99e827b74458ce39ca40fe06bcf1a59，observed_at 2026-12-12 16:03:26 +08:00。12/09 股權交割淨額 US$2,960.4m 經 [SEC](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm) 核實。事實 verified，valid_from 2026-12-09，valid_until unknown。假設仍不足，利差、可動用借款與回款待驗；削弱近期斷鏈判斷，無法推及全產業。supersedes none，補充 M-20261209-01。last_verified 2026-12-12。
 - M-20261212-02｜scope H03/H04，source_kind 電網營運機構。[日報](ai-news/ai-news-daily-2026-12-12.md)，run 0d91935a-cc20-832f-89ba-cd4b57db96de，commit 50baf159a99e827b74458ce39ca40fe06bcf1a59，observed_at 2026-12-12 16:03:26 +08:00。429 場址申請 177.4 GW，425 場址逐年尖峰有值；核對 [ERCOT](https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf)。事實 verified，樣本期 2026-09–10，valid_until unknown。實體瓶頸與跨站 TCO 假設 candidate，證據不足。若通電如期且網路或晶片主導等待，將削弱電力瓶頸解釋。supersedes none，last_verified 2026-12-12。
+
+## 2026-12-13 · [日報](ai-news/ai-news-daily-2026-12-13.md)，run 50bd764b-b054-8327-bb8e-774e5c9ad456，commit 6e573adf1854840dd0debb5991075d3e2865f4bb，observed_at 2026-12-13 16:01:41 +08:00
+
+last_verified 2026-12-13，valid_until unknown，supersedes none。事實與推論分列。
+- M-20261213-01｜Q13/D，source_kind 監管申報，valid_from 2026-09-11。[Oracle 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm) 現金流與附註核實 FY27 Q1（截至8月底）OCF、含重大融資成分預收增量、Capex 各 23,103、11,363、28,499 百萬美元，事實 verified。扣除單項預收後覆蓋率由81.1%降至41.2%僅為敏感度。資金壓力延續假設 candidate，單季不能外推。
+- M-20261213-02｜Q12/D，source_kind [FTSE Russell 圖9](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/market-insights/asset-allocation/asset-allocation-insights-december-2026.pdf#page=6)，valid_from 2026-11-30。報告近似值 verified 僅指文字核對，Oracle 7–10年相對其他 BBB 的 OAS 溢價約240bp，非當日利差或違約率。D 局部支持，流動性、供給亦可解釋。未來兩季若上項扣預收覆蓋率回升且溢價收窄則削弱。傳導假設 candidate。
+- M-20261213-03｜Q10，source_kind [智邦公司公告索引](https://www.accton.com/tw/accton-nov-2026-sales-revenue-report/)、[月表索引](https://www.accton.com/monthly-merge/)，valid_from 2026-12-07。11月合併營收年增106.61% candidate；原頁工具未能開啟，同源不升格。待原文核對，產品組合與應收天數可能削弱出貨與現金轉換推論。
