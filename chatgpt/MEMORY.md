@@ -53,3 +53,9 @@ last_verified 2026-12-13，valid_until unknown，supersedes none。事實與推�
 last_verified 2026-12-14，valid_until unknown，supersedes none。補充 M-20261211-01。
 - M-20261214-01｜Q9/Q13，事實 verified，source_kind [SEC 10-K](https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm)，valid_from 2026-12-11。FY26 光網增約14億美元、前五客戶57%。現金流量表核對 OCF 943882 減 Capex 259797 得684085千美元，年增2.8%。另有一年內到期無息融資120000千美元，屬投資流出。跨站需求支持有限，長途等產品混合。現金壓力持續假設 candidate，若未來兩季現金流率回升、融資按期收回則削弱。
 - M-20261214-02｜Q12/D，source_kind [FT 媒體估計](https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7)，valid_from 2026-12-14 台北。交易額 US$232bn 為公開摘要，candidate，無逐項分母且非餘額。待比對清償、展期及殘值，尚不足以推論違約。
+
+## 2026-12-15 · [日報](ai-news/ai-news-daily-2026-12-15.md)，run 16301e41-f160-832b-b047-c934b48df9a1，commit 47f30a1446d6456745aa9aa01c68b3ff679168c9，observed_at 2026-12-15 16:00:06 +08:00
+
+last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，supersedes none。
+- M-20261215-01｜Q3/Q12/D，事實 verified，source_kind [SEC 8-K §1.01](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm)。12/10 簽 CPU 約 US$7.9bn，各批驗收起 84 月，延誤有折扣與條件取消。核對原文及估算 2.3bn × (50%+40%)=2.07bn，2027Q2 末首批約45%容量。非實績。墊款壓力為模型推論 candidate，查預收覆蓋、準時驗收及 OCF 反證。
+- M-20261215-02｜Q6/Q7/Q8/E，source_kind [公司附件99.1](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm)。核對雲服務另逾 US$750m，Q3 期末流動資產指定三項 US$5.1bn。與 8-K 同源。CDN 承接算力合約有支持，分散部署與可持續獲利仍 candidate，若少數中心集中交付則不支持小站優勢，待站點、利用率及合約毛利。
