@@ -9,7 +9,7 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-15 18:05:00 +08:00（每日排程）
+- 最後更新：2026-12-16 18:05:00 +08:00（每日排程）
 
 ## 1. 目前設定
 
@@ -21,7 +21,7 @@
 | 生效中的 Prompt 版本 | 2026-12-11 07:25:31 +08:00（`claude/ai-news-prompt/ai-news-prompt-2026-12-11_07-25-31.md`；最新全文另見 `claude/ai-news-prompt-latest.md`） |
 | 日報檔 | `claude/ai-news/ai-news-daily-YYYY-MM-DD.md`，同日多次執行以 `---` 追加，不覆寫 |
 | Prompt 存檔 | `claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md`（含 2026-12-09 的 `-HHMM` 舊檔與 HTML 舊檔）；`claude/ai-news-prompt-latest.md` 為目前生效全文 |
-| 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-15 17:55 排程區塊，`7c9c482`） |
+| 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-16 17:55 排程區塊，`72015f7`） |
 | 共同規範 | 根目錄 `README.md`；Claude 的提案與內部流程說明在 `rules/claude.md` |
 | 記憶索引 | Claude 記憶 `/areas/news-room.md`（專案概要）、`/areas/ai-infra-daily.md`（每日研究摘要）；細節以 `claude/` 三份檔案為準 |
 
@@ -52,8 +52,7 @@
 
 | 時間（+08:00） | 類型 | 結果 | 備註 |
 |---|---|---|---|
-| 2026-12-09 09:30～2026-12-10 14:45（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`） | 見 LESSONS L-01、L-02 |
-| 2026-12-10 15:09 | 聊天 | 新增 `claude/todo.md`（與 ChatGPT 實作比較結論、T-01～T-07）；Prompt 更新為 2026-12-10 15:09:54 版，排程讀 todo 並記錄相關證據；2026-12-10 15:10:15 版修正步驟 0 文字 | `d61a0e3`、`970099e` |
+| 2026-12-09 09:30～2026-12-10 15:10（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`）；15:09～15:10 新增 `claude/todo.md`、Prompt 15:09:54／15:10:15 版（`d61a0e3`、`970099e`） | 見 LESSONS L-01、L-02 |
 | 2026-12-10 15:15 | 聊天 | 依使用者決定（D-14）：排程可修改 todo.md，但 todo 只是參考清單、不得據以改其他決策；Prompt 更新為 2026-12-10 15:15:42 版 | `8a456ea` |
 | 2026-12-10 15:24 | 聊天 | 依使用者決定（D-15）參考 ChatGPT todo 規則：「驗證」「決定」分欄、逾期只是提醒、驗證不等於採用、無新事實不寫入；Prompt 更新為 2026-12-10 15:24:21 版 | `177412e` |
 | 2026-12-10 15:28 | 聊天 | 依使用者決定（D-16）：交接檔推送後讀回驗證；todo 加「預期效益／副作用」欄；Prompt 更新為 2026-12-10 15:28:37 版 | |
@@ -67,6 +66,7 @@
 | 2026-12-13 17:55 | scheduled（依 list_triggers 確認，17:55:34 觸發） | 首次推送因 ChatGPT 同時提交（`d921759`）被拒，fetch＋rebase 後第一次重試成功；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；更正 12/11 Hawley「擬提」為已提出；補收錄 WSJ 12/3 OpenAI 營收報導；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `f6c3cf7`（日報＋latest） |
 | 2026-12-14 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送因 ChatGPT 同時提交（`bfc7e6b`）被拒，fetch＋rebase 後第一次重試成功；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；補收錄三星收購 Modexus（12/8～12/10 宣布）；Oracle FQ2 於本次截止後才公布；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `0abb0d1`（日報＋latest） |
 | 2026-12-15 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Oracle FQ2 FY27（前報待觀察項）、NVIDIA 延長付款期（FT）、Anthropic 補貼 TeraWulf 債息；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `7c9c482`（日報＋latest） |
+| 2026-12-16 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 FT 晶片抵押貸款 2,320 億美元與 Moody's 回收率假設、CoreWeave CDS 約 1,300bp、AWS–ST InP 雷射協議；更正 12/15 TeraWulf 容量（DCD 480 MW vs 前報 401 MW）；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `72015f7`（日報＋latest） |
 
 ## 6. 流程變更紀錄
 
