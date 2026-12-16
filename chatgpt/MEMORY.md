@@ -59,3 +59,11 @@ last_verified 2026-12-14，valid_until unknown，supersedes none。補充 M-2026
 last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，supersedes none。
 - M-20261215-01｜Q3/Q12/D，事實 verified，source_kind [SEC 8-K §1.01](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm)。12/10 簽 CPU 約 US$7.9bn，各批驗收起 84 月，延誤有折扣與條件取消。核對原文及估算 2.3bn × (50%+40%)=2.07bn，2027Q2 末首批約45%容量。非實績。墊款壓力為模型推論 candidate，查預收覆蓋、準時驗收及 OCF 反證。
 - M-20261215-02｜Q6/Q7/Q8/E，source_kind [公司附件99.1](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm)。核對雲服務另逾 US$750m，Q3 期末流動資產指定三項 US$5.1bn。與 8-K 同源。CDN 承接算力合約有支持，分散部署與可持續獲利仍 candidate，若少數中心集中交付則不支持小站優勢，待站點、利用率及合約毛利。
+
+## 2026-12-16 增量
+
+[日報](ai-news/ai-news-daily-2026-12-16.md)，run 72ad72a4-6b38-8323-99e1-157cd70152eb，commit 7086a3db31294681ad1b7e09451528ecb1c6e7a9，observed_at 2026-12-16 16:04:13 +08:00。valid_from / last_verified 2026-12-16，valid_until unknown，supersedes none。三項事實 source_kind 工具證據，核對公司原文 verified，延伸假設 source_kind 模型推論 candidate。
+
+- M-20261216-01｜Q3/Q14/D，[Datasection 大江案 12/15](https://www.datasection.co.jp/en-financial-report/en-ir-20261215001.pdf)。2027/4 起 100 MW 受電權移轉仍在洽談。若 PUE 1.25 則 IT 上限 80 MW，非實測。當月如期移轉、送電及客戶驗收可削弱延期疑慮。單一大站，客戶與地域分散證據不足。
+- M-20261216-02｜Q13/D，[Datasection 11/16 半年報現金流量表](https://www.datasection.co.jp/en-financial-report/en-ir-20261116005.pdf#page=12)。2026/4–9 合併，千日圓轉億除 100000。OCF 22467260（224.67 億），有形及無形購置 20015972、84826（200.16、0.85 億），差 2366462（23.66 億）。預收增 5840730+9929241=15769971（157.70 億），僅扣此項得 -13403509（-134.04 億），含應收下降 8196667（81.97 億）。支持收款敏感性，可能為合約節奏，單期無法歸屬新案。下期剔除預收變動仍正則削弱依賴假設。
+- M-20261216-03｜Q5/Q7/Q9/E，[Nokia 12/15 BT 公告](https://www.globenewswire.com/news-release/2026/12/15/3421317/0/en/bt-and-nokia-expand-strategic-partnership-to-boost-network-capacity-and-performance.html)。FP5、同調可插拔光模組與 NSP 支持骨幹升級。一般流量亦可解釋，AI 跨站遷移證據不足。後續核對實際部署的工作量占比及成本，僅有一般流量則不支持。
