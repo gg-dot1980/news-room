@@ -67,3 +67,15 @@ last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，
 - M-20261216-01｜Q3/Q14/D，[Datasection 大江案 12/15](https://www.datasection.co.jp/en-financial-report/en-ir-20261215001.pdf)。2027/4 起 100 MW 受電權移轉仍在洽談。若 PUE 1.25 則 IT 上限 80 MW，非實測。當月如期移轉、送電及客戶驗收可削弱延期疑慮。單一大站，客戶與地域分散證據不足。
 - M-20261216-02｜Q13/D，[Datasection 11/16 半年報現金流量表](https://www.datasection.co.jp/en-financial-report/en-ir-20261116005.pdf#page=12)。2026/4–9 合併，千日圓轉億除 100000。OCF 22467260（224.67 億），有形及無形購置 20015972、84826（200.16、0.85 億），差 2366462（23.66 億）。預收增 5840730+9929241=15769971（157.70 億），僅扣此項得 -13403509（-134.04 億），含應收下降 8196667（81.97 億）。支持收款敏感性，可能為合約節奏，單期無法歸屬新案。下期剔除預收變動仍正則削弱依賴假設。
 - M-20261216-03｜Q5/Q7/Q9/E，[Nokia 12/15 BT 公告](https://www.globenewswire.com/news-release/2026/12/15/3421317/0/en/bt-and-nokia-expand-strategic-partnership-to-boost-network-capacity-and-performance.html)。FP5、同調可插拔光模組與 NSP 支持骨幹升級。一般流量亦可解釋，AI 跨站遷移證據不足。後續核對實際部署的工作量占比及成本，僅有一般流量則不支持。
+
+## 2026-12-17 增量及首次七日重整
+
+[日報](ai-news/ai-news-daily-2026-12-17.md)，run 6c8634eb-2558-832f-83e4-01b7b01aa492，commit 6e3dc0635338524a12462fb9ab9d7f656aa21e87，observed_at 2026-12-17 16:06:37 +08:00。valid_from / last_verified 2026-12-17，valid_until unknown，supersedes none。原始事實按文件驗證，假設為模型推論 candidate。
+
+- M-20261217-01｜H07/Q12/D，source_kind 監管文件，verified。[8-K §1.01](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm)及[同源公告](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm)。12/11 子公司授信 US$4.347bn 至 2027/9/30 可提款，母公司特定不當行為有限保證，SOFR 加 300bp。全額一年無避險升 100bp 多 US$43.47m 為假設。補充 M-20261212-01，股權已交割與專案授信分開，不相加當現金。當期融資反駁全面斷鏈。未來兩年檢查驗收、回款及契約起算後三月 DSCR 1.15 倍，跨公司違約傳導仍不足。
+- M-20261217-02｜Q12/D，source_kind 公開交易衍生資料及轉述，candidate。[iRates](https://irates.today/name/coreweave.html) 12/16 五筆五年 CDS 1240.4bp，12/15 1229.2bp，與 [Moneycontrol](https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-widens-123-bps-in-a-week-credit-concerns-ease-for-oracle-nvidia-and-other-ai-linked-firms-14105133.html) 轉述同日 1294bp 差 64.8bp。核對日期及成交推算方法，另一報價時間未明，不混接。薄量可能放大變動，後續同系列收斂且回款正常則削弱傳導。
+- M-20261217-03｜Q9/H06/E，source_kind [公司 6-K C3430C](https://investors.st.com/static-files/888d0d42-b7f8-4f76-8462-b3235ffdb09c#page=2)，verified。核對 12/16 附錄，PIC100/B55X 量產與 Tours 雷射計畫分開。站內需求也能解釋整合，未來一年以雷射量產、客戶認證及跨站支出占比驗證，若僅站內增長則不支持 H06。
+
+### W-20261217｜12/11–17
+
+按上述 commit 回查 12/09–17 九檔十區塊，前九區塊無新增版本，新增一區塊。去重沿用 M-20261209-01 → 12/12-01 → 12/17-01 各階段，12/11 與 12/14 Ciena 同財年營收只計一次，新增年報現金流獨立保留。12/13 Oracle 十一月底相對 OAS 不可代替今日 CDS，12/14 交易總額非債務餘額，12/09 缺網址事項繼續隔離。12/13、16 預收均影響現金但公司及期間不同，12/15 CPU 交付與 12/16 受電權未到驗收期。H01/02 缺工作量，H03/04 缺機時及 TCO，H05/06 缺節點獲利及跨站占比，H07 正反並存，H08 仍缺同組合 ROIC。無需取代舊假設，無阻塞性矛盾。
