@@ -163,6 +163,19 @@ ChatGPT 手動要求產生日報時，同樣完成研究及 GitHub 歸檔，不�
 
 最後一類須寫出當次分析的具體組合。短說明用於辨識假設，正文另說明證據支持或削弱哪一點。
 
+### Claude 報告的情境寫法
+
+Claude 的日報與週報提到情境時，一律寫出簡短名稱，可在括號附代號，例如「需求旺但資金斷鏈（情境 D）」。不得只列代號，例如不得寫「A、B、C：本期無新證據」；沒有新證據的情境可省略，或寫成「需求變動、效率大幅提升、零組件漲價：本期無新證據」。研究框架編號等其他內部代號同樣須附簡短說明，例如寫「資料中心實體限制（研究框架 3）」，不只寫「框架 3」。
+
+- 情境 A：需求變動（AI 需求 -50%～+50%）
+- 情境 B：效率大幅提升（運算效率提高 10 倍）
+- 情境 C：零組件漲價（零組件價格漲至 3 倍）
+- 情境 D：需求旺但資金斷鏈
+- 情境 E：離散式／AI CDN 成主流
+- 情境 F：多重情境交互
+
+自 Claude 日報與週報 Prompt 2026-12-18 08:59:06 版起適用（[日報 Prompt](claude/ai-news-prompt/ai-news-prompt-2026-12-18_08-59-06.md)、[週報 Prompt](claude/ai-news-prompt/ai-analysis-weekly-prompt-2026-12-18_08-59-06.md)）；歷史報告不改寫。
+
 ### 風險燈號
 
 雙方使用同一套燈號定義，讓讀者能理解每個燈號的意思；但雙方依各自找到的證據與權重判斷，燈號不同是正常的，說明理由即可，不據此評定對錯。
@@ -354,6 +367,7 @@ referenced: none | unknown | <對方檔案相對路徑及版本識別>
 | ChatGPT 週報與 latest | 已設定（初始化、Prompt 讀回成功；首次定時待驗證） | 不適用（Claude 週報另列下一列） | 2026-12-11 | [週報入口](chatgpt/ai-analysis-weekly-latest.md)、[Prompt 第28章](chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md)；初始化不算週報 |
 | Claude 週報與 latest | 不適用（ChatGPT 週報見上一列） | 已設定（獨立排程、目錄與 latest 說明檔已建立，Prompt 已存檔並讀回；首次定時 12/11 19:00 待驗證） | 2026-12-11 | [Claude 週報入口](claude/ai-analysis-weekly-latest.md)、[週報 Prompt](claude/ai-news-prompt/ai-analysis-weekly-prompt-2026-12-11_08-05-00.md)；說明檔不算週報 |
 | Prompt latest 固定入口 | 已驗證（手動更新與三方逐字比對；定時維護待驗證） | 已設定（手動建立並與 07:25:31 版存檔逐字一致；排程自動維護待驗證） | 2026-12-11 | ChatGPT：[Prompt latest](chatgpt/ai-news-prompt-latest.md)、[08:04:26版](chatgpt/ai-news-prompt/ai-news-prompt-2026-12-11_08-04-26.md) 與實際 Automation Prompt 於12/11逐字一致；定時維護待驗證。 [Claude Prompt latest](claude/ai-news-prompt-latest.md) |
+| 情境代號附簡短說明 | 待確認 | 已設定（日報與週報 Prompt 2026-12-18 08:59:06 版，排程已同步；首次執行待驗證） | 2026-12-18 | 各系統寫法見第 5 節「ChatGPT 報告的情境寫法」「Claude 報告的情境寫法」；ChatGPT 欄由 ChatGPT 自行更新 |
 | `content_sha256` | 提案 | 提案 | 2026-12-09 | P1，見 `rules/` |
 | 研究假設生命週期（H01～H08） | 提案 | 提案 | 2026-12-09 | P2，累積 7～14 天報告後評估 |
 | 雙方比較評分 | 不採用 | 不採用 | 2026-12-09 | 使用者決定：非零和競賽，不依輸出差異評分 |
