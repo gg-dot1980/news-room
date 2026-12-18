@@ -79,3 +79,12 @@ last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，
 ### W-20261217｜12/11–17
 
 按上述 commit 回查 12/09–17 九檔十區塊，前九區塊無新增版本，新增一區塊。去重沿用 M-20261209-01 → 12/12-01 → 12/17-01 各階段，12/11 與 12/14 Ciena 同財年營收只計一次，新增年報現金流獨立保留。12/13 Oracle 十一月底相對 OAS 不可代替今日 CDS，12/14 交易總額非債務餘額，12/09 缺網址事項繼續隔離。12/13、16 預收均影響現金但公司及期間不同，12/15 CPU 交付與 12/16 受電權未到驗收期。H01/02 缺工作量，H03/04 缺機時及 TCO，H05/06 缺節點獲利及跨站占比，H07 正反並存，H08 仍缺同組合 ROIC。無需取代舊假設，無阻塞性矛盾。
+
+## 2026-12-18 增量
+
+[日報](ai-news/ai-news-daily-2026-12-18.md)，run a56392ed-8794-8327-9020-eb5bea5f98c1，commit cb239fe3a832b5564f3701244e44d1f319d56049，observed_at 2026-12-18 16:01:01 +08:00。valid_from / last_verified 2026-12-18，valid_until unknown，supersedes none（另註除外）。工具核對文件事實，延伸判斷為模型推論 candidate。
+
+- M-20261218-01｜Q1/Q13，source_kind [美光法說](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)、[SEC 附件](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)、[前季週數](https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/R26.htm)，verified。2027 財年第一季截至 12/3，百萬美元除 100 轉億。兩部門 (20909+20892−16283−18002)/(63613−54229)＝80.1% 增量，非純 AI。週均 (63613/13)/(54229/14)−1＝26.3%。資料中心 SSD 約 US$13bn，季增約 30%，全公司 NAND 位元降低個位數、價格漲兩成出頭，分母不同。下季同類位元不增則削弱用量驅動判斷。情境 C（零組件價格漲至 3 倍）只作假設，另增墊款 (3−1)×1億×60/30，客供料可消除該增額。
+- M-20261218-02｜Q13，source_kind [美光現金流調節表](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)，verified。百萬美元，營業現金 48248−淨投資 (13210−31−1446)＝36515。客戶存入 13655 屬融資，與 12/13 Oracle、12/16 Datasection 的營業預收分類有別。若未來兩季營業現金不足以覆蓋投資則削弱自籌能力延續假設。
+- M-20261218-03｜H03，source_kind [Cipher 11/2](https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/exh991-q326_earningsxprxvf.htm)及[12/17](https://www.globenewswire.com/news-release/2026/12/17/3423643/0/en/cipher-digital-achieves-key-milestones-across-texas-portfolio.html)，verified 僅指公司公告。Colchis 1 GW 由有條件轉正式，Stingray 100 MW 同入輸電規劃。未確認通電，亦無法按比例套入 12/12 ERCOT 樣本。未來一年若先通電後等候租戶，削弱電力主導延誤判斷。
+- M-20261218-04｜Q12，source_kind [iRates 公開成交衍生值](https://irates.today/name/coreweave.html)，candidate。supersedes M-20261217-02 僅更新同日推算值。12/17 建置版本的 12/16 五筆 1297.4bp、12/15 四筆 1285.1bp，較舊版分別高 57.0、55.9bp。未核實變更原因，不混接不同版本，保留原觀測。若同版利差回落且履約正常則削弱信用傳導。

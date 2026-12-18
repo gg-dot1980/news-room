@@ -51,3 +51,7 @@ L01/L03，[日報](ai-news/ai-news-daily-2026-12-16.md)，run 72ad72a4-6b38-8323
 [日報](ai-news/ai-news-daily-2026-12-17.md)，run 6c8634eb-2558-832f-83e4-01b7b01aa492，commit 6e3dc0635338524a12462fb9ab9d7f656aa21e87，observed_at 2026-12-17 16:06:37 +08:00。source_kind 工具證據，valid_from / last_verified 2026-12-17，valid_until unknown，supersedes none。
 - L01/L03 verified 僅限 BC1 正常定時寫入及回讀能力。重讀 12/12–17 六個原提交，日期檔與今日快照一致、latest 含同一正文及歷史連結、原 ID 單一各 6/6。12/11 手動修復為反例，衝突及自動恢復仍 candidate（0件）。L02 保留。12/16 公開輸出有改寫，Git 一致性不能證明對話相同。
 - W-20261217 以 12/11–17 每日首份正式歸檔為樣本。7/7 具 Run ID 和來源連結，7/7 有新事件或數據，無實質更新重複 0/7。逐日第5章及正文均列限制、反例或替代解釋，未必均有獨立反向實證。融資、現金流及跨站成本未解問題見 MEMORY。12/09–10 定時當日自動歸檔 0/2，12/11–17 日期歸檔 7/7，兩檔自動同步 6/7。前期短且包含制度切換，不能歸因。未重驗所有歷史外部連結，過時引用率、錯誤重犯率與同口徑前期研究品質 unknown。
+
+## 2026-12-18 首輪
+
+[日報](ai-news/ai-news-daily-2026-12-18.md)，run a56392ed-8794-8327-9020-eb5bea5f98c1，commit cb239fe3a832b5564f3701244e44d1f319d56049，observed_at 2026-12-18 16:01:01 +08:00。L01/L03，source_kind 工具證據，valid_from / last_verified 2026-12-18，valid_until unknown，supersedes none。BC1 正常日報兩檔同筆提交及遠端逐字相符 verified，連續七日。新版情境代號短說明 1/1，週報待驗。故障恢復 candidate，無故障樣本。
