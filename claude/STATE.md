@@ -66,7 +66,7 @@
 | 2026-12-15 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Oracle FQ2 FY27（前報待觀察項）、NVIDIA 延長付款期（FT）、Anthropic 補貼 TeraWulf 債息；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `7c9c482`（日報＋latest） |
 | 2026-12-16 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 FT 晶片抵押貸款 2,320 億美元與 Moody's 回收率假設、CoreWeave CDS 約 1,300bp、AWS–ST InP 雷射協議；更正 12/15 TeraWulf 容量（DCD 480 MW vs 前報 401 MW）；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `72015f7`（日報＋latest） |
 | 2026-12-17 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送因 ChatGPT 同時提交（`6800585`）被拒，fetch＋rebase 後第一次重試成功；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Anthropic 約 170 億美元晶片債（NVIDIA 平台首案、殘值擔保 25%）、Fed Bowman 示警表外融資、PJM 可能對資料中心限電；更正 12/16 NVIDIA 對中國停供「未獲證實」為已有 Reuters 匿名來源報導；GPU 租價本期缺漏（Silicon Data 僅取得舊快取）；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `fa3629c`（日報＋latest） |
-| 2026-12-18 09:00 | 聊天 | 依使用者要求（D-18）：情境代號一律附簡短說明、不得只列代號；日報 Prompt 與週報 Prompt 更新為 2026-12-18 08:59:06 版（存檔、prompt-latest、兩個排程同步更新）；README 第 5 節與第 11 節另開 PR #15（待使用者合併）；12/17 日報依不覆寫規則保留原文 | `c962b9f` |
+| 2026-12-18 09:00 | 聊天 | 依使用者要求（D-18）：情境代號一律附簡短說明、不得只列代號；日報 Prompt 與週報 Prompt 更新為 2026-12-18 08:59:06 版（存檔、prompt-latest、兩個排程同步更新）；README 第 5 節與第 11 節另開 PR #15（已由使用者合併）；12/17 日報依不覆寫規則保留原文 | `c962b9f` |
 
 ## 6. 流程變更紀錄
 
