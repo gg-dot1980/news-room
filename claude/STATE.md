@@ -9,16 +9,16 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-17 18:10:00 +08:00（每日排程）
+- 最後更新：2026-12-18 09:10:00 +08:00（聊天）
 
 ## 1. 目前設定
 
 | 項目 | 值 |
 |---|---|
 | 生效中的排程 | 「AI 基礎建設每日研究日報」，ID `trig_01VDm7yvogvt319Y5wK3Zt2F`，每日 17:55 Asia/Taipei，2026-12-09 18:15 重建 |
-| 週度分析排程 | 「AI 基礎建設週度分析」，ID `trig_016AhBoH9WsRUFTMqpgiQz81`，每週五 19:00 Asia/Taipei；Prompt 2026-12-11 08:05:00 版（`claude/ai-news-prompt/ai-analysis-weekly-prompt-2026-12-11_08-05-00.md`）；週報 `claude/ai-analysis-weekly/ai-analysis-weekly-YYYY-MM-DD.md`，最新 `claude/ai-analysis-weekly-latest.md` |
+| 週度分析排程 | 「AI 基礎建設週度分析」，ID `trig_016AhBoH9WsRUFTMqpgiQz81`，每週五 19:00 Asia/Taipei；Prompt 2026-12-18 08:59:06 版（`claude/ai-news-prompt/ai-analysis-weekly-prompt-2026-12-18_08-59-06.md`）；週報 `claude/ai-analysis-weekly/ai-analysis-weekly-YYYY-MM-DD.md`，最新 `claude/ai-analysis-weekly-latest.md` |
 | 已停用的舊排程 | `trig_01AXp8S6iLBR2tFjJzyE4aCt`，2026-12-09 18:15 停用；修改 Prompt 時不得改這個 |
-| 生效中的 Prompt 版本 | 2026-12-11 07:25:31 +08:00（`claude/ai-news-prompt/ai-news-prompt-2026-12-11_07-25-31.md`；最新全文另見 `claude/ai-news-prompt-latest.md`） |
+| 生效中的 Prompt 版本 | 2026-12-18 08:59:06 +08:00（`claude/ai-news-prompt/ai-news-prompt-2026-12-18_08-59-06.md`；最新全文另見 `claude/ai-news-prompt-latest.md`） |
 | 日報檔 | `claude/ai-news/ai-news-daily-YYYY-MM-DD.md`，同日多次執行以 `---` 追加，不覆寫 |
 | Prompt 存檔 | `claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md`（含 2026-12-09 的 `-HHMM` 舊檔與 HTML 舊檔）；`claude/ai-news-prompt-latest.md` 為目前生效全文 |
 | 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-17 17:55 排程區塊，`fa3629c`） |
@@ -52,8 +52,7 @@
 
 | 時間（+08:00） | 類型 | 結果 | 備註 |
 |---|---|---|---|
-| 2026-12-09 09:30～2026-12-10 15:15（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`）；15:09～15:10 新增 `claude/todo.md`、Prompt 15:09:54／15:10:15 版（`d61a0e3`、`970099e`）；15:15 依 D-14 排程可修改 todo、Prompt 15:15:42 版（`8a456ea`） | 見 LESSONS L-01、L-02 |
-| 2026-12-10 15:24 | 聊天 | 依使用者決定（D-15）參考 ChatGPT todo 規則：「驗證」「決定」分欄、逾期只是提醒、驗證不等於採用、無新事實不寫入；Prompt 更新為 2026-12-10 15:24:21 版 | `177412e` |
+| 2026-12-09 09:30～2026-12-10 15:24（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`）；15:09～15:10 新增 `claude/todo.md`、Prompt 15:09:54／15:10:15 版（`d61a0e3`、`970099e`）；15:15 依 D-14 排程可修改 todo、Prompt 15:15:42 版（`8a456ea`）；15:24 依 D-15 todo 分「驗證／決定」兩欄（`177412e`） | 見 LESSONS L-01、L-02 |
 | 2026-12-10 15:28 | 聊天 | 依使用者決定（D-16）：交接檔推送後讀回驗證；todo 加「預期效益／副作用」欄；Prompt 更新為 2026-12-10 15:28:37 版 | |
 | 2026-12-10 17:55 | scheduled（依 list_triggers 確認） | 日報與 latest 同一 commit 推送並讀回一致；substantive: true；燈號橙維持；交接檔另一 commit | `ad3a72e`（日報＋latest）；交接檔見下一 commit |
 | 2026-12-10 18:30 | 聊天（查核排程） | 17:55 排程全部歸檔並讀回一致；交接檔 `ba2ef82`；README Claude 欄更新；ChatGPT 18:00 無新 commit | 本次 commit |
@@ -67,6 +66,7 @@
 | 2026-12-15 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Oracle FQ2 FY27（前報待觀察項）、NVIDIA 延長付款期（FT）、Anthropic 補貼 TeraWulf 債息；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `7c9c482`（日報＋latest） |
 | 2026-12-16 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 FT 晶片抵押貸款 2,320 億美元與 Moody's 回收率假設、CoreWeave CDS 約 1,300bp、AWS–ST InP 雷射協議；更正 12/15 TeraWulf 容量（DCD 480 MW vs 前報 401 MW）；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `72015f7`（日報＋latest） |
 | 2026-12-17 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送因 ChatGPT 同時提交（`6800585`）被拒，fetch＋rebase 後第一次重試成功；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Anthropic 約 170 億美元晶片債（NVIDIA 平台首案、殘值擔保 25%）、Fed Bowman 示警表外融資、PJM 可能對資料中心限電；更正 12/16 NVIDIA 對中國停供「未獲證實」為已有 Reuters 匿名來源報導；GPU 租價本期缺漏（Silicon Data 僅取得舊快取）；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `fa3629c`（日報＋latest） |
+| 2026-12-18 09:00 | 聊天 | 依使用者要求（D-18）：情境代號一律附簡短說明、不得只列代號；日報 Prompt 與週報 Prompt 更新為 2026-12-18 08:59:06 版（存檔、prompt-latest、兩個排程同步更新）；README 第 5 節另開 PR；12/17 日報依不覆寫規則保留原文 | 本次 commit |
 
 ## 6. 流程變更紀錄
 

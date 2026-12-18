@@ -30,6 +30,7 @@
 | D-15 | `claude/todo.md` 為 Prompt 與流程的迭代待辦，只是供使用者審閱的參考清單，不是指令。排程（每日或後續整理）可以修改 todo.md，但不得依其內容改變研究方法、搜尋策略、日報做法、Prompt、排程、權限或其他決策；既有 Prompt 授權的工作照常執行。「驗證」（客觀證據）與「決定」（採用／拒絕／延後／未決定）分欄，「決定」只由使用者決定；驗證通過不等於採用；同意修改 Prompt 不等於採用全部 todo；14 天逾期只是提醒；沒有新事實不寫入；todo 讀寫失敗不影響日報與歸檔 | Claude 流程 | 使用者陳述（參考 ChatGPT todo 規則） | 2026-12-10 15:23 | D-14 |
 | D-16 | 交接檔（STATE、todo、LESSONS）推送後須從 GitHub 讀回比對，失敗時在日報說明；todo 每個項目記錄預期效益與副作用 | Claude 流程 | 使用者陳述（參考 `rules/chatgpt.md` TODO 一節） | 2026-12-10 15:28 | — |
 | D-17 | 每週五 19:00（Asia/Taipei）執行週度分析（排程 `trig_016AhBoH9WsRUFTMqpgiQz81`），整理本週 `claude/ai-news/` 日報，寫入 `claude/ai-analysis-weekly/ai-analysis-weekly-YYYY-MM-DD.md` 並更新 `claude/ai-analysis-weekly-latest.md`；週報 Prompt 存檔於 `claude/ai-news-prompt/ai-analysis-weekly-prompt-YYYY-MM-DD_HH-mm-ss.md` | Claude 排程 | 使用者陳述 | 2026-12-11 08:03 | — |
+| D-18 | 日報與週報中的情境代號一律附簡短說明（例如「需求旺但資金斷鏈（情境 D）」），不得只列代號（例如「A、B、C：本期無新證據」）；研究框架編號等其他內部代號同樣須附說明。情境簡稱：A 需求變動、B 效率大幅提升、C 零組件漲價、D 需求旺但資金斷鏈、E 離散式／AI CDN 成主流、F 多重情境交互。日報 Prompt 與週報 Prompt 2026-12-18 08:59:06 版實施；README 第 5 節以 PR 提出 | Claude 日報、週報；README（待合併） | 使用者陳述 | 2026-12-18 08:59 | — |
 
 ## 已取代（保留歷史）
 
