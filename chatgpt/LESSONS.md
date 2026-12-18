@@ -55,3 +55,7 @@ L01/L03，[日報](ai-news/ai-news-daily-2026-12-16.md)，run 72ad72a4-6b38-8323
 ## 2026-12-18 首輪
 
 [日報](ai-news/ai-news-daily-2026-12-18.md)，run a56392ed-8794-8327-9020-eb5bea5f98c1，commit cb239fe3a832b5564f3701244e44d1f319d56049，observed_at 2026-12-18 16:01:01 +08:00。L01/L03，source_kind 工具證據，valid_from / last_verified 2026-12-18，valid_until unknown，supersedes none。BC1 正常日報兩檔同筆提交及遠端逐字相符 verified，連續七日。新版情境代號短說明 1/1，週報待驗。故障恢復 candidate，無故障樣本。
+
+## 2026-12-18 週報及七日驗收
+
+[週報](ai-analysis-weekly/ai-analysis-weekly-2026-12-18.md)，run 2ed2d9d4-8298-8323-8c35-ac2795c85965，commit a5daee7cf41d9316617b9c9e82104f2eeefcfd73，observed_at 2026-12-18 19:01:03 +08:00。L01/L03，source_kind 工具證據，valid_from / last_verified 2026-12-18，valid_until unknown，supersedes none。BC1 兩次週報 12/11、12/18 均以同筆提交寫入歷史與入口並逐字讀回，正常路徑 verified。本週情境代號附短說明 2/2。自動故障恢復缺實例，仍 candidate。
