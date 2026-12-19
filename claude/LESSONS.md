@@ -27,3 +27,4 @@
 | 2026-12-09 | 10:00 與 17:55 研究完成但推送 GitHub 403 | 兩份報告未歸檔，17:55 版內容只存在記憶摘要 | 原排程工作階段未取得 repo 權限 | 18:15 重建排程；見 L-01 |
 | 2026-12-09 | 18:15 執行的 `execution_type` 標為 `scheduled` | 中繼資料不實 | Prompt 以時間區間推定觸發類型 | 見 L-02 |
 | 2026-12-09 | 日報出現「【正式：事件經媒體報導】」「正式數值轉引自 Baxtel」 | 資料標示與規範不符 | 執行時未落實「轉引不得標為官方來源」 | Prompt 已有規則；持續於每次執行檢查 |
+| 2026-12-18 | 週度分析排程 19:11 觸發後失敗，未產出 12/12～12/18 週報 | `claude/ai-analysis-weekly/` 缺 2026-12-18 週報，weekly-latest 停在 12/11 | list_triggers `trig_016AhBoH9WsRUFTMqpgiQz81` last_run：`ROUTINE_RUN_STATUS_FAILED`、`ROUTINE_RUN_FAILURE_REASON_USAGE_LIMIT_REACHED`（fired 2026-12-18 11:11:19Z、finished 11:13:21Z） | 12/19 17:55 日報排程發現並推播通知使用者；是否補跑由使用者決定，日報排程不代寫 |

@@ -9,7 +9,7 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-18 18:15:00 +08:00（每日排程）
+- 最後更新：2026-12-19 18:05:00 +08:00（每日排程）
 
 ## 1. 目前設定
 
@@ -31,6 +31,7 @@
 
 | 發現日期 | 問題 | 狀態 | 下一步 |
 |---|---|---|---|
+| 2026-12-19 | 週度分析排程 `trig_016AhBoH9WsRUFTMqpgiQz81` 2026-12-18 19:11 觸發後失敗（list_triggers last_run：`ROUTINE_RUN_STATUS_FAILED`，`USAGE_LIMIT_REACHED`，19:13 結束）；`claude/ai-analysis-weekly/` 無 2026-12-18 週報，weekly-latest 仍為 12/11 版 | 未解決（12/19 17:55 日報排程發現，已推播通知使用者） | 由使用者決定是否在聊天中手動補跑 12/12～12/18 週報；日報排程依 Prompt 不代寫週報。下次週報 12/25 19:00 |
 | 2026-12-09 | 原排程推送 403（見 LESSONS L-01） | 已解決：2026-12-10 17:55 首次定時執行推送成功並讀回一致（`ad3a72e`） | 移至 LESSONS（L-01 已驗證）；下次執行若再 403 重新開啟 |
 | 2026-12-09 | `execution_type` 誤標（見 LESSONS L-02） | 部分驗證：12/10 17:55 依 list_triggers（`trig_01VDm7yvogvt319Y5wK3Zt2F` last_run session 與本工作階段一致）標為 `scheduled` | 待手動執行時確認標為 `manual` |
 | 2026-12-09 | 轉引數據被標為【正式】 | 12/10 符合：轉引數據均標【近似，轉引自…】，【正式】僅用於 Broadcom 財報新聞稿 | 繼續每次自我檢查 |
@@ -52,8 +53,7 @@
 
 | 時間（+08:00） | 類型 | 結果 | 備註 |
 |---|---|---|---|
-| 2026-12-09 09:30～2026-12-10 15:24（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`）；15:09～15:10 新增 `claude/todo.md`、Prompt 15:09:54／15:10:15 版（`d61a0e3`、`970099e`）；15:15 依 D-14 排程可修改 todo、Prompt 15:15:42 版（`8a456ea`）；15:24 依 D-15 todo 分「驗證／決定」兩欄（`177412e`）；15:28 依 D-16 交接檔讀回、todo 加效益／副作用欄，Prompt 15:28:37 版 | 見 LESSONS L-01、L-02 |
-| 2026-12-10 17:55 | scheduled（依 list_triggers 確認） | 日報與 latest 同一 commit 推送並讀回一致；substantive: true；燈號橙維持；交接檔另一 commit | `ad3a72e`（日報＋latest）；交接檔見下一 commit |
+| 2026-12-09 09:30～2026-12-10 15:24（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`）；15:09～15:10 新增 `claude/todo.md`、Prompt 15:09:54／15:10:15 版（`d61a0e3`、`970099e`）；15:15 依 D-14 排程可修改 todo、Prompt 15:15:42 版（`8a456ea`）；15:24 依 D-15 todo 分「驗證／決定」兩欄（`177412e`）；15:28 依 D-16 交接檔讀回、todo 加效益／副作用欄，Prompt 15:28:37 版；12/10 17:55 首次定時執行日報與 latest 同 commit 讀回一致（`ad3a72e`） | 見 LESSONS L-01、L-02 |
 | 2026-12-10 18:30 | 聊天（查核排程） | 17:55 排程全部歸檔並讀回一致；交接檔 `ba2ef82`；README Claude 欄更新；ChatGPT 18:00 無新 commit | 本次 commit |
 | 2026-12-11 07:25 | 聊天 | 依使用者要求：日報移至 `claude/ai-news/`、Prompt 存檔移至 `claude/ai-news-prompt/`，新增 `claude/ai-news-prompt-latest.md`；Prompt 更新為 2026-12-11 07:25:31 版；README 目錄結構與連結另開 PR | |
 | 2026-12-11 08:05 | 聊天 | 依使用者要求新增週度分析排程（每週五 19:00）、`claude/ai-analysis-weekly/` 與 `claude/ai-analysis-weekly-latest.md`；週報 Prompt 08:04:14、08:05:00 兩版已存檔；README 另開 PR | |
@@ -67,6 +67,7 @@
 | 2026-12-17 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送因 ChatGPT 同時提交（`6800585`）被拒，fetch＋rebase 後第一次重試成功；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Anthropic 約 170 億美元晶片債（NVIDIA 平台首案、殘值擔保 25%）、Fed Bowman 示警表外融資、PJM 可能對資料中心限電；更正 12/16 NVIDIA 對中國停供「未獲證實」為已有 Reuters 匿名來源報導；GPU 租價本期缺漏（Silicon Data 僅取得舊快取）；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `fa3629c`（日報＋latest） |
 | 2026-12-18 09:00 | 聊天 | 依使用者要求（D-18）：情境代號一律附簡短說明、不得只列代號；日報 Prompt 與週報 Prompt 更新為 2026-12-18 08:59:06 版（存檔、prompt-latest、兩個排程同步更新）；README 第 5 節與第 11 節另開 PR #15（已由使用者合併）；12/17 日報依不覆寫規則保留原文 | `c962b9f` |
 | 2026-12-18 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；首次使用 Prompt 2026-12-18 08:59:06 版（情境代號附說明，05 章依 D-18 寫出情境名稱）；收錄 Micron FQ1 FY27 8-K、TeraWulf 52.5 億 10.25% 債 8-K、Fed FSR Box 2.2 原文（補前報 3 兆美元缺漏：原文為逾 1 兆＋逾 2 兆兩項，無總數）；更正 12/17 Lutnick「閉門訊問」為公開聽證；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `a84e3e5`（日報＋latest） |
+| 2026-12-19 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發；list_triggers last_run session 與本工作階段一致） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Oracle 退還約 133 億美元預付款（轉引）、馬來西亞簽約 2,346 MW／實用 1,374 MW、Micron Prepared Remarks（上半年 Capex 約 240 億）、Warren 資料中心用電稅提案；補充 NVIDIA 擔保口徑（12/13 寫的 95 億應為電力與系統信用支持，待 10-Q 核對）；發現 12/18 週報排程因用量上限失敗；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `9bd02ba`（日報＋latest） |
 
 ## 6. 流程變更紀錄
 
