@@ -9,7 +9,7 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-19 18:35:00 +08:00（聊天：手動補跑週報）
+- 最後更新：2026-12-20 13:58:31 +08:00（聊天：Prompt 新增週報自動補跑）
 
 ## 1. 目前設定
 
@@ -18,7 +18,7 @@
 | 生效中的排程 | 「AI 基礎建設每日研究日報」，ID `trig_01VDm7yvogvt319Y5wK3Zt2F`，每日 17:55 Asia/Taipei，2026-12-09 18:15 重建 |
 | 週度分析排程 | 「AI 基礎建設週度分析」，ID `trig_016AhBoH9WsRUFTMqpgiQz81`，每週五 19:00 Asia/Taipei；Prompt 2026-12-18 08:59:06 版（`claude/ai-news-prompt/ai-analysis-weekly-prompt-2026-12-18_08-59-06.md`）；週報 `claude/ai-analysis-weekly/ai-analysis-weekly-YYYY-MM-DD.md`，最新 `claude/ai-analysis-weekly-latest.md` |
 | 已停用的舊排程 | `trig_01AXp8S6iLBR2tFjJzyE4aCt`，2026-12-09 18:15 停用；修改 Prompt 時不得改這個 |
-| 生效中的 Prompt 版本 | 2026-12-18 08:59:06 +08:00（`claude/ai-news-prompt/ai-news-prompt-2026-12-18_08-59-06.md`；最新全文另見 `claude/ai-news-prompt-latest.md`） |
+| 生效中的 Prompt 版本 | 2026-12-20 13:58:31 +08:00（`claude/ai-news-prompt/ai-news-prompt-2026-12-20_13-58-31.md`；新增步驟 8 週報失敗自動補跑（D-19）；最新全文另見 `claude/ai-news-prompt-latest.md`） |
 | 日報檔 | `claude/ai-news/ai-news-daily-YYYY-MM-DD.md`，同日多次執行以 `---` 追加，不覆寫 |
 | Prompt 存檔 | `claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md`（含 2026-12-09 的 `-HHMM` 舊檔與 HTML 舊檔）；`claude/ai-news-prompt-latest.md` 為目前生效全文 |
 | 最新實質日報 | `claude/ai-news-latest.md`（目前為 2026-12-18 17:55 排程區塊，`a84e3e5`） |
@@ -53,8 +53,7 @@
 
 | 時間（+08:00） | 類型 | 結果 | 備註 |
 |---|---|---|---|
-| 2026-12-09 09:30～2026-12-10 15:24（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`）；15:09～15:10 新增 `claude/todo.md`、Prompt 15:09:54／15:10:15 版（`d61a0e3`、`970099e`）；15:15 依 D-14 排程可修改 todo、Prompt 15:15:42 版（`8a456ea`）；15:24 依 D-15 todo 分「驗證／決定」兩欄（`177412e`）；15:28 依 D-16 交接檔讀回、todo 加效益／副作用欄，Prompt 15:28:37 版；12/10 17:55 首次定時執行日報與 latest 同 commit 讀回一致（`ad3a72e`）；18:30 聊天查核、交接檔 `ba2ef82` | 見 LESSONS L-01、L-02 |
-| 2026-12-11 07:25 | 聊天 | 依使用者要求：日報移至 `claude/ai-news/`、Prompt 存檔移至 `claude/ai-news-prompt/`，新增 `claude/ai-news-prompt-latest.md`；Prompt 更新為 2026-12-11 07:25:31 版；README 目錄結構與連結另開 PR | |
+| 2026-12-09 09:30～2026-12-10 15:24（摘要） | 聊天／手動／定時 | 基準報告發布；12/09 10:00、17:55 推送 403 未發布；18:15 重建排程後發布（`037a889`，誤標 `scheduled`）；18:18 手動版已發布並驗證（`9bde76d`，無重大更新）；21:27 建立 STATE、Prompt 修正 `execution_type` 規則；12/10 08:41 建立 latest、Prompt 加入 latest／`substantive` 規則；14:45 交接改為 STATE／DECISIONS／LESSONS 三層（`84334b1`）；15:09～15:10 新增 `claude/todo.md`、Prompt 15:09:54／15:10:15 版（`d61a0e3`、`970099e`）；15:15 依 D-14 排程可修改 todo、Prompt 15:15:42 版（`8a456ea`）；15:24 依 D-15 todo 分「驗證／決定」兩欄（`177412e`）；15:28 依 D-16 交接檔讀回、todo 加效益／副作用欄，Prompt 15:28:37 版；12/10 17:55 首次定時執行日報與 latest 同 commit 讀回一致（`ad3a72e`）；18:30 聊天查核、交接檔 `ba2ef82`；12/11 07:25 依使用者要求日報與 Prompt 存檔移入子目錄、新增 prompt-latest（Prompt 07:25:31 版） | 見 LESSONS L-01、L-02 |
 | 2026-12-11 08:05 | 聊天 | 依使用者要求新增週度分析排程（每週五 19:00）、`claude/ai-analysis-weekly/` 與 `claude/ai-analysis-weekly-latest.md`；週報 Prompt 08:04:14、08:05:00 兩版已存檔；README 另開 PR | |
 | 2026-12-11 17:55 | scheduled（依 list_triggers 確認） | 日報與 latest 同一 commit 推送並讀回一致；substantive: true；燈號橙維持；寫入新路徑 `claude/ai-news/`；Prompt 存檔與 prompt-latest 版本一致未改；交接檔另一 commit | `79e12a6`（日報＋latest） |
 | 2026-12-11 19:06 | weekly-scheduled（依 list_triggers 確認；排程 19:00、實際 19:06 觸發） | 首份週報（2026-12-05～12-11，納入 5 個日報區塊，12/05～12/08 列缺漏）與 weekly-latest 同一 commit 推送並讀回一致；substantive: true；本週結論燈號橙；週報 Prompt 存檔已存在未改 | `7a655bd`（週報＋weekly-latest）；交接檔另一 commit |
@@ -68,6 +67,7 @@
 | 2026-12-18 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；首次使用 Prompt 2026-12-18 08:59:06 版（情境代號附說明，05 章依 D-18 寫出情境名稱）；收錄 Micron FQ1 FY27 8-K、TeraWulf 52.5 億 10.25% 債 8-K、Fed FSR Box 2.2 原文（補前報 3 兆美元缺漏：原文為逾 1 兆＋逾 2 兆兩項，無總數）；更正 12/17 Lutnick「閉門訊問」為公開聽證；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `a84e3e5`（日報＋latest） |
 | 2026-12-19 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 觸發；list_triggers last_run session 與本工作階段一致） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 Oracle 退還約 133 億美元預付款（轉引）、馬來西亞簽約 2,346 MW／實用 1,374 MW、Micron Prepared Remarks（上半年 Capex 約 240 億）、Warren 資料中心用電稅提案；補充 NVIDIA 擔保口徑（12/13 寫的 95 億應為電力與系統信用支持，待 10-Q 核對）；發現 12/18 週報排程因用量上限失敗；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit | `9bd02ba`（日報＋latest） |
 | 2026-12-19 18:32 | weekly-manual（使用者在對話中要求「補跑」） | 補跑 12/12～12/18 週報（原排程 12/18 19:11 因用量上限失敗）：週報與 weekly-latest 同一 commit 首次推送成功，讀回逐字一致、latest 區塊與週報檔一致；納入 7 份日報；本週結論燈號橙；週報 Prompt 存檔已存在未改；independent: true | `1947462`（週報＋weekly-latest） |
+| 2026-12-20 13:58 | 聊天 | 依使用者同意（D-19）：日報 Prompt 新增步驟 8「週報失敗自動補跑」，更新為 2026-12-20 13:58:31 版；存檔、prompt-latest、排程同步更新；週報 Prompt 與週報排程未改 | 本次 commit |
 
 ## 6. 流程變更紀錄
 

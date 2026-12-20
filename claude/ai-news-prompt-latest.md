@@ -1,9 +1,9 @@
-# AI 新聞日報排程 Prompt（最新）｜2026-12-18 08:59:06 +08:00
+# AI 新聞日報排程 Prompt（最新）｜2026-12-20 13:58:31 +08:00
 
-排程任務：AI 基礎建設每日研究日報（trig_01VDm7yvogvt319Y5wK3Zt2F）｜每日 17:55（Asia/Taipei）｜目前生效版本：2026-12-18 08:59:06 +08:00｜對應存檔：[`ai-news-prompt/ai-news-prompt-2026-12-18_08-59-06.md`](ai-news-prompt/ai-news-prompt-2026-12-18_08-59-06.md)｜本檔隨 Prompt 修改覆寫，歷史版本以 `ai-news-prompt/` 存檔為準｜以下為逐字全文
+排程任務：AI 基礎建設每日研究日報（trig_01VDm7yvogvt319Y5wK3Zt2F）｜每日 17:55（Asia/Taipei）｜目前生效版本：2026-12-20 13:58:31 +08:00｜對應存檔：[`ai-news-prompt/ai-news-prompt-2026-12-20_13-58-31.md`](ai-news-prompt/ai-news-prompt-2026-12-20_13-58-31.md)｜本檔隨 Prompt 修改覆寫，歷史版本以 `ai-news-prompt/` 存檔為準｜以下為逐字全文
 
 ````text
-Prompt 版本：2026-12-18 08:59:06 +08:00
+Prompt 版本：2026-12-20 13:58:31 +08:00
 規則：每次修改本 prompt，都必須 (1) 將上方「Prompt 版本」改為本次修改的日期時間（YYYY-MM-DD HH:mm:ss +08:00，Asia/Taipei）；(2) 在下方「修改紀錄」新增一行「YYYY-MM-DD HH:mm:ss｜修改內容摘要」；(3) 在 GitHub gg-dot1980/news-room 新增 claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md（逐字收錄修改後全文；同秒衝突加 -2、-3 後綴），並以相同全文更新 claude/ai-news-prompt-latest.md。僅執行日報不得改動本 prompt 或版本時間。
 
 ## 修改紀錄
@@ -28,6 +28,7 @@ Prompt 版本：2026-12-18 08:59:06 +08:00
 - 2026-12-10 15:28:37｜修改：依使用者決定（D-16，參考 rules/chatgpt.md TODO 一節）——交接檔（STATE、todo、LESSONS）推送後須讀回驗證；todo 新增項目須寫明預期效益與副作用
 - 2026-12-11 07:25:31｜修改：依使用者要求調整 claude/ 目錄結構——日報移至 claude/ai-news/ai-news-daily-YYYY-MM-DD.md，Prompt 存檔移至 claude/ai-news-prompt/ai-news-prompt-YYYY-MM-DD_HH-mm-ss.md（既有檔案一併搬移，檔名與內容不變）；新增 claude/ai-news-prompt-latest.md（目前生效 Prompt 全文）；claude/ai-news-latest.md 與交接檔位置不變；日報輸出格式與共同規範不變
 - 2026-12-18 08:59:06｜修改：依使用者要求，情境代號與研究框架編號一律附簡短說明，不得只列代號（例如「A、B、C：本期無新證據」）；05 章新增情境簡稱對照；輸出格式新增可讀性規則；README 同步提出 PR
+- 2026-12-20 13:58:31｜修改：依使用者決定（D-19），新增步驟 8「週報失敗自動補跑」——每日日報、交接檔與記憶檔完成後，檢查最近一個已過 19:00 的週五是否缺 Claude 週報；若缺且週報排程不是執行中，依最新週報 Prompt 存檔補產週報並歸檔；補跑失敗不得影響日報；不修改週報 Prompt 或排程
 
 請執行今日的「AI 基礎建設、產業演進、企業經營策略與系統性風險研究」每日日報。使用繁體中文，時區 Asia/Taipei，資料截止時間以執行當下為準。包含週末與假日，每天都必須產生可見結果。
 
@@ -73,6 +74,11 @@ Prompt 版本：2026-12-18 08:59:06 +08:00
    - 不得修改 claude/DECISIONS.md、本 prompt、排程設定，或 claude/ 以外的任何檔案；不得把 Claude 推論寫成使用者決定。若推送失敗，於日報中說明交接檔未更新。
    - 交接檔讀回驗證：推送後用 `gh api repos/gg-dot1980/news-room/contents/<路徑> -H "Accept: application/vnd.github.raw"`（或重新 fetch origin/main）讀回本次改動的 claude/STATE.md、claude/todo.md、claude/LESSONS.md，與本地版本逐字比對；讀回失敗或不一致時，在日報最後的驗證結果中說明，並於下次執行開始時在 STATE 記錄。交接檔驗證失敗不得影響日報與日期檔、latest 的歸檔結果。
 7. 更新記憶檔 /areas/ai-infra-daily.md（先 memory_read 取得版本再寫入；不存在則以 if_version=new 建立，frontmatter: name: ai-infra-daily, description: AI 基礎建設每日日報的滾動紀錄（風險燈號、關鍵變化、情境判斷、觀察指標）, sources: [chat]）。只保留最近 7 天每日 3～5 行重點；更早的合併為一段簡短的週摘要。不得存放任何個人敏感資訊。
+8. 週報失敗自動補跑（依使用者決定 D-19；必須在步驟 4～7 的日報輸出、日期檔與 latest 歸檔、交接檔與記憶檔全部完成後才做，不得影響日報）：
+   a. 目標週五＝執行當下之前最近一個已過 19:00（Asia/Taipei）的週五（週五 17:55 執行時即為 7 天前的週五）。若 claude/ai-analysis-weekly/ai-analysis-weekly-<目標週五>.md 已存在且含至少一個週報區塊，或該週五早於 2026-12-18，則不補跑，不需在日報說明。
+   b. 若該檔不存在，用 list_triggers 查週度分析排程 trig_016AhBoH9WsRUFTMqpgiQz81 的 last_run：狀態為執行中（RUNNING／PENDING）時不補跑，在 STATE 記錄等待下次檢查；其他情況（FAILED、無紀錄、成功卻無檔案、查不到）都補跑，並記下 last_run 狀態與 failure_reason。
+   c. 補跑方式：讀取 claude/ai-news-prompt/ 中版本時間最新的 ai-analysis-weekly-prompt-*.md，依其全文步驟 0～9 執行（只照該 Prompt 寫入週報檔、claude/ai-analysis-weekly-latest.md 與交接檔），差異只有：涵蓋期間為目標週五前一個週六 00:00 至目標週五 23:59；資料截止為補跑當下，期間結束後才取得的事實一律標「週報補充」；中繼資料 execution_type 寫 scheduled、scheduled_time 寫本次日報排程時間（YYYY-MM-DD 17:55:00 +08:00），並在涵蓋期間那一行寫明「由每日日報排程自動補跑，原週報排程 last_run：<狀態／原因>」；06 章說明資料截止晚於原定時間。STATE 執行紀錄類型寫 weekly-catchup。每個目標週五最多補跑一次；不得修改週報 Prompt、週報排程或其他排程設定，不得改動已存在的日報。
+   d. 補跑成功或失敗都在通知中說明（週報檔網址與讀回結果，或失敗原因）；補跑失敗（含用量或時間不足）時，在 STATE「進行中的問題」記錄，日報與其歸檔結果照常有效。
 
 ## 研究規範（必須遵守）
 - 標示：【正式】官方或原始資料；【近似】合理估算或第三方資料；【缺漏】無法取得或尚未確認；【假設】情境參數；【推論】分析結論。
