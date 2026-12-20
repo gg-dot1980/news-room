@@ -88,3 +88,12 @@ last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，
 - M-20261218-02｜Q13，source_kind [美光現金流調節表](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)，verified。百萬美元，營業現金 48248−淨投資 (13210−31−1446)＝36515。客戶存入 13655 屬融資，與 12/13 Oracle、12/16 Datasection 的營業預收分類有別。若未來兩季營業現金不足以覆蓋投資則削弱自籌能力延續假設。
 - M-20261218-03｜H03，source_kind [Cipher 11/2](https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/exh991-q326_earningsxprxvf.htm)及[12/17](https://www.globenewswire.com/news-release/2026/12/17/3423643/0/en/cipher-digital-achieves-key-milestones-across-texas-portfolio.html)，verified 僅指公司公告。Colchis 1 GW 由有條件轉正式，Stingray 100 MW 同入輸電規劃。未確認通電，亦無法按比例套入 12/12 ERCOT 樣本。未來一年若先通電後等候租戶，削弱電力主導延誤判斷。
 - M-20261218-04｜Q12，source_kind [iRates 公開成交衍生值](https://irates.today/name/coreweave.html)，candidate。supersedes M-20261217-02 僅更新同日推算值。12/17 建置版本的 12/16 五筆 1297.4bp、12/15 四筆 1285.1bp，較舊版分別高 57.0、55.9bp。未核實變更原因，不混接不同版本，保留原觀測。若同版利差回落且履約正常則削弱信用傳導。
+
+## 2026-12-20 定時首輪
+
+[日報](ai-news/ai-news-daily-2026-12-20.md)，run abe7f09c-a45c-8331-b65b-7c1f53d2e039，commit 4e4f9bf030bc10a09983393db1622b59ada45e16，observed_at 2026-12-20 15:57:55 +08:00，valid_from / last_verified 2026-12-20，valid_until unknown，supersedes none。事實採原文核對，假設均為模型推論 candidate。
+
+- M-20261220-01｜Q13 事實 verified，source_kind 正式資料 [央行 12/17 表1](https://www.cbc.gov.tw/tw/dl-231274-ff51da96a9e446a2b75558c072272e6e.html#page=72)。台灣12家公司2026年前三季對去年同期，億台幣，營業現金下降7090，自由現金流下降8262，前者占85.8%。未另加緯穎，不能與表2發債樣本直接相除。若第四季營業現金轉正且存貨應收回落，削弱長期墊資惡化假設。
+- M-20261220-02｜Q4/Q12 事實 verified，source_kind [公司 12/18 公告](https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj)。1.6 MW 推論五年合約支持小站簽約，4500萬美元訂金預計抵逾半 GPU 成本。若晚於設備付款或2027年6月未啟用，削弱早回收推論。未驗證完整成本及實收。
+- M-20261220-03｜Q3 事實 verified，source_kind [IREN 12/18 公告](https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354#page=1)。3.2 GW 含 Childress 已可用 0.6 GW，另0.15 GW未計入，不能視為全新增。以後續核定及通電日期驗證瓶頸。
+- M-20261220-04｜Q12 近似 candidate，source_kind [CCIR 12/19 動態報價](https://ccir.io/rates)。12/18 美歐 B200 保證隨選報價中位數，大型雲14.24、新興雲8.57美元/卡時。樣本深度 unknown，若同條件成交價差收斂，不支持持續定價差異。
