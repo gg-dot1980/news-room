@@ -1,6 +1,6 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-20（首輪，見末節）
+最後更新：2026-12-20（第二輪，見末節）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
@@ -337,3 +337,10 @@ S0 4/4，S1–4、S6 當時呼叫、錯誤、重試、人工、重複、最後�
 - S3–4 verified，create_tree/create_commit/compare_commits/update_ref 非強推及 expected SHA，4e4f9bf030bc10a09983393db1622b59ada45e16。[日期檔](ai-news/ai-news-daily-2026-12-20.md) b8de5d1716b7435d6a538ddb53ab63a3897df7ed、latest b09a423c9600d6ce38af63b2d599c1dd6969ef54，fetch_file main 逐字 2/2，六章、五處來源、單一 ID、中繼資料及歷史連結通過。S5 週日 N/A，12/18 週報與入口逐字一致，無待補週期。
 - S6 Prompt 三方一致，MEMORY、LESSONS、todo 同法 c2f782c1978c2befa2f3053c5e08fe9d4ebb0e5f 讀回 3/3。checkpoint 以日報 commit 核對 12/09–18 十檔十一區塊，新增本輪 M-20261220-01 至 04，共十二區塊，12/19 缺報另留。週重整上次 12/17，下次 12/24，月檢 2027/01/09。STATE 以 update_file 最新 blob 更新，另讀回證據見結果。
 - S7 今日 18 時前可用產出、日期歸檔、首次成功、latest 正確各 1/1，日報寫入讀回 2/2，18、19 時輪後待驗。今日自動恢復 N/A，寫入錯誤、漏呼叫、重試、人工、重複研究與歸檔、擅採 TODO 各 0。不重發正文。
+
+### 2026-12-20 第二輪核對
+
+- S0 首輪 abe7f09c-a45c-8331-b65b-7c1f53d2e039 結束 16:00:27.548284，302.094 秒。STATE 與 main HEAD 088845fd7deb8841dca68d842f69a27e19419076，blob 280f2f2e561fa0e496ac8d13c7eb14544a417106。peek 確認本輪 222e4854-3f98-8331-8197-b111334d8fe9 預定 17:00，實際 16:57:26.427368 +08:00 起，2/4，無並行。初次解析回傳層次錯誤 TypeError，再查已核實。get_repo push=true，限 chatgpt/，無模型切換介面，模型、推論等級、Token、當輪結束及耗時 unknown。
+- S1–4 no-change。fetch_file main 與 4e4f9bf 的日期檔和 latest 逐字相符，原 ID 唯一、六章、五處來源、中繼資料與歷史連結通過。首輪已交付，介面另有小標與表格排版，歸檔原文保留。研究仍 partial，沿用首輪缺漏。12/19 日期檔仍 404，peek 最新正文為 12/20，缺原稿仍 blocked，不重建。
+- S5 週日 N/A，12/18 週報及入口相符。S6 Prompt 三方逐字一致，MEMORY、LESSONS、todo 與 c2f782c 逐字一致，checkpoint 不變。僅 update_file 補驗收，讀回證據留本輪結果。
+- S7 18 時前可用產出、日期歸檔、首次成功、latest 正確各 1/1，日報寫入讀回仍 2/2，本輪未重寫。自動恢復 N/A，應寫未呼叫、寫入錯誤及重試、人工、重複研究與歸檔、擅採 TODO 各 0。18、19 時輪後指標待核。
