@@ -77,3 +77,7 @@ T05/T08，[日報](ai-news/ai-news-daily-2026-12-16.md)，run 72ad72a4-6b38-8323
 ## 2026-12-20 定時首輪
 
 [日報](ai-news/ai-news-daily-2026-12-20.md)，run abe7f09c-a45c-8331-b65b-7c1f53d2e039，commit 4e4f9bf030bc10a09983393db1622b59ada45e16，observed_at 2026-12-20 15:57:55 +08:00，valid_from / last_verified 2026-12-20，valid_until unknown，supersedes none。T05/T08 僅補證據。12/19 四輪未見交付，根因未知。12/20 首輪歸檔讀回 2/2。建議審閱缺報日的 no_update 原因，未自行採用。
+
+## 2026-12-21 首輪
+
+[日報](ai-news/ai-news-daily-2026-12-21.md)，run c816618d-8420-8329-8f25-b673efe82e2f，commit 4be38a87bc1f45d54a8b4675c53c63f2bda0cc1e，observed_at 2026-12-21 15:58:04 +08:00，valid_from / last_verified 2026-12-21，valid_until unknown，supersedes none。T05/T08 僅補證據，日報首輪2/2寫入讀回，12/19 事後補編不計準時交付及自動恢復。未採用建議。

@@ -97,3 +97,13 @@ last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，
 - M-20261220-02｜Q4/Q12 事實 verified，source_kind [公司 12/18 公告](https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj)。1.6 MW 推論五年合約支持小站簽約，4500萬美元訂金預計抵逾半 GPU 成本。若晚於設備付款或2027年6月未啟用，削弱早回收推論。未驗證完整成本及實收。
 - M-20261220-03｜Q3 事實 verified，source_kind [IREN 12/18 公告](https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354#page=1)。3.2 GW 含 Childress 已可用 0.6 GW，另0.15 GW未計入，不能視為全新增。以後續核定及通電日期驗證瓶頸。
 - M-20261220-04｜Q12 近似 candidate，source_kind [CCIR 12/19 動態報價](https://ccir.io/rates)。12/18 美歐 B200 保證隨選報價中位數，大型雲14.24、新興雲8.57美元/卡時。樣本深度 unknown，若同條件成交價差收斂，不支持持續定價差異。
+
+## 2026-12-21 首輪
+
+[日報](ai-news/ai-news-daily-2026-12-21.md)，run c816618d-8420-8329-8f25-b673efe82e2f，commit 4be38a87bc1f45d54a8b4675c53c63f2bda0cc1e，observed_at 2026-12-21 15:58:04 +08:00，valid_from / last_verified 2026-12-21，valid_until unknown，supersedes none。事實按原文核實，推論均為 candidate。
+
+- M-20261219-R1｜[事後補編](ai-news/ai-news-daily-2026-12-19.md) blob dc8477c341c82e7d781e294354dec11386a9c0c7，commit 4d464519875945ee36953a6ae49df8333d3392eb，run unknown，source_kind 工具證據，verified 僅指補編存在。Digi Power X 與 IREN 和 M-20261220-02/03 重複，不重計，不推翻缺原稿紀錄。
+- M-20261221-01｜Q13，source_kind [12/14 財報](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)及[資金計畫](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/)，verified。續 M-20261213-01，Oracle FY27 Q2 百萬美元，6407÷30825＝20.8%，首季81.1%含重大預收。Abilene 提前交付削弱工期延誤假設。1100億美元支出遞延為公司預期，非已取得現金。
+- M-20261221-02｜Q12，source_kind [12/15 申報](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm)，verified。11月底應退客戶款65億流動、68億非流動美元。監管可能改變合約現金流，未證實違約；下季若覆蓋率回升且短借未增，削弱持續壓力假設。
+- M-20261221-03｜Q9，source_kind [12/16 公告](https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html)，verified。意法對 AWS 磷化銦雷射協議，最多1360萬股認股權分批與付款掛鉤；未來若無採購付款及量產證據，不能確認光學營收貢獻。
+- M-20261221-04｜Q13，source_kind [12/16 捷普](https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx)，verified。11月底對8月底，百萬美元，應收與存貨增5418，應付增5541。僅全公司三科目，未識別客戶。下季應付減且營業現金轉負將削弱現金持續性。
