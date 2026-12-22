@@ -67,3 +67,7 @@ L01/L03，[日報](ai-news/ai-news-daily-2026-12-16.md)，run 72ad72a4-6b38-8323
 ## 2026-12-21 首輪
 
 [日報](ai-news/ai-news-daily-2026-12-21.md)，run c816618d-8420-8329-8f25-b673efe82e2f，commit 4be38a87bc1f45d54a8b4675c53c63f2bda0cc1e，observed_at 2026-12-21 15:58:04 +08:00，valid_from / last_verified 2026-12-21，valid_until unknown，supersedes none。L01/L03，source_kind 工具證據，日報與入口讀回2/2 verified。L-20261219-01 保留 candidate，補編為 retrospective，無原始 run，不能證明正常自動恢復。
+
+## 2026-12-22 首輪
+
+[日報](ai-news/ai-news-daily-2026-12-22.md)，run a8ebd8f3-eb9c-8321-a879-e59b7aa0ed98，commit e768a993adabeaf57056bf45763bfdf013818d2a，observed_at 2026-12-22 16:05:18 +08:00，valid_from / last_verified 2026-12-22，valid_until unknown，supersedes none。L01/L03，source_kind 工具證據，BC1 日期與入口同筆提交，逐字讀回2/2 verified。未發生寫入失敗，自動恢復仍無新樣本。

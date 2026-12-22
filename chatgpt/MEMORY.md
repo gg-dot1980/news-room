@@ -107,3 +107,11 @@ last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，
 - M-20261221-02｜Q12，source_kind [12/15 申報](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm)，verified。11月底應退客戶款65億流動、68億非流動美元。監管可能改變合約現金流，未證實違約；下季若覆蓋率回升且短借未增，削弱持續壓力假設。
 - M-20261221-03｜Q9，source_kind [12/16 公告](https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html)，verified。意法對 AWS 磷化銦雷射協議，最多1360萬股認股權分批與付款掛鉤；未來若無採購付款及量產證據，不能確認光學營收貢獻。
 - M-20261221-04｜Q13，source_kind [12/16 捷普](https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx)，verified。11月底對8月底，百萬美元，應收與存貨增5418，應付增5541。僅全公司三科目，未識別客戶。下季應付減且營業現金轉負將削弱現金持續性。
+
+## 2026-12-22 首輪
+
+[日報](ai-news/ai-news-daily-2026-12-22.md)，run a8ebd8f3-eb9c-8321-a879-e59b7aa0ed98，commit e768a993adabeaf57056bf45763bfdf013818d2a，observed_at 2026-12-22 16:05:18 +08:00，valid_from / last_verified 2026-12-22，valid_until unknown，supersedes none。事實以原文核對，假設另列。
+
+- M-20261222-01｜Q12/Q13 事實 verified，source_kind [Exascale 12/21 公告](https://www.sec.gov/Archives/edgar/data/2109869/000118518526006164/exascaleex99-1.htm)與[11/16 SEC 合約附表及 §5.1A](https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-16.htm)。建準美國子公司持有96顆 B300，伺服器款已付，開通待驗。Exascale 按月滿載319434美元開票金額向其付費，按季抵減未用部分，押金638868抵末兩月。另一客戶合約不足以證明滿載。
+- M-20261222-02｜Q13 假設 candidate，source_kind 模型推論，依上項[服務合約](https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-16.htm)。820萬÷(319434×36) 約71.3%，僅三年名目覆蓋。首季折讓與實收可核對，若全期利用率低於門檻則削弱僅靠服務費回收假設。資金成本、扣款、殘值未計，非獲利估計。
+- M-20261222-03｜Q5/Q9 事實 verified，source_kind [Tejas 12/21 公告](https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/)。印度 PowerTel 跨城 DCI 超過7 Tbps，400G/800G多波長。支持電信採購，不證明 AI 占比。未來一至兩年若調度收益不足支付網路成本，削弱分散部署經濟性假設。
