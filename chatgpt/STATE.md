@@ -1,12 +1,12 @@
 # ChatGPT 工作狀態與交接
 
-最後更新：2026-12-22（當日結算，見末節）
+最後更新：2026-12-22 19:23:56 +08:00（跨平台效率追蹤）
 
 處理 news-room 前讀取本檔及 README；結束時更新本檔並讀回驗證。僅由 ChatGPT 維護，不代表其他參與者。排程不得自行修改 Prompt、排程或 README；改善先記錄，經使用者授權再修改。歷史日報不覆寫。
 
 ## 1. 目前設定
 - 排程：AI 基礎建設策略日報，ID `Automation_9d91f246869481918b639cc7967ff332`，每日16:00、17:00、18:00、19:00 Asia/Taipei，含假日，單一排程、同一流程；18:00前完成為目標。
-- Prompt：[2026-12-18 09:00:19 +08:00](ai-news-prompt/ai-news-prompt-2026-12-18_09-00-19.md)；[Prompt latest](ai-news-prompt-latest.md)。
+- Prompt：[2026-12-22 19:23:56 +08:00](ai-news-prompt/ai-news-prompt-2026-12-22_19-23-56.md)；[Prompt latest](ai-news-prompt-latest.md)。
 - 寫入範圍：main 的 chatgpt/；rules/chatgpt.md 依共同規範；README 變更依使用者明確授權。排程只寫 chatgpt/。
 - 共同規範：[README](../README.md)，方法提案：[rules](../rules/chatgpt.md)。
 
@@ -410,3 +410,9 @@ S0 4/4，S1–4、S6 當時呼叫、錯誤、重試、人工、重複、最後�
 - S1–4 首輪已交付，第二輪 no_update 工具明細 unknown，第三、四輪 no-change。fetch_file main 核對 e768a99，日期檔及 latest 逐字一致，首輪兩個 blob、原 ID 一次、六章、五處來源、情境直接敘述、substantive 與歷史連結通過。研究 partial，建準實收、設備殘值、跨站利用率、最新利差評級及台廠十二季等仍缺可核實資料，保留後續追蹤。
 - S5 週二 N/A，12/18 週報與入口逐字相符，無待補週期。S6 Prompt 三方一致，MEMORY、LESSONS、todo 與 b3bb361 逐字相符，無新區塊，checkpoint 不變。僅 update_file 結算並 fetch_file 讀回，證據留本輪結果。
 - S7 今日 18時前可用產出、日期歸檔、首次成功、18及19時輪可用交付與歸檔、latest 正確各1/1，兩輪嚴格研究全齊各0/1。日報寫入讀回2/2，本輪未重寫。自動恢復 N/A（0件），可核實的漏呼叫、寫入錯誤、重試、人工、重複研究或歸檔、擅採 TODO 各0，第二輪未知另列。12/12–18 七日結算不變。
+
+### 2026-12-22 19:23:56 +08:00 跨平台 AI 軟體優化追蹤
+
+- 使用者要求延續 GPT-Ada 優化 GB300 議題，加入各大 AI 平台追蹤。本次手動更新既有日報 Prompt，週報沿用當週證據。未調整時段、啟用狀態、其他任務、共同規範或歷史日報。
+- 目標是區分特定模型測試與部署成效，評估需求反彈、硬體更新與供應鏈影響。追蹤面擴大可能增加檢索成本，沿用去重與六章，只列實質變化。
+- [版本](ai-news-prompt/ai-news-prompt-2026-12-22_19-23-56.md)，commit 0fbdd87ee9d9d8d894ec02d5f0e0f1de6c04bc9d，版本及入口 blob 174dcce7f4539376eeb8faf56bc8d283b2305f6c。update 後 peek 及 GitHub 兩檔逐字讀回一致，時段相同且啟用。下一次新日報核實原始測試、正式部署與反證，週報再驗跨平台比較。未預判測試結果，未重跑當日日報。
