@@ -9,7 +9,7 @@
 
 - 只由 Claude 維護，只描述 Claude 自己的工作；不代表其他參與者，也不另立共同規範（共同規範以 README 為準）。
 - 寫入範圍見 `DECISIONS.md` D-07、D-08。每日排程結束時只更新本檔，並可在取得新證據時更新 `LESSONS.md`；不得修改 `DECISIONS.md` 或 Prompt。
-- 最後更新：2026-12-24 18:03 +08:00（2026-12-24 17:55 定時日報）
+- 最後更新：2026-12-25 18:12 +08:00（2026-12-25 17:55 定時日報）
 
 ## 1. 目前設定
 
@@ -32,8 +32,8 @@
 | 發現日期 | 問題 | 狀態 | 下一步 |
 |---|---|---|---|
 | 2026-12-19 | 週度分析排程 `trig_016AhBoH9WsRUFTMqpgiQz81` 2026-12-18 19:11 觸發後失敗（list_triggers last_run：`ROUTINE_RUN_STATUS_FAILED`，`USAGE_LIMIT_REACHED`，19:13 結束）；`claude/ai-analysis-weekly/` 無 2026-12-18 週報，weekly-latest 仍為 12/11 版 | 已處理：使用者 12/19 要求補跑，18:32 手動產出 12/12～12/18 週報，與 weekly-latest 同 commit 讀回一致（`1947462`，execution_type: manual） | 觀察 12/25 19:00 週報排程是否正常；若再因用量上限失敗，重新開啟本列 |
-| 2026-12-22 | 日報排程 12/22 預定 17:55，實際 18:51 才觸發（延遲約 56 分鐘）；中繼資料 scheduled_time 仍填 17:55，generated_at 為實際時間 | 觀察中：12/23、12/24 均準時於 17:55 觸發（無延遲），12/22 延遲暫為單次 | 再觀察數日；若再延遲，供使用者判斷是否調整排程時間 |
-| 2026-12-22 | AI 平台動態（研究框架 14）依第三方追蹤頁判斷「無新模型」，漏收 Anthropic 12/21 Opus 5.6／Sonnet 5.6（見 LESSONS 重大失敗） | 已於 19:45 區塊更正（`f358173`）；12/23 直接抓取 OpenAI、Anthropic 官方頁並搜尋其他平台，未發現漏收 | 繼續逐一檢查各平台官方新聞頁，追蹤頁只作輔助；注意快取副本的取得時間 |
+| 2026-12-22 | 日報排程 12/22 預定 17:55，實際 18:51 才觸發（延遲約 56 分鐘）；中繼資料 scheduled_time 仍填 17:55，generated_at 為實際時間 | 觀察中：12/23、12/24、12/25 均準時於 17:55 觸發（無延遲），12/22 延遲暫為單次 | 再觀察數日；若再延遲，供使用者判斷是否調整排程時間 |
+| 2026-12-22 | AI 平台動態（研究框架 14）依第三方追蹤頁判斷「無新模型」，漏收 Anthropic 12/21 Opus 5.6／Sonnet 5.6（見 LESSONS 重大失敗） | 已於 19:45 區塊更正（`f358173`）；12/23 直接抓取 OpenAI、Anthropic 官方頁並搜尋其他平台，未發現漏收；12/25 直接抓 anthropic.com/news、openai.com/news、silicondata.com 回 PROVENANCE_REQUIRED（雲端排程無人回應授權），改抓 WebSearch 傳回的 anthropic.com/news?re=true 成功，OpenAI 官方頁未取得 | 繼續逐一檢查各平台官方新聞頁，追蹤頁只作輔助；注意快取副本的取得時間 |
 | 2026-12-22 | 19:40 區塊的 generated_at 是預先填的 19:45:00，晚於實際推送時間（commit `f358173` 19:40:17）；為讓整合版能更新 latest，只好等到 19:45 之後才產生 | 已於整合版區塊更正說明 | generated_at 一律在寫檔當下以 `date` 取得，不得預填 |
 | 2026-12-09 | 原排程推送 403（見 LESSONS L-01） | 已解決：2026-12-10 17:55 首次定時執行推送成功並讀回一致（`ad3a72e`） | 移至 LESSONS（L-01 已驗證）；下次執行若再 403 重新開啟 |
 | 2026-12-09 | `execution_type` 誤標（見 LESSONS L-02） | 部分驗證：12/10 17:55 依 list_triggers（`trig_01VDm7yvogvt319Y5wK3Zt2F` last_run session 與本工作階段一致）標為 `scheduled` | 待手動執行時確認標為 `manual` |
@@ -71,6 +71,7 @@
 | 2026-12-22 19:45 | manual（同一手動觸發工作階段；使用者回覆「可以用 chatgpt 的方式 新增並更新latest 也推上網站」） | 觸發說明要求整合版，但 19:40 只寫了補充區塊；詢問使用者後，比照 ChatGPT 同日「晚間更新」做法追加第四區塊「晚間整合版」（整合 18:51、19:30、19:40 三區塊），latest 改為此區塊；同一 commit 首次推送成功，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；independent: false（參考 ChatGPT 12/22 日報 @ `be128af` 的 InferenceX 測試頁線索，已自行抓取核對）；更正 19:30 區塊「未找到 SemiAnalysis 報告」與 19:40 區塊 generated_at 寫早於實際（寫 19:45:00，實際 19:40 推送） | `ad3f65b`（日報＋latest） |
 | 2026-12-23 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 準時觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄 S&P 將 NVIDIA 由 AA 降為 AA-（展望負向，轉引）、Intel 中國三大雲端逾 200 萬顆 Crescent Island 採購承諾（Reuters 匿名來源，補收錄 12/22）、台股 12/23 −1,396.36 點；OpenAI 安全案例更新與 Anthropic AI 研發自動化官方公告；步驟 8：目標週五 12/18 週報已存在，不補跑；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit；todo、LESSONS 無新事實未改 | `b50ac4c`（日報＋latest） |
 | 2026-12-24 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 準時觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄川普對 S. 6088 態度保留（只限 Blackwell，轉引 TechTimes 引述 WSJ）、美中休戰延至 2027/7/10、TrendForce 12/23 下修 2027 年 AI 伺服器出貨成長至 28～29%（新聞稿正式）、11 月核心 PCE 3.4%；AI 平台：Kimi K3.2 Flash（針對華為／平頭哥晶片）、GLM-5.4 開放權重；步驟 8：目標週五 12/18 週報已存在，不補跑；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit；todo、LESSONS 無新事實未改 | `f8524a2`（日報＋latest） |
+| 2026-12-25 17:55 | scheduled（依觸發通知 trig_01VDm7yvogvt319Y5wK3Zt2F，17:55 準時觸發） | 首次推送即成功（無衝突）；日報與 latest 同一 commit，讀回逐字一致、latest 區塊與日期檔一致；substantive: true；燈號橙維持；收錄川普 12/24 表態將簽署 S. 6088、不否決（轉引 CBS／The Hill，更正前報「可能口袋否決」）、Needham 專案融資利率寬於預期（補收錄 12/14）、FT 稱貸方縮短 OpenAI 貸款期限（補收錄 12/20）、Edged 因電力延誤遭降評（轉引 Dealroom）；台股、美股 12/25 休市；步驟 8：目標週五 12/18 週報已存在，不補跑（12/25 19:00 週報排程尚未執行）；Prompt 存檔與 prompt-latest 版本一致未改；independent: true；交接檔另一 commit；todo、LESSONS 無新事實未改 | `a33fbb8`（日報＋latest） |
 
 ## 6. 流程變更紀錄
 
