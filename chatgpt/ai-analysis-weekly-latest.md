@@ -1,66 +1,80 @@
 <!--
-period_start: 2026-12-12 00:00:00 +08:00
-period_end: 2026-12-18 19:00:00 +08:00
+period_start: 2026-12-19 00:00:00 +08:00
+period_end: 2026-12-25 19:00:00 +08:00
 timezone: Asia/Taipei
-generated_at: 2026-12-18 19:01:03 +08:00
-data_cutoff: 2026-12-18 19:00:00 +08:00
-scheduled_time: 2026-12-18 19:00:00 +08:00
-execution_type: scheduled
-run_id: 2ed2d9d4-8298-8323-8c35-ac2795c85965
-prompt_version: 2026-12-18 09:00:19 +08:00
-source_snapshot: 35dd391f444e05ce272b19cf88336dc711504987
-coverage: 7/7 dates, 7 unique reports, no missing dates
+generated_at: 2026-12-26 08:45:23 +08:00
+data_cutoff: 2026-12-26 08:45:23 +08:00
+scheduled_time: N/A
+execution_type: manual
+run_id: unknown
+prompt_version: 2026-12-22 19:23:56 +08:00
+source_snapshot: c5793b946e194c6cec4843703772b3b977b0da60
+coverage: 7/7 days, 8 reports, 4 retrospective days
 status: partial
 -->
 
-# AI 基礎建設產業週報｜2026 年 12 月 12–18 日
+# AI 基礎建設週報｜2026 年 12 月 19–25 日（事後補編）
 
 ## 01｜本週總覽
 
-**黃燈｜警戒。七天均為黃燈。** 本週最值得追蹤的是設備付款與客戶驗收之間的時間差。美光已收到客戶保證金，Cloudflare 預計先投入約九成新增資本支出，屆時首批交付僅占約四成半容量。兩家公司沒有已核實的直接交易關係，卻說明同一波擴建中，供應商與算力營運商的資金壓力可能截然不同。
+**黃燈｜警戒，與[前週](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-analysis-weekly/ai-analysis-weekly-2026-12-18.md)相同。** 前週關注設備付款早於驗收，本週可進一步判斷誰負擔閒置成本。按實際時數收費，機器閒著就少收錢。固定容量起租後，風險移向租戶。若工程尚未交付，地主仍須先墊工程款。
 
-[上週](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-analysis-weekly/ai-analysis-weekly-2026-12-11.md)僅有三天日報，當時關注的 CoreWeave 股權融資本週已確認交割。新增資金降低短期斷鏈疑慮，個別公司信用保護成本仍高，未見足以確認普遍違約的證據。
+19 日由 21 日補編，23–25 日由 26 日補編。19、20 日重複的 Digi Power X 與 IREN 各計一案，22 日下午合約和晚間推論測試分列。
 
-台北時間 12 月 12 日零時至 18 日 19 時，讀取[固定版本](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/)七日、七份不同報告，無缺日。最新日報資料截至 18 日 16:00。下文合併同一交易的後續進展，保留原始資料限制。
+台北 12/19 00:00 至 12/25 19:00。2026-12-26 08:45:23 台北補查。應有 7 日，讀回 7 日、8 個正文區塊，無缺日。依執行識別及正文去重，同一事件合併。納入事後補編，不代表當時全數交付。研究部分完成。
+
+日報快照　[12/19](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-news/ai-news-daily-2026-12-19.md) · [12/20](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-news/ai-news-daily-2026-12-20.md) · [12/21](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-news/ai-news-daily-2026-12-21.md) · [12/22](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-news/ai-news-daily-2026-12-22.md) · [12/23](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-news/ai-news-daily-2026-12-23.md) · [12/24](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-news/ai-news-daily-2026-12-24.md) · [12/25](https://github.com/gg-dot1980/news-room/blob/c5793b946e194c6cec4843703772b3b977b0da60/chatgpt/ai-news/ai-news-daily-2026-12-25.md)
 
 ## 02｜產業與技術演進
 
-**電網規劃到起租，還有幾道關卡？**【正式】德州 ERCOT 調查的 429 個場址合計申請 177.4 GW。12 月 17 日，Cipher 宣布 Colchis 與 Stingray 合計 1.1 GW 已正式納入輸電規劃，Colchis 仍在洽談租約。日本 Datasection 則在洽談移轉舊紙廠 100 MW 受電權。三組數字分屬申請、規劃和權利協商，不能相加或推算通電率。[12/12](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-12.md) [ERCOT](https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf)｜[12/16](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-16.md) [大江案](https://www.datasection.co.jp/en-financial-report/en-ir-20261215001.pdf)｜[12/18](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-18.md) [Cipher](https://www.globenewswire.com/news-release/2026/12/17/3423643/0/en/cipher-digital-achieves-key-milestones-across-texas-portfolio.html)
+19–20 日，[IREN 德州四案](https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354#page=1)有 3.2 GW 納入電網規劃，內含既有 0.6 GW。25 日的[阿曼 Firq 機房](https://www.globenewswire.com/news-release/2026/12/24/3427303/0/en/otech-launches-new-data-center-as-omantel-group-accelerates-digital-infrastructure-investments.html?utm_s%E2%80%A6%E2%80%A6%E2%80%A6%E2%80%A6%E2%80%A6%E2%80%A6%E2%80%A6%E2%80%A6=%5Bobject%2BObject%5D)已部署主權雲，但 10 MW 是可擴上限。Salalah 的 150 MW 仍屬另一計畫。小站能滿足資料落地要求，尚無跨站轉派任務帶來額外收入的證據。
 
-**AI 代理還需要哪些硬體？**【正式】Cloudflare 簽下約 79 億美元 CPU 服務協議。美光資料中心 SSD 季營收接近 130 億美元，季增約 30%，但全公司 NAND 位元出貨小幅下降。【推論】代理執行程式、使用工具及轉存推論快取，可能增加 CPU 與儲存需求。產品組合及漲價也能推升營收，尚無法量出 GPU 被替代的比例。[12/15](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-15.md) [合約公告](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm)｜[12/18](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-18.md) [美光法說](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
+22–23 日，[OpenAI](https://openai.com/index/voyager/) 的 GPT-Ada 編寫推論核心，被測模型為 Kimi K3.1 Pro。12/26 複核 [GB300 原測試](https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-gb300-gpt-ada)，每人每秒 500 個 token 時，每單位總持有成本的效能為 Vera Rubin 最佳公開實作的 2.10 倍。[MI355X](https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-mi355x-gpt-ada)在 571 時則為 GB300 最佳公開實作的 2.09 倍。兩者速度與比較對象都不同。轉載的同卡吞吐 4.64 倍仍缺可重跑設定。
+
+[TokenSpeed](https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-gb300-tokenspeed)同款 GB300 的峰值提高約 18%，固定服務速度後幅度又不同。這支持軟體能釋放既有算力，未證實可普遍跨模型移植或正式部署節省相同比例的電力。
 
 ## 03｜財務、信用與資本效率
 
-**客戶先付款，現金流要怎麼讀？** 以下金額均為億美元，各公司期間不同。
+20 日[央行樣本](https://www.cbc.gov.tw/tw/dl-231274-ff51da96a9e446a2b75558c072272e6e.html#page=72)顯示，台灣十二家伺服器及晶片設計服務商前三季自由現金流年減新台幣 8,262 億元，約 86% 來自營運現金流惡化。21 日 [Oracle 財報](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)的單季營運現金流只涵蓋資本支出約 20.8%，前季有預收款墊高比較基期。
 
-| 公司與期間 | 已揭露的現金流 | 解讀 |
-|---|---|---|
-| Oracle，截至 8 月底一季 | 營業現金流 231.03，含具重大融資成分的客戶預收增量 113.63 | 【假設】單獨扣除此項，資本支出覆蓋率由 81.1% 降至 41.2% |
-| 美光，截至 12 月 3 日一季 | 營業現金流 482.48，客戶保證金 136.55 列融資活動 | 扣淨資本支出後仍有 365.15，不能再扣保證金 |
-
-【推論】若下期新增預收減少，Oracle 本季的覆蓋率未必能延續。美光則有較多當期營業現金支應擴產。兩者會計分類與投資週期不同，不能直接據此評比信用。[12/13](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-13.md) [Oracle 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)｜[12/18](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-18.md) [美光現金流量表](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm)
-
-【正式】CoreWeave 12 月 9 日股權及認股權證發行淨額約 29.604 億美元。12 月 11 日子公司另簽 43.47 億美元分批提款授信，母公司僅就特定不當行為負有限保證。先前公布的貸款定價和本次簽約只計一筆，額度不能當作現金。[12/12](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-12.md) [交割申報](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm)｜[12/17](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-17.md) [貸款條款](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm)
-
-【近似】iRates 對 12 月 16 日五筆成交推算的五年期信用違約交換利差，從 1,240.4 修訂至 1,297.4 基點。兩版差 57 基點，修訂原因未明，不能解讀為隔日跳升。[12/17](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-17.md) → [12/18](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-18.md) [成交資料](https://irates.today/name/coreweave.html)
+23 日 [WhiteFiber](https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea031635701ex99-1.htm)已從 3 億美元承諾取得 2 億。[Duos](https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/duot_8k.htm)的 5,000 萬美元過橋安排先付 3,000 萬，餘款附條件，90 天到期。25 日回查 [CoreWeave 五年信用交換](https://irates.today/name/coreweave.html)，15 至 22 日下降 181.3 基點至 1,103.8，但末日僅一筆，23、24 日缺值。融資改善仍需更多成交佐證。
 
 ## 04｜企業與價值鏈影響
 
-【正式與試算】Ciena 2026 財年營收增 35.6%，自由現金流僅增 2.8%。每百美元營收留下的自由現金流由 13.95 降至 10.58 美元，按營業現金流減資本支出後除以營收計算。應收與存貨合計占用 4.83 億美元，擴產備貨也可能造成這項變化。[12/14](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-14.md) [Ciena 年報](https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm)
+22 日[建準美國子公司合約](https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-16.htm)按分配的 GPU 時數結算，三年名目服務費覆蓋採購額需約 71.3% 利用率，尚未計入資金成本和設備殘值。24 日 [New Era 租約](https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm)則在起租後按 180 MW 全額計租，交地前的資金風險仍在地主。
 
-【近似】智邦 11 月營收年增約 107%，原頁讀取受限。對智邦及 Celestica，下一步要核對絕對毛利、應收天數與投入資本報酬率，才能判斷高速網路訂單是否改善獲利品質。[12/13](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-13.md) [智邦公告](https://www.accton.com/tw/accton-nov-2026-sales-revenue-report/)
+**12/26 新增查證**，緯穎（6669）第三季簡化自由現金流轉正 15.4 億元，短借卻季增約 476.4 億元。存貨與應收合計增加約 1,310 億，部分由應付增加約 852 億抵銷。不能把當季轉正視為已不需融資，詳見附表。
 
 ## 05｜長期假設、情境與反證
 
-**情境 D（AI 需求旺盛，但建設延誤可能引發資金斷鏈）**獲局部支持。Cloudflare 預計於 2027 年第二季末前投入約 20.7 億美元，首批約 45% 容量屆時交付，各批驗收後起算 84 個月。若延誤，收款可能延後。兩個百分比的分母不同，不能相減算閒置率。公司表示現有資產足以支應，削弱必須立即再融資的假設。[12/15](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-15.md) [8-K](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm)｜[財務展望](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm)
-
-**情境 E（算力分散到多個站點，由網路協同調度）**仍缺直接證據。光網收入增加及 CDN 業者取得算力合約，也可能來自骨幹升級和少數大型園區。需有跨站工作量占比及同等延遲下的完整成本，才能判斷小站優勢。[12/14](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-14.md) [光網產品分析](https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm)｜[12/15](https://github.com/gg-dot1980/news-room/blob/35dd391f444e05ce272b19cf88336dc711504987/chatgpt/ai-news/ai-news-daily-2026-12-15.md) [服務協議](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm)
+【假設】若每項任務耗用的卡時下降兩成，工作量須增加 25% 才能維持原計費卡時。若同時租金走低，僅恢復原卡時還不夠。20、25 日對照 [CCIR](https://ccir.io/rates)，美歐保證供應 B200 新型算力雲每卡小時由 12/18 的 8.57 降至 12/24 的 8.52 美元，大型雲維持 14.24。這兩個樣本不足以證明長約降價或設備殘值下跌。
 
 ## 06｜下週觀察重點
 
-1. 追蹤 Colchis 簽約、首次送電及起租日期，分開記錄每階段容量。
-2. 核對 CoreWeave 實際提款及同版本信用利差，另查 GPU 租金與二手殘值。
-3. 比對 Cloudflare 採購付款、客戶預收與已驗收容量，估算尚需墊付多少資金。
-4. 補查台灣代工廠十二季同口徑存貨、應收、短借與營業現金流。資料未齊前，供應鏈信用傳導仍待驗證。
+1. 查 Duos 抵押及長貸交割，與短債期限對照。
+2. 核對 WhiteFiber 後續動款條件與已計費容量。
+3. 追蹤相同延遲與品質下的每項任務耗電、卡時及實收租金。
+4. 查代工廠應收帳齡、存貨去化與短借是否同步下降。建準預計 2027/1/31 開始服務，當前缺實收及利用率。
 
-[歷史週報](ai-analysis-weekly/ai-analysis-weekly-2026-12-18.md)
+### 補查附表｜緯穎十二季營運資金與現金流
+
+【正式財報、衍生計算】新台幣億元。點季度可查合併財報。前四欄為季末存貨、應收帳款淨額含關係人（1170＋1180）、應付票據及帳款含關係人（2170＋2180）、短期借款。後三欄為單季營運現金流、取得不動產廠房設備的現金支出、兩者相減的簡化自由現金流。未納預付設備款及無形資產，與其他統計定義可能不同。
+
+|季度|存貨|應收|應付|短借|營運現金流|設備支出|自由現金流|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|[2023Q4](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2023Q4_WYHQ_FS_CH.pdf)|301.8|103.6|201.7|3.8|222.0|11.2|210.8|
+|[2024Q1](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2024Q1_WYHQ_FS_CH.pdf)|486.5|216.8|349.5|9.4|-87.0|9.7|-96.7|
+|[2024Q2](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2024Q2_WYHQ_FS_CH.pdf)|696.9|186.1|409.1|56.5|-57.4|7.6|-65.1|
+|[2024Q3](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2024Q3_WYHQ_FS_CH.pdf)|703.5|422.4|471.1|19.5|-121.6|8.4|-130.0|
+|[2024Q4](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2024Q4_WYHQ_FS_CH.pdf)|862.1|376.5|535.9|14.0|66.1|10.7|55.4|
+|[2025Q1](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2025Q1_WYHQ_FS_CH.pdf)|1240.7|728.1|879.8|289.9|-258.6|15.7|-274.3|
+|[2025Q2](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2025Q2_WYHQ_FS_CH.pdf)|1267.5|758.9|943.4|382.8|90.3|37.7|52.6|
+|[2025Q3](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2025Q3_WYHQ_FS_CH.pdf)|1564.2|739.9|1058.4|360.3|38.5|15.6|22.9|
+|[2025Q4](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2025Q4_WYHQ_FS_CH.pdf)|1362.6|768.9|793.7|684.7|123.6|46.7|76.9|
+|[2026Q1](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2026Q1_WYHQ_FS_CH.pdf)|2291.7|918.0|1525.9|721.9|-161.5|38.7|-200.3|
+|[2026Q2](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2026Q2_WYHQ_FS_CH.pdf)|2074.4|843.3|1562.0|766.2|-454.1|40.8|-495.0|
+|[2026Q3](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2026Q3_WYHQ_FS_CH.pdf)|3084.2|1143.6|2414.2|1242.6|47.3|31.9|15.4|
+
+流量採年初累計減前季累計，第一季直接使用，第四季取全年減前三季。起點另用 [2023 前三季](https://www.wiwynn.com/hubfs/Investors/Financial_Report/2023Q3_WYHQ_FS_CH.pdf)。先以千元相減再四捨五入。2026 前三季營運現金流負 568.4 億、取得設備支出 111.4 億，簡化自由現金流負 679.8 億。其他應收款未混入銷貨應收。這是一家公司，不能重複加到緯創合併或央行樣本。其他廠商同口徑十二季及客供料拆分仍缺。
+
+[歷史週報](ai-analysis-weekly/ai-analysis-weekly-2026-12-25.md)
