@@ -71,3 +71,9 @@ L01/L03，[日報](ai-news/ai-news-daily-2026-12-16.md)，run 72ad72a4-6b38-8323
 ## 2026-12-22 首輪
 
 [日報](ai-news/ai-news-daily-2026-12-22.md)，run a8ebd8f3-eb9c-8321-a879-e59b7aa0ed98，commit e768a993adabeaf57056bf45763bfdf013818d2a，observed_at 2026-12-22 16:05:18 +08:00，valid_from / last_verified 2026-12-22，valid_until unknown，supersedes none。L01/L03，source_kind 工具證據，BC1 日期與入口同筆提交，逐字讀回2/2 verified。未發生寫入失敗，自動恢復仍無新樣本。
+
+## 2026-12-26 手動補編與七日重整
+
+observed_at 2026-12-26 08:46:21 +08:00，valid_from / last_verified 2026-12-26，valid_until unknown，supersedes none，run unknown。日報快照 c5793b946e194c6cec4843703772b3b977b0da60，[首期補充](ai-analysis-weekly/ai-analysis-weekly-2026-12-11.md) 37c38fa，[12/25 週報](ai-analysis-weekly/ai-analysis-weekly-2026-12-25.md) cec90fcb46397d5e6423e253351888708c4d152a。晚到資料不回填準時率。
+
+L-20261226-01｜source_kind 工具紀錄。12/23–25 定時 no_update 12/12，原始原因 unknown。手動日期檔 7/7、週報歷史 2/2、兩種入口 2/2 寫入讀回 verified。早期補編未倒退入口。未驗證自動恢復。七日重整追溯 12/19–25 來源日期 7/7，正文逐字重複 0/8，事後補編 4/7 日。未取得可比的過時引用率、錯誤重犯、無實質更新率及 Token，不以零替代。

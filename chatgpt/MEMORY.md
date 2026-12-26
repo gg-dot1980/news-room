@@ -115,3 +115,20 @@ last_verified 2026-12-15，valid_from 2026-12-14 公告，valid_until unknown，
 - M-20261222-01｜Q12/Q13 事實 verified，source_kind [Exascale 12/21 公告](https://www.sec.gov/Archives/edgar/data/2109869/000118518526006164/exascaleex99-1.htm)與[11/16 SEC 合約附表及 §5.1A](https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-16.htm)。建準美國子公司持有96顆 B300，伺服器款已付，開通待驗。Exascale 按月滿載319434美元開票金額向其付費，按季抵減未用部分，押金638868抵末兩月。另一客戶合約不足以證明滿載。
 - M-20261222-02｜Q13 假設 candidate，source_kind 模型推論，依上項[服務合約](https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_ex10-16.htm)。820萬÷(319434×36) 約71.3%，僅三年名目覆蓋。首季折讓與實收可核對，若全期利用率低於門檻則削弱僅靠服務費回收假設。資金成本、扣款、殘值未計，非獲利估計。
 - M-20261222-03｜Q5/Q9 事實 verified，source_kind [Tejas 12/21 公告](https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/)。印度 PowerTel 跨城 DCI 超過7 Tbps，400G/800G多波長。支持電信採購，不證明 AI 占比。未來一至兩年若調度收益不足支付網路成本，削弱分散部署經濟性假設。
+
+## 2026-12-26 手動補編與七日重整
+
+observed_at 2026-12-26 08:46:21 +08:00，valid_from / last_verified 2026-12-26，valid_until unknown，supersedes none，run unknown。日報快照 c5793b946e194c6cec4843703772b3b977b0da60，[首期補充](ai-analysis-weekly/ai-analysis-weekly-2026-12-11.md) 37c38fa，[12/25 週報](ai-analysis-weekly/ai-analysis-weekly-2026-12-25.md) cec90fcb46397d5e6423e253351888708c4d152a。晚到資料不回填準時率。
+
+以下連結保留原始資料與期間。source_kind 公司與監管原件的事實依各段 verified，媒體、基準測試、衍生數值及因果推論均維持 candidate，未升格為部署成果。日期為研究適用日。
+
+- M-20261205-R1｜[12/5](ai-news/ai-news-daily-2026-12-05.md) 補編，採納並保留限制。AWS 分工推論為有限預覽，不能套用到整個機房。
+- M-20261206-R1｜[12/6](ai-news/ai-news-daily-2026-12-06.md) 補編，採納並保留限制。Marvell 單季營運現金流減設備購置 5.94 億美元。
+- M-20261207-R1｜[12/7](ai-news/ai-news-daily-2026-12-07.md) 補編，採納並保留限制。輝達出貨和客戶驗收需分開。應收集中度另依 12/10 台北可見的 10-Q。
+- M-20261208-R1｜[12/8](ai-news/ai-news-daily-2026-12-08.md) 補編，採納並保留限制。APLD 擬發債與後續定價分開，票面額含再融資。
+- M-20261222-R1｜[12/22](ai-news/ai-news-daily-2026-12-22.md) be128af，採納並保留限制。晚間第二區塊。GPT-Ada 比較須固定模型、服務速度及基準。4.64 倍待復現。
+- M-20261223-R1｜[12/23](ai-news/ai-news-daily-2026-12-23.md) 補編，採納並保留限制。Duos 交易價與撥款不同。TokenSpeed 同卡比較不可乘上不同速度的 GPT-Ada 倍數。
+- M-20261224-R1｜[12/24](ai-news/ai-news-daily-2026-12-24.md) 補編，採納並保留限制。New Era 全額租金要等交付起租，現金解限另有條件。
+- M-20261225-R1｜[12/25](ai-news/ai-news-daily-2026-12-25.md) 補編，採納並保留限制。Firq 已啟用，不把 Salalah 規劃加總。CCIR 為報價，CDS 空白不填零。
+
+W-20261226｜12/19–25 共 8 區塊，19、20 同案合併，20 保留央行新增資料。22 下午與晚間不同，12/22 舊記憶保留。週報為衍生資料，不另增獨立樣本。緯穎單季轉正與前三季累計為負並存。檢驗需求強但交付延後可能引起資金缺口，正證為短債早於起租，反證為已交付並實際提款。下次核實 Duos 長貸、建準折讓和跨站付費，先前假設不改級。12/9 缺引文補對四處，不宣稱恢復原引用碼。
